@@ -62,10 +62,4 @@ If you are using a twisted pair cable or similar layout, use the following cable
 
 *Code put together by Carl (<https://github.com/carl-anders>), with images made by Lune#0241, nwbx01, Meia, Aed and Reclusious#2022 thanks to the help of the whole DIY community. Doc page integration by emojikage. Edited by calliepepper, Aed, and Amebun. Thanks to snapchat_hotdog for the testing on the extension lengths.*
 
-## References
-
-* [ESP8266EX datasheet](https://documentation.espressif.com/0a-esp8266ex_datasheet_en.pdf)
-* [D1 Mini documentation](https://www.wemos.cc/en/latest/d1/d1_mini.html)
-* [D1 Mini V4 schematic](https://www.wemos.cc/en/latest/_static/files/sch_d1_mini_v4.0.0.pdf)
-
 <script src="../assets/js/schematics.js"></script>
