@@ -42,6 +42,3 @@ To Perform a tracker reset:
 Look down. After resetting, the trackers should be directly under you and follow your movement; however as you haven't configured the body proportions yet, they may not be positioned accurately compared to your real body.
 
 See [setting a reset keybind](setting-reset-bindings.md) for a quick and easy way to reset your trackers while in VR.
-
-
-*Created by eiren, edited by adigyran, calliepepper, smeltie, erimel, emojikage and nwbx01, styled by calliepepper.*

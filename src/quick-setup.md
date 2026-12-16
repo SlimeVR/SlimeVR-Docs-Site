@@ -25,7 +25,7 @@ Once you have the installer launched, click **Next >** to move through the proce
 
 ![The Installer wizard](assets/img/quick_installer.png)
 
-Bear in mind, if you plan on using the server purely for [standalone usage via OSC](server/osc-information.md), and not PC VR via SteamVR, you can de-select **SteamVR Driver**, **SlimeVR Feeder App**, and **USB drivers**. If you don't already have SteamVR installed and have launched it previously, you may encounter an error.
+Bear in mind, if you plan on using the server purely for [standalone usage via OSC](server/osc-information.md), and not PC VR via SteamVR, you can de-select **SteamVR Driver** and **USB drivers**. If you don't already have SteamVR installed and have launched it previously, you may encounter an error.
 
 ## Connecting and Preparing Your Trackers
 
@@ -187,12 +187,12 @@ If you decide to use OSC Trackers with the Steam version of VRChat, make sure yo
 From here you will need to make sure that the network address is set correctly.
 
 #### Software Directly on Quest
-If the server is [running on the Quest](tools/mobile-installation.md), leave the address as 127.0.0.1. 
+If the server is [running on the Quest](tools/mobile-installation.md), leave the address as 127.0.0.1.
 
 #### Software on Other Device (Phone, Laptop, Older PC Etc)
 If the server is not on the Quest, put in your Quest's IP. You can get this by opening the Quick Settings menu on your Quest, selecting Wifi, your currently connected network, and scroll down and click the arrow. The IP address is listed there [video tutorial on how to find your Quest's IP](https://www.youtube.com/watch?v=gL1vgWubcJw).
 
-Then, you can toggle on which locations that you need using the following suggestions: 
+Then, you can toggle on which locations that you need using the following suggestions:
 
 * Lower-Body Set (5 trackers) - Waist, knees and feet.
 * Core Set (5 trackers with 1 extension) - Chest, waist, knees and feet.

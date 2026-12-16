@@ -18,8 +18,6 @@ Android build available on Google Play: [https://play.google.com/store/apps/deta
 
 IOS build available on the App Store: [https://apps.apple.com/au/app/owotrack/id1563711037](https://apps.apple.com/au/app/owotrack/id1563711037)
 
-Created by ferdimarti#2111
-
 ## FAQ
 
 ### How many trackers or phones do I need to use for leg tracking?
@@ -66,7 +64,7 @@ The order does not matter.
 
 To check your IP address, you can open the PowerShell window or Command Prompt window (cmd.exe) and execute `ipconfig` command and get your PC IPv4 address field - for example 192.168.1.2 and put it in owoTrack app.
 
-If you're using an iPhone, check that **OwOTrack** can communicate with devices on your local network. 
+If you're using an iPhone, check that **OwOTrack** can communicate with devices on your local network.
 You can find this in **Settings** > **Privacy** > **Local Network**, ensure that the toggle next to **OwOTrack** is on.
 
 ### I have an iPhone and it disconnects after 10 minutes
@@ -98,5 +96,3 @@ This is expected behavior, check if trackers present in VR.
 ### Other issues
 
 You may also need to set correct firewall settings for owoTrack to work correctly. Download [firewall.bat](../files/firewall.bat), move it to a directory without spaces or symbols in its name and run the bat file as administrator.
-
-*Created by adigyran with help of mightygood, edited and styled by calliepepper and emojikage*

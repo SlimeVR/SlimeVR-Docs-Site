@@ -44,21 +44,6 @@ The SlimeVR driver for SteamVR that sends the [VR Headset](#vr-headset) position
 
 - [SlimeVR Server](#slimevr-server)
 
-## Feeder App
-
-The feeder app is a program that connects to SteamVR and forwards tracker data from external sources to the [SlimeVR Server](#slimevr-server). The trackers forwarded are generally VR controllers, Vive trackers, or Tundra trackers.
-
-It is a common misconception that the feeder app also forwards the [VR Headset](#vr-headset) tracking data, but that is done by the [SteamVR Driver](#steamvr-driver).
-
-### Synonyms {#feeder-app-synonyms}
-
-- SlimeVR Feeder
-- Feeder
-
-### Related Terms {#feeder-app-related}
-
-- [SlimeVR Server](#slimevr-server)
-
 ## Drift
 Commonly used to describe the loss of tracking accuracy that an [IMU](#imu)-based tracker experiences due to the accumulation of error over time. A tracker with high drift experiences a noticeable loss of accuracy within 20 minutes. Drift is also commonly measured as degrees per hour—with 1-3 degrees per hour being an acceptable level of drift for modern SlimeVR trackers at the time of writing.
 
@@ -183,5 +168,3 @@ An acronym for Inertial Measurement Unit. It is a type of integrated circuit tha
 - [Full Reset](#full-reset)
 - [Mounting Calibration](#mounting-calibration)
 - [Yaw Reset](#yaw-reset)
-
-*Updated and edited by Amebun.*

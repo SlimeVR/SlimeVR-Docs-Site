@@ -1,6 +1,6 @@
 # DIY Straps Components
 
-This page covers parts used to assemble DIY straps for both WiFi and Smol slime trackers. 
+This page covers parts used to assemble DIY straps for both WiFi and Smol slime trackers.
 
 Parts ratings are based testing and feedback from within the SlimeVR community.
 
@@ -155,7 +155,7 @@ A ready-made support garment designed to stay firmly in place on the leg. The bu
 ### Measuring Band Length for Making Straps
 
 ##### What You Need
-- Soft measuring tape  
+- Soft measuring tape
 
 ##### 1. Measure Placement Areas
 Wrap the band **snug, not tight** around each [spot of tracker placement](#tracker-placement). Keep the band flat and level.
@@ -171,7 +171,7 @@ Bands should:
 - Not restrict circulation.
 - Have **5 cm** of adjustment.
 
-**Example:**  
+**Example:**
 5 meters of elastic band are generally enough to make 6 straps for an average man wearing European size XL.
 
 ## 🔒 Buckle
@@ -491,29 +491,23 @@ Keeper loop is fixed or movable loop that holds the loose end of the strap flat 
 ### 🟢 Best Performance
 
 #### 🟢 PETG
-- **Strength**: Good impact resistance, less brittle than PLA
-- **Durability**: Holds up well to repeated use and sweat exposure; generally has stronger layer adhesion than PLA, which improves durability for buckles and other load-bearing printed parts.
-- **Print Settings**: Print slightly hotter for best layer bonding. PETG typically requires little to no part cooling (reserve cooling only for bridges); lower print speeds and proper temperatures improve strength.
-- **Issues**: PETG is hygroscopic — it absorbs moisture from air. Store and handle dry (use a dry box or dry filament before printing). Moisture causes increased stringing and print defects.
-- **Availability**: One of the widely available FDM 3D printing materials
+- **Strength**: 🟢 Good impact resistance, less brittle than PLA.
+- **Durability**:
+  - Holds up well to repeated use and sweat exposure.
+  - Generally has stronger layer adhesion than PLA.
+- **Issues**: In filament form absorbs moisture. Moisture causes print defects. Store and handle dry.
+- **Availability**: One of the most widely available FDM 3D printing materials
 
 ### 🔴 Breaks Apart from Active Usage over Time
 
 **Not recommended:** These materials are acceptable to use if no other option is available. They have issues with properties critical for printing parts that work and last.
 
-#### 🔴 PLA+/PLA Pro
-- **Strength**: Better than standard PLA
-- **Durability**:🔴 Moderate; can crack under repeated stress
-- **Friction**: Higher friction than PETG, slides may stick
-- **Issues**: Brittle, heat sensitivity (hot rooms/sunlight)
-
 #### 🔴 Standard PLA
-- **Strength**: Weakest option, prone to snapping
-- **Durability**: 🔴 Poor for functional parts with repeated use, better not use
-- **Friction**: Can work for slides but wears faster
-- **Issues**: Brittle, especially in thin sections. Very bad for smol cases
-- **Availability**: One of the most available FDM 3D printing materials
-- **Best for**: Testing fit before printing in better material
+- **Strength**: One of the weakest options, prone to snapping.
+- **Durability**: 🔴 Poor for functional parts with repeated use, better not use.
+- **Issues**: Brittle, especially in thin sections. Smol cases printed from it can be too fragile to be viable, depending on design.
+- **Availability**: One of the most widely available FDM 3D printing materials.
+- **Best for**: Testing fit before printing in better material.
 
 ## Strap Sliding Troubleshooting
 
@@ -533,16 +527,12 @@ Ideas:
 
 ## Contributing
 
-Want to share your own DIY strap design, tip, or resource?  
+Want to share your own DIY strap design, tip, or resource?
 We welcome community contributions!
 
-- **How to contribute:**  
+- **How to contribute:**
   - Suggest changes, share your ideas and experience in the [SlimeVR Discord](https://discord.gg/slimevr) -> [Suggestions on strap improvements](https://discord.com/channels/817184208525983775/1202031023945416725) channel.
   - Or, open a pull request on the [SlimeVR Docs GitHub repository](https://github.com/SlimeVR/SlimeVR-Docs-Site).
 
 When contributing, please include clear photos, a description, and any relevant links or files.
 Your contribution helps make VR more accessible and easier to build for everyone!
-
----
-
-*Created by smeltie, tomyum3dp, fadetoblk27, and Depact*

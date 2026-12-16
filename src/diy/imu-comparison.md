@@ -468,9 +468,3 @@ Note that the IMUs mentioned in this subsection have more issues than just their
 ## IMU Calibration
 
 Some IMUs, such as the BMI270, BMI160, MPU9250, and MPU+QMC5883L, require manual calibration. This only needs to be performed once upon first setting up your SlimeVR tracker, however, you may need to perform the calibration multiple times before reaching satisfactory results. More information on how you would calibrate your IMUs can be [found here.](../server/imu-calibration.md)
-
----
-### Credits
-*Created by smeltie, edited by calliepepper, nwbx01, Aed, Amebun and [Depact](https://github.com/Depact)*
-
-A big thanks to everyone who took the time to fill out the survey.

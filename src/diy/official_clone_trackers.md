@@ -77,7 +77,7 @@ IMU Rotation should be set at 270 for both in case of the official setup using t
 
 </details>
 
-## Final Assembly  
+## Final Assembly
 For final assembly we would like to refer to the official SlimeVR repair guide. This contains information regarding both assembly and disassembly. On an additional note, the sticky foam pad usually sits on the printed side of the battery (in the case of production units).
 
 <div class="video-container">
@@ -107,6 +107,3 @@ Place the bottom case halve on the assembled top halve.
 Screw the m3 screws into the cases to securely close it up, be careful not to pinch the battery cable!
 Place the sticker on the back.
 </details>
-
----
-*Created by Smeltie*

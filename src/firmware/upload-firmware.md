@@ -58,5 +58,3 @@ Once you have successfully connected your trackers to your WiFi, you can use OTA
 If you encountered an issue while following these steps check the [Common issues](../common-issues.md) page.
 
 If you don't find an answer to your question there ask in **#diy** channel in [the discord](https://discord.gg/slimevr), we will be happy to help.
-
-*Made with care by prohurtz, adigyran, eiren and calliepepper. Edited by calliepepper, emojikage, nwbx01, and nullstalgia.*

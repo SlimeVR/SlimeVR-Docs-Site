@@ -83,6 +83,3 @@ You can ask on the slimevr discord for help contact me (rosdayle).
 ### Where is the L,i,me software?
 
 There is none, L,i,me is a hardware solution that works with any slimevr firmware branch (Such as 0. BMI branch)
-
-
-*Created by smeltie and rosdayle*
