@@ -138,7 +138,7 @@ Use if your tip is oxidized. Oxidized tip looks dark, rough, not as reflective.
 
 - [Tip tinner, generic brand (AliExpress)](https://www.aliexpress.com/item/1005008124514052.html) - Apparently quite toxic but it works really well. Get the powder not the goop, 6 grams is plenty
 
-## SnPb, Sn60Pb40, Sn63Pb37 Solder Safety Rules {snpb-sn60pb40-sn63pb37-solder-safety-rules}
+## SnPb, Sn60Pb40, Sn63Pb37 Solder Safety Rules {#snpb-sn60pb40-sn63pb37-solder-safety-rules}
 
 **RULE 1: Blow the Smoke Away: Flux Smoke Is Respiratory Hazard (Causes Astma)**
 

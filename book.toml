@@ -8,9 +8,6 @@ description = "Documentation for the SlimeVR project."
 [preprocessor.links]
 renderers = ["html"]
 
-[preprocessor.index]
-renderers = ["html"]
-
 [preprocessor.gettext]
 after = ["links"]
 
