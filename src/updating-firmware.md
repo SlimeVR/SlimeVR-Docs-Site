@@ -161,7 +161,7 @@ For this step your trackers need to be on and connected to your Wi-Fi. When you 
 
 On this step you will have to turn the tracker(s) off and back on again, this way we can verify OTA is enabled and start flashing the tracker(s).
 > [!WARNING]
-> If the tool says:"Timeout", you need to click "Retry" and follow the instructions"on screen.
+> If the tool says: "Timeout", you need to click "Retry" and follow the instructions on screen.
 
 ![step5](assets/img/Tracker_Flashing_5.png)
 

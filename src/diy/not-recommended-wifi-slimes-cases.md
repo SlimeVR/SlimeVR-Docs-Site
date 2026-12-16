@@ -2,7 +2,7 @@
 # Obsolete Community-built Cases
 
 > [!NOTE]
-> If you are looking for official cases as a replacement or for official DIY kits [those can be found here!](https://shop.slimevr.dev/products/copy-of-slimevr-main-case-pc-plastic).
+> If you are looking for official cases as a replacement or for official DIY kits [those can be found here](https://shop.slimevr.dev/products/copy-of-slimevr-main-case-pc-plastic)!
 
 The SlimeVR community has built a huge number of cases for style, internals and purpose. If you wish to add your case to this page, please fork the docs on Github.
 
