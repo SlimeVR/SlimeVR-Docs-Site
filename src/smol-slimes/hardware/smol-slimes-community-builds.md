@@ -167,9 +167,8 @@ In stacked designs, the IMU sits on top of the board. This makes the tracker sma
 ## Non Stacked Community Builds
 
 
-```admonish note
-The Ibis Chrysalis case is listed as non-stacked, as it requires the "Chrysalis" shield. This makes it incompatible with other stacked cases. It is also incompatible with other stacked designs that do not use this shield.
-```
+> [!NOTE]
+> The Ibis Chrysalis case is listed as non-stacked, as it requires the "Chrysalis" shield. This makes it incompatible with other stacked cases. It is also incompatible with other stacked designs that do not use this shield.
 
 <div class="table-wrapper">
   <table class="transform-table-to-list-on-mobile table-sort table-arrows">

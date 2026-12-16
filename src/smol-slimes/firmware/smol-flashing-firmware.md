@@ -49,11 +49,10 @@
 6. Navigate to the Mass Storage Drive (ex. NICENANO/XIAO-SENSE) from ThisPC.
 7. Paste the file there, and the window should close, causing the device to reboot.
 
-```admonish important
-Update the bootloader on your ProMicro and XIAO boards before flashing the firmware; otherwise, there is a significant risk of bricking your device.
-
-eByte and Nordic dongles are not included in this category.
-```
+> [!IMPORTANT]
+> Update the bootloader on your ProMicro and XIAO boards before flashing the firmware; otherwise, there is a significant risk of bricking your device.
+>
+> eByte and Nordic dongles are not included in this category.
 
 ### Flashing the Firmware using UF2
 1. Connect the device to your computer using a USB data cable.

@@ -2,9 +2,8 @@
 
 # Pre-Compiled Firmware for Default Pins
 
-```admonish important
-This is the recommended method of getting the firmware if you don't need custom config or pin defines.
-```
+> [!IMPORTANT]
+> This is the recommended method of getting the firmware if you don't need custom config or pin defines.
 
 ## Table Of Contents
 
@@ -281,6 +280,7 @@ You only need the following if you are using precompiled firmware:
             </th>
          </tr>
       </thead>
+      <tbody>
       <!-- ProMicro, SPI, not stacked -->
       <tr>
          <td rowspan="8">ProMicro</td>

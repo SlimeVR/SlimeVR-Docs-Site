@@ -1,6 +1,6 @@
 # Summary
 
-[Introduction](README.md)
+[Introduction](index.md)
 
 # User Guide
 
@@ -13,7 +13,7 @@
 
 # DIY Builders Guide
 
-- [Building from Scratch](diy/README.md)
+- [Building from Scratch](diy/index.md)
     - [Components Guide](diy/components-guide.md)
     - [Community-built Cases](diy/cases.md)
       - [Not Recommended Case Designs](diy/not-recommended-wifi-slimes-cases.md)
@@ -22,7 +22,7 @@
     - [DIY Straps Components](diy/diy-strap-components.md)
     - [Community DIY Straps](diy/community-diy-straps.md)
     - [Tools For Soldering Trackers](diy/soldering-tools.md)
-- [Uploading the Tracker's Firmware](firmware/README.md)
+- [Uploading the Tracker's Firmware](firmware/index.md)
     - [Setting up the Environment](firmware/setup-and-install.md)
     - [Configuring the Firmware](firmware/configuring-project.md)
     - [Building and Uploading the Firmware](firmware/upload-firmware.md)
@@ -53,7 +53,7 @@
 
 # Advanced User Guides
 
-- [Detailed Setup](server/README.md)
+- [Detailed Setup](server/index.md)
     - [Initial Setup](server/initial-setup.md)
     - [Connecting your Trackers](server/connecting-trackers.md)
     - [Configuring your Trackers](server/configuring-trackers.md)
@@ -63,7 +63,7 @@
     - [OSC](server/osc-information.md)
     - [IMU Calibration](server/imu-calibration.md)
     - [Alternative Wi-Fi Options](server/alternate-wifi.md)
-- [Applications and Variants](tools/README.md)
+- [Applications and Variants](tools/index.md)
     - [owoTrack App](tools/owoTrack.md)
     - [SlimeVR Wrangler](tools/slimevr-wrangler.md)
     - [SlimeTora (HaritoraX)](tools/slimetora.md)

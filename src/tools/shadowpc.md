@@ -26,11 +26,10 @@ Steps to setup:
 1. Launch your VR game.
 1. Success!
 
-```admonish note
-If you are using Smol/Receiver based Slimes:
-Replace Step 4 by plugging your Dongle/Receiver into your PC.
-Replace Step 5 and 6 by using [EsbImuReceiverToLAN](https://github.com/Sebane1/EsbImuReceiverToLAN/releases/tag/1.4.0.0)
-```
+> [!NOTE]
+> If you are using Smol/Receiver based Slimes:
+> Replace Step 4 by plugging your Dongle/Receiver into your PC.
+> Replace Step 5 and 6 by using [EsbImuReceiverToLAN](https://github.com/Sebane1/EsbImuReceiverToLAN/releases/tag/1.4.0.0)
 
 Disabling video buffering in virtual desktop may improve latency.
 Having a fast connection will improve your experience.

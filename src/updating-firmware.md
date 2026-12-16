@@ -12,9 +12,8 @@ Under normal circumstances, official SlimeVR trackers should be updated using th
 ![update](assets/img/Official_Tracker_Update.png)
 
 
-```admonish warning
-Beware that the trackers need to be charged to at least 50% for this process.
-```
+> [!WARNING]
+> Beware that the trackers need to be charged to at least 50% for this process.
 
 ![updatelowbattery](assets/img/Official_Tracker_Update_Low_Battery.png)
 
@@ -24,9 +23,8 @@ Upon clicking the update icon, you should be met with the following screen, plea
 ![update1](assets/img/Official_Tracker_Update_1.png)
 
 Now, turn the trackers selected for the update off and on again!
-```admonish warning
-Do not unplug or turn off the tracker during the upload process unless told to do so, it may make the tracker unusable.
-```
+> [!WARNING]
+> Do not unplug or turn off the tracker during the upload process unless told to do so, it may make the tracker unusable.
 
 ![update2](assets/img/Official_Tracker_Update_2.png)
 
@@ -44,35 +42,32 @@ And that's it! Your tracker(s) should now be up to date!
 
 Now, turn the trackers selected for the update off and on again!
 
-```admonish warning
-If a tracker has stopped working after the update, do not flash any other trackers and refer to the USB recovery section below to recover the trackers firmware.
-```
+> [!WARNING]
+> If a tracker has stopped working after the update, do not flash any other trackers and refer to the USB recovery section below to recover the trackers firmware.
 
 ## Disclaimer
-```admonish danger
-These steps linked below are tailored towards official SlimeVR trackers, the settings pictured not compatible with most DIY trackers!
-This method has the potential to mess up your tracker(s), so please read the following warnings carefully:
-
-1. Do not turn off your trackers during the flashing or applying update processes.
-
-2. After flashing, ensure that your tracker is functional before turning it off.
-
-3. If a tracker has stopped working after flashing it wirelessly, Please try fixing it first by performing a USB recovery before continuing with the other trackers.
-
-4. Uploading unofficial/unsupported firmware might affect your tracker's functionality and may void your warranty.
-```
+> [!CAUTION]
+> These steps linked below are tailored towards official SlimeVR trackers, the settings pictured not compatible with most DIY trackers!
+> This method has the potential to mess up your tracker(s), so please read the following warnings carefully:
+>
+> 1. Do not turn off your trackers during the flashing or applying update processes.
+>
+> 2. After flashing, ensure that your tracker is functional before turning it off.
+>
+> 3. If a tracker has stopped working after flashing it wirelessly, Please try fixing it first by performing a USB recovery before continuing with the other trackers.
+>
+> 4. Uploading unofficial/unsupported firmware might affect your tracker's functionality and may void your warranty.
 
 # USB Recovery
 
 This method should only be used when wireless (OTA) is not an option.
 You are expected to disasemble the tracker during these steps, **this does not void your warranty.**
 
-```admonish warning
-This method requires the following items:
- - A data capable USB-C cable (the included one should suffice).
- - A full-size PH1 (Phillips) screwdriver (precision sets can strip out the screws).
- - Conductive tool such as tweezers or a paperclip to bridge specified points (only needed for R11 & R12, R14 has a physical button).
-```
+> [!WARNING]
+> This method requires the following items:
+>  - A data capable USB-C cable (the included one should suffice).
+>  - A full-size PH1 (Phillips) screwdriver (precision sets can strip out the screws).
+>  - Conductive tool such as tweezers or a paperclip to bridge specified points (only needed for R11 & R12, R14 has a physical button).
 
 *If a screw strips out, you can use a rubber band, which is a common way to extract stripped screws*
 
@@ -83,9 +78,8 @@ Start by turning off your tracker and removing the strap. Use a **pozidrive** sc
 
 After removing the back cover you can carefully lift out the battery and lay it on the side. Then you can gently lift the PCB out at an angle by lifting the back side of the pcb (opposite side to the power switch and USB port).
 
-```admonish warning
-Make sure not to touch the black antenna found on the rear left side. As this can be fragile!
-```
+> [!WARNING]
+> Make sure not to touch the black antenna found on the rear left side. As this can be fragile!
 
 ![Tracker Disassembly](assets/img/Tracker_Disassemble.png)
 
@@ -106,18 +100,16 @@ Select the latest available firmware by selecting the highest number in the list
 
 For this step, your tracker needs to be plugged in (Do not turn it on yet).
 To Flash the tracker via USB select "serial", enter your Wi-Fi Credentials, and select the detected serial device from the dropdown menu (should be "USB-SERIAL CH340")
-```admonish warning
-The Wi-Fi name and password are both case-sensitive!
-```
+> [!WARNING]
+> The Wi-Fi name and password are both case-sensitive!
 
 ![step3](assets/img/Tracker_Flashing_4_SRL.png)
 
 
 Now, for the next step, you will have to boot the tracker into bootloader mode by doing the following.
 You know you will have done it correctly if the blue LED gives a single fast blink when turned on using this method (the tracker needs to stay plugged in at this stage).
-```admonish warning
-The version of the PCB, indicated as R1x, can be found on the back of the PCB and is important for the next steps!
-```
+> [!WARNING]
+> The version of the PCB, indicated as R1x, can be found on the back of the PCB and is important for the next steps!
 
 |  Revision |                                                                             Steps                                                                           |
 |-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -136,9 +128,8 @@ If this fails you might have to click retry. If that does not fix it, please ret
 ![step8](assets/img/Tracker_Flashing_8.png)
 
 The update should now be getting applied to the tracker.
-```admonish danger
-Do not turn off the tracker while it is applying the update!
-```
+> [!CAUTION]
+> Do not turn off the tracker while it is applying the update!
 
 ![step9](assets/img/Tracker_Flashing_9.png)
 
@@ -169,17 +160,15 @@ For this step your trackers need to be on and connected to your Wi-Fi. When you 
 ![step3](assets/img/Tracker_Flashing_3_OTA.png)
 
 On this step you will have to turn the tracker(s) off and back on again, this way we can verify OTA is enabled and start flashing the tracker(s).
-```admonish warning
-If the tool says:"Timeout", you need to click "Retry" and follow the instructions"on screen.
-```
+> [!WARNING]
+> If the tool says:"Timeout", you need to click "Retry" and follow the instructions"on screen.
 
 ![step5](assets/img/Tracker_Flashing_5.png)
 
 
 The tracker(s) will now start updating.
-```admonish danger
-Do not turn off the tracker while it is flashing!
-```
+> [!CAUTION]
+> Do not turn off the tracker while it is flashing!
 
 ![step6](assets/img/Tracker_Flashing_6.png)
 
@@ -189,6 +178,5 @@ The tracker is now updated and ready to go!
 
 ![step7](assets/img/Tracker_Flashing_7.png)
 
-```admonish danger
-If a tracker has stopped working after flashing it, do not flash any other trackers and refer to the USB flashing section above to recover it.
-```
+> [!CAUTION]
+> If a tracker has stopped working after flashing it, do not flash any other trackers and refer to the USB flashing section above to recover it.

@@ -4,7 +4,7 @@ This page is built on large amounts of community feedback, compared against a co
 ## Rating Criteria
 
 We rank these chips in the following categories: Reset Time, Cost, Availability, and Build Quality.
-Reset time (also referred to as drift time) can be described as the time it takes for the tracker to lose tracking accuracy on the yaw axis due to accumulated IMU error, often requiring a [Yaw Reset](https://docs.slimevr.dev/glossary.md#yaw-reset) to regain tracking accuracy.
+Reset time (also referred to as drift time) can be described as the time it takes for the tracker to lose tracking accuracy on the yaw axis due to accumulated IMU error, often requiring a [Yaw Reset](../glossary.md#yaw-reset) to regain tracking accuracy.
 
 These factors are meant to give a quick indication as to what to expect from various IMUs; your mileage may vary.
 For clarification purposes: If two out of ten chips or breakout boards are dead on arrival or die during early use, we refer to that as poor build quality.
@@ -272,9 +272,8 @@ While it is a newer IMU, it is temperature sensitive and drifts fairly quickly.
 
 #### 🔴 ICM-20948 {#icm-20948}
 
-```admonish warning
-<b>Comment:</b> Prone to some drift when moving really fast (in 6DoF mode).
-```
+> [!WARNING]
+> <b>Comment:</b> Prone to some drift when moving really fast (in 6DoF mode).
 
 The ICM-20948 is a relatively modern chip.
 While early testing results are promising, the chip has not yet seen enough real-world use to draw conclusive results.
@@ -300,9 +299,8 @@ There are quite a few variants of the ICM-20948, most of which operate at 3.3v.
 
 #### 🔴 BNO055 {#bno055}
 
-```admonish warning
-<b>Comment:</b> Insufficient testing for an accurate description, but it cannot compete with the BNO085.
-```
+> [!WARNING]
+> <b>Comment:</b> Insufficient testing for an accurate description, but it cannot compete with the BNO085.
 
 This is an earlier version of the BNO085 without stabilization firmware.
 
@@ -328,9 +326,8 @@ This is an earlier version of the BNO085 without stabilization firmware.
 
 #### 🚫 BMI160 {#bmi160}
 
-```admonish warning
-<b>Comment:</b> Around 2/10 BMI160s come DOA (Dead On Arrival).
-```
+> [!WARNING]
+> <b>Comment:</b> Around 2/10 BMI160s come DOA (Dead On Arrival).
 
 BMI160 should not be used for new SlimeVR trackers.
 It is very outdated with almost all modern IMUs surpassing it in performance.
@@ -350,9 +347,8 @@ It is very outdated with almost all modern IMUs surpassing it in performance.
 
 #### 🚫 MPU9250 {#mpu9250}
 
-```admonish danger
-<b>Comment:</b> Finding legitimate MPU9250s has become exceedingly difficult due to counterfeits and DOA IMUs. Buy at your own risk.
-```
+> [!CAUTION]
+> <b>Comment:</b> Finding legitimate MPU9250s has become exceedingly difficult due to counterfeits and DOA IMUs. Buy at your own risk.
 
 MPU9250 (currently run in several modes) is a newer installment of the MPU lineup.
 
@@ -370,9 +366,8 @@ MPU9250 (currently run in several modes) is a newer installment of the MPU lineu
 
 #### 🚫 MPU+QMC5883L {#mpu+qmc5883l}
 
-```admonish warning
-<b>Comment:</b> Requires experimental firmware.
-```
+> [!WARNING]
+> <b>Comment:</b> Requires experimental firmware.
 
 This is a highly experimental setup intended to approximately replicate the functionality of an MPU9250.
 Unlike other IMUs, which consist of a single PCB, this setup relies on connecting a magnetometer to an MPU6050 or MPU6500.
@@ -395,9 +390,8 @@ Both the QMC5883L and HMC5883L may be used; however, the QMC5883L may perform be
 
 #### 🚫 MPU6500 {#mpu6500}
 
-```admonish info
-<b>Comment:</b> Tracking slightly better than the MPU6050.
-```
+> [!NOTE]
+> <b>Comment:</b> Tracking slightly better than the MPU6050.
 
 MPU6500 is the middle ground of the MPU chips available.
 The drift time of this IMU may be a slight improvement over the MPU6050.
@@ -417,9 +411,8 @@ The drift time of this IMU may be a slight improvement over the MPU6050.
 
 #### 🚫 MPU6050 {#mpu6050}
 
-```admonish warning
-<b>Comment:</b> High failure rate. Order more than you need because of the higher failure rate, it is not uncommon to find 2 to 3 bad chips in a batch.
-```
+> [!WARNING]
+> <b>Comment:</b> High failure rate. Order more than you need because of the higher failure rate, it is not uncommon to find 2 to 3 bad chips in a batch.
 
 MPU6050 should be avoided. It loses accuracy within minutes and has poor motion sensitivity. It should not be used for any SlimeVR tracker.
 
