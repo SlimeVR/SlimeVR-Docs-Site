@@ -183,5 +183,3 @@ An acronym for Inertial Measurement Unit. It is a type of integrated circuit tha
 - [Full Reset](#full-reset)
 - [Mounting Calibration](#mounting-calibration)
 - [Yaw Reset](#yaw-reset)
-
-*Updated and edited by Amebun.*

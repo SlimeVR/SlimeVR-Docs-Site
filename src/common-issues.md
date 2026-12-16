@@ -28,7 +28,7 @@ From there, switch the setting called "Network Profile Type" to "Private Network
 ![network2](assets/img/network_private_2.png)
 
 ## Feeder App window closes immediately after opening
-This is intended behaviour on later versions—the Feeder app continues to run in the background after the window auto-closes. 
+This is intended behaviour on later versions—the Feeder app continues to run in the background after the window auto-closes.
 
 ## The SlimeVR Server won't start
 
@@ -256,5 +256,3 @@ For more information, checkout this [github issue](https://github.com/SlimeVR/Sl
 
 * [BNO08X calibration documentation](https://xdevs.com/doc/CEVA/BNO080-BNO085-Sesnor-Calibration-Procedure.pdf)
 * [MPU-9250 product specification](https://invensense.tdk.com/wp-content/uploads/2015/02/PS-MPU-9250A-01-v1.1.pdf)
-
-*Created and updated by [calliepepper](https://github.com/calliepepper), edited by [emojikage](https://github.com/deiteris), [spazzwan](https://github.com/Spazznyan), [butterscotch.v](https://github.com/ButterscotchV), [Smeltie](https://github.com/smeltie), and [Aed](https://github.com/Aed-1). Majorly reformatted and updated by Amebun.*

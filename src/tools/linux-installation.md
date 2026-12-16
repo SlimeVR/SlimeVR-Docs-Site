@@ -189,5 +189,3 @@ Example of the final directory structure:
 Once everything is all set up, all you need to do to run it is execute the AppImage and it should run everything else on its own.
 
 Note: Only tested on Debian and Ubuntu, if you use Arch please ping lordbagel42 in the SlimeVR Discord server.
-
-*Created by butterscotch.v*

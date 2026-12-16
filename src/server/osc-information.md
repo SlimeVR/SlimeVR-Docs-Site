@@ -21,7 +21,7 @@ For a fully up to date list you can check VRChat's official wiki [here](https://
 
 # OSC Setup
 
-Once you have set up your trackers and mounted them correctly, you can set up OSC. In the SlimeVR Server, navigate to Settings > OSC > VRChat OSC Trackers and enable OSC. 
+Once you have set up your trackers and mounted them correctly, you can set up OSC. In the SlimeVR Server, navigate to Settings > OSC > VRChat OSC Trackers and enable OSC.
 
 ### Software directly on quest
 If the server is [running on the Quest](../tools/mobile-installation.md), leave the address as 127.0.0.1.
@@ -46,5 +46,3 @@ You can verify that the trackers are being seen by VRChat by selecting "OSC Debu
 Walk over to a mirror, open the quick menu, and press "Calibrate FBT". Make a T-Pose, lining yourself up with the T-Pose in the mirror. Press reset on the server (unless you're running it on your Quest). Pull both triggers, and you're done!
 
 Note: If SlimeVR is running on your Quest and the trackers are initially misaligned, you can navigate to the IK settings in VRChat's quick menu and press "Auto-Center OSC Trackers" once or twice.
-
-_Created by lordbagel42, Smeltie. SlimeVR OSC implementation by erimel._

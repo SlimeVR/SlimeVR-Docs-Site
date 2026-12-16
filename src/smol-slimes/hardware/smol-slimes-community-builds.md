@@ -369,8 +369,6 @@ The Ibis Chrysalis case is listed as non-stacked, as it requires the "Chrysalis"
   - Is it compatible with a dock? / Does it include a dock?
 - Submit your case by opening a pull request.
 
-_Created by Shine Bright ✨ and [Depact](https://github.com/Depact)_
-
 <style>
 .case-image img {
   min-width: 150px

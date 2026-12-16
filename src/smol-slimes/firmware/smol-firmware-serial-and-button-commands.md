@@ -37,7 +37,3 @@
 * Pairing Mode - Press and Hold for 1s while off
 * Deep Sleep - Press and Hold for 1s while on
 * DFU Bootloader - Hold while connecting via USB
-
----
-
-*Created by Shine Bright ✨, [Depact](https://github.com/Depact) and [Seneral](https://github.com/Seneral). Edited by [Brisfknibis](https://github.com/brisfknibis).*

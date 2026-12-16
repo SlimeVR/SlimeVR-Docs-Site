@@ -73,7 +73,7 @@ You will need various tools to be able to put together a tracker. You may have t
 * (Optional) Brass sponge and holder or wet sponge. To easily clean and maintain soldering iron
 * (Optional) Fume extractor. To handle the smoke and fumes from soldering
 
-Please note: Ensure you do not buy solder intended for plumbing fixtures. Plumbing solder is usually acid-core, which can corrode PCBs and electronic components. 
+Please note: Ensure you do not buy solder intended for plumbing fixtures. Plumbing solder is usually acid-core, which can corrode PCBs and electronic components.
 
 If using leaded solder, make sure to wash your hands afterward and clean your work surface (and anything else you touched) before putting food down or eating.
 
@@ -152,7 +152,6 @@ Some parts are known to arrive DOA — including 1-2 spares in your order is rec
 - Charging Board - TP4056
 - IMU (Most notably MPU, BMI160)
 
-*Created by Carl (<https://github.com/carl-anders>), edited by calliepepper, nwbx01, Smeltie, and Amebun*
 <script src="../assets/js/diy.js"></script>
 <style>
     @media (min-width: 50rem) {
@@ -162,7 +161,6 @@ Some parts are known to arrive DOA — including 1-2 spares in your order is rec
         width:250px;
     }
     td:first-of-type {
-    border-left: 1px solid #eeebee;
+        border-left: 1px solid #eeebee;
     }
 </style>
-

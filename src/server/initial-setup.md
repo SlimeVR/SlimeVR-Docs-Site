@@ -43,5 +43,3 @@ Depending on what IMU you are using, you will need to calibrate them in differen
 1. In SlimeVR Server, you should see the rotation change for your headset and controllers as you move them around:
 
    ![Image of trackers in SlimeVR](../assets/img/HMD_position.png)
-
-*Created by Eiren, edited by adigyran, calliepepper, emojikage and nwbx01, styled by calliepepper.*

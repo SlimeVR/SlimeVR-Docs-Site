@@ -1,6 +1,6 @@
 # DIY Straps Components
 
-This page covers parts used to assemble DIY straps for both WiFi and Smol slime trackers. 
+This page covers parts used to assemble DIY straps for both WiFi and Smol slime trackers.
 
 Parts ratings are based testing and feedback from within the SlimeVR community.
 
@@ -155,7 +155,7 @@ A ready-made support garment designed to stay firmly in place on the leg. The bu
 ### Measuring Band Length for Making Straps
 
 ##### What You Need
-- Soft measuring tape  
+- Soft measuring tape
 
 ##### 1. Measure Placement Areas
 Wrap the band **snug, not tight** around each [spot of tracker placement](#tracker-placement). Keep the band flat and level.
@@ -171,7 +171,7 @@ Bands should:
 - Not restrict circulation.
 - Have **5 cm** of adjustment.
 
-**Example:**  
+**Example:**
 5 meters of elastic band are generally enough to make 6 straps for an average man wearing European size XL.
 
 ## 🔒 Buckle
@@ -492,7 +492,7 @@ Keeper loop is fixed or movable loop that holds the loose end of the strap flat 
 
 #### 🟢 PETG
 - **Strength**: 🟢 Good impact resistance, less brittle than PLA.
-- **Durability**: 
+- **Durability**:
   - Holds up well to repeated use and sweat exposure.
   - Generally has stronger layer adhesion than PLA.
 - **Issues**: In filament form absorbs moisture. Moisture causes print defects. Store and handle dry.
@@ -527,16 +527,12 @@ Ideas:
 
 ## Contributing
 
-Want to share your own DIY strap design, tip, or resource?  
+Want to share your own DIY strap design, tip, or resource?
 We welcome community contributions!
 
-- **How to contribute:**  
+- **How to contribute:**
   - Suggest changes, share your ideas and experience in the [SlimeVR Discord](https://discord.gg/slimevr) -> [Suggestions on strap improvements](https://discord.com/channels/817184208525983775/1202031023945416725) channel.
   - Or, open a pull request on the [SlimeVR Docs GitHub repository](https://github.com/SlimeVR/SlimeVR-Docs-Site).
 
 When contributing, please include clear photos, a description, and any relevant links or files.
 Your contribution helps make VR more accessible and easier to build for everyone!
-
----
-
-*Created by smeltie, tomyum3dp, fadetoblk27, and Depact*

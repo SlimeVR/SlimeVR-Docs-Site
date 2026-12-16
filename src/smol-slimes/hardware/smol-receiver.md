@@ -307,7 +307,3 @@ Refer to <a href="./smol-tracker.md#schematics">Smol Schematics -> Antenna (extr
     </tbody>
   </table>
 </div>
-
-<hr/>
-
-*Created by Shine Bright ✨, [Depact](https://github.com/Depact) and [Seneral](https://github.com/Seneral)*

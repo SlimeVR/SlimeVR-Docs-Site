@@ -65,14 +65,14 @@ V3 extends V2 and significantly reduces sliding during activities like dancing, 
 
 **Assembly Steps**
 
-1. Wrap the band **snug, not tight** around each [spot of tracker placement](../../diy/diy-strap-components.md#tracker-placement). 
+1. Wrap the band **snug, not tight** around each [spot of tracker placement](../../diy/diy-strap-components.md#tracker-placement).
 <br>Keep the band flat and level.
 <br>Add 10 cm to each measurement. You can always cut down, but you need to leave enough to be able to adjust.
 2. Cut the band using your measurement.
   -  Consider sealing cut edges with heat to reduce fraying, so when you put edges through buckles and a slides, band material not falls apart easily.<br/>
      Be cautious if decide to thermally seal cut edges.<br/>
-       - Melting edges of synthetic cloth may drop melted material on skin and cause pain. 
-       - Avoid creating a fire hazard. 
+       - Melting edges of synthetic cloth may drop melted material on skin and cause pain.
+       - Avoid creating a fire hazard.
        - Avoid breathing synthetic smoke from band.
 
 3. Put the case to the middle of the band. Silicone webbing side to skin, opposite of tracker face side.
@@ -316,7 +316,7 @@ Velcro patch sewn onto strap, adhesive side of velcro tape stuck to case bottom.
 
 ### 🚫 Not Recommended
 
-#### 🚫 Depact 30mm Elastic Band Smol Strap V2 
+#### 🚫 Depact 30mm Elastic Band Smol Strap V2
 
 _Design by Depact_
 
@@ -415,16 +415,12 @@ This setup is extremely minimal. It's recommended to replace the buckle with a g
 
 ## Contributing
 
-Want to share your own DIY strap design, tip, or resource?  
+Want to share your own DIY strap design, tip, or resource?
 We welcome community contributions!
 
-- **How to contribute:**  
+- **How to contribute:**
   - Suggest changes, share your ideas and experience in the [SlimeVR Discord](https://discord.gg/slimevr) -> [Suggestions on strap improvements](https://discord.com/channels/817184208525983775/1202031023945416725) channel.
   - Or, open a pull request on the [SlimeVR Docs GitHub repository](https://github.com/SlimeVR/SlimeVR-Docs-Site).
 
 When contributing, please include clear photos, a description, and any relevant links or files.
 Your contribution helps make VR more accessible and easier to build for everyone!
-
-<hr/>
-
-*Created by Shine Bright ✨ and [Depact](https://github.com/Depact)*

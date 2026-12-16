@@ -91,5 +91,3 @@ As SlimeVR is open source and has roots in the idea of experimentation and explo
 Note that these options vary depending on make and model (for example, third-party Joy-Cons almost never work). Users commonly experience issues with connection stability, application crashes, and other limitations. Phone or Joy-Con straps must also be sourced based on the object’s shape, size, and mounting location.
 
 If you have any problems, feel free to reach out on the [SlimeVR discord](https://discord.gg/SlimeVR).
-
-*Written by adigyran and calliepepper; edited by QuantumRed#0001, calliepepper, Spazzwan emojikage, nwbx01, and tomyum3dp; styled by calliepepper. Reformatted and rewritten by Amebun to meet December 2025 standards.*

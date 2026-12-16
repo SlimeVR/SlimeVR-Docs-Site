@@ -39,5 +39,3 @@ Check `info` command output. If it contains `IMU: None` and the IMU is soldered,
 
 If the IMU is soldered correctly, try testing continuity with a multimeter or resolder the connections.
 <hr/>
-
-*Created by Shine Bright ✨, [Depact](https://github.com/Depact) and [Seneral](https://github.com/Seneral), formatted by otter_oasis.*

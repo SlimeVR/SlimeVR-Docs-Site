@@ -101,10 +101,6 @@ Once gathered parts those steps remain to build fully functional set:
 2. [Smol Flashing Firmware](../firmware/smol-flashing-firmware.md)
 3. [Smol Pairing & Calibration](../firmware/smol-pairing-and-calibration.md)
 
-<hr/>
-
-*Created by Shine Bright ✨ and [Depact](https://github.com/Depact)*
-
 <script type="module" src="../assets/js/smol-building-calculator/index.js"></script>
 
 <style>
