@@ -280,3 +280,39 @@ img ~ em {
     }
 }
 
+blockquote.blockquote-tag {
+    padding-left: 0;
+    padding-top: 0;
+    padding-bottom: 1rem;
+    background: var(--theme-hover);
+
+    & > .blockquote-tag-title {
+        padding: 0.8rem;
+        padding-left: 1.4rem;
+        background: var(--blockquote-title-color);
+    }
+
+    & > :not(:first-child) {
+        padding-left: 1.2rem;
+    }
+
+    &.blockquote-tag-note {
+        --blockquote-title-color: rgba(68, 138, 255, 0.1);
+    }
+
+    &.blockquote-tag-warning {
+        --blockquote-title-color: rgba(255, 145, 0, 0.1);
+    }
+
+    &.blockquote-tag-caution {
+        --blockquote-title-color: rgba(255, 23, 68, 0.1);
+    }
+
+    &.blockquote-tag-important {
+        --blockquote-title-color: rgba(211, 171, 255, 0.1);
+    }
+
+    &.blockquote-tag-tip {
+        --blockquote-title-color: rgba(9, 202, 9, 0.1);
+    }
+}
