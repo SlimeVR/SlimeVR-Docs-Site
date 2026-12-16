@@ -305,16 +305,9 @@ Some of the supported sensor modules are described on the [IMU Comparison page](
 
 ### Button
 
-Push buttons and momentary switches are utilized to control the tracker.
+Push buttons and momentary switches are utilized to control the tracker. Button action depends on the number of presses in presses combinations. The reset button is designed to support all functionalities. 
 
-Button action depends on the number of presses in presses combinations. The reset button is designed to support all functionalities. 
-
-The functions of button:
-- Reset
-- Calibration
-- Pairing
-- Deep Sleep
-- Entering DFU Mode
+Refer to [Smol Serial and Button Commands -> Button Shortcuts](../firmware/smol-firmware-serial-and-button-commands.md) for button shortcuts.
 
 If a user-specified button (SW0) is defined, it will be utilized instead.
 
