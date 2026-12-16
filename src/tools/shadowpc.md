@@ -26,16 +26,13 @@ Steps to setup:
 1. Launch your VR game.
 1. Success!
 
-```admonish note
-If you are using Smol/Receiver based Slimes:
-Replace Step 4 by plugging your Dongle/Receiver into your PC.
-Replace Step 5 and 6 by using [EsbImuReceiverToLAN](https://github.com/Sebane1/EsbImuReceiverToLAN/releases/tag/1.4.0.0)
-```
+> [!NOTE]
+> If you are using Smol/Receiver based Slimes:
+> Replace Step 4 by plugging your Dongle/Receiver into your PC.
+> Replace Step 5 and 6 by using [EsbImuReceiverToLAN](https://github.com/Sebane1/EsbImuReceiverToLAN/releases/tag/1.4.0.0)
 
 Disabling video buffering in virtual desktop may improve latency.
 Having a fast connection will improve your experience.
 Upload speed and latency is very important for a good experience as well.
 
 *This guide was written by various community members, ShadowPC is not affiliated with SlimeVR.*
-
-*Original write up: blaineam, Edited for Docs usage by: smeltie, Updated to reflect recent ShadowPC client changes by blaineam. Updated again by Amebun based on community testing and feedback.*

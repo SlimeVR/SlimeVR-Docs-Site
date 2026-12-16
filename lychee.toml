@@ -1,5 +1,12 @@
-root_dir = "src"
+offline = true
+include_fragments = "anchor-only"
+no_progress = true
 
-exclude_path = ["node_modules", "book"]
+root_dir = "book"
 
-include_verbatim = true
+exclude_path = ['print\.html$', 'es-419']
+
+# Sort-of hacky way to disallow full links to docs.slimevr.dev. Lychee can't really check these as far as I can tell.
+remap = [
+    '^https?://docs\.slimevr\.dev(/.*)?$ file://USE-A-RELATIVE-LINK-INSTEAD-OF-docs.slimevr.dev$1',
+]

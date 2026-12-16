@@ -1,6 +1,5 @@
-```admonish danger
-The compliance information only applies to official trackers purchased from SlimeVR.
-```
+> [!CAUTION]
+> The compliance information only applies to official trackers purchased from SlimeVR.
 
 ## FCC COMPLIANCE
 

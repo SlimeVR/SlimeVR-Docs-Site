@@ -70,11 +70,10 @@ This bypasses the need to manually set the bone lengths, although it is still po
 
 ### How to Use
 
-```admonish warning
-- Make sure the headset is ON and worn on your head during this process.
-- If you use an standalone headset, remember to enable the Guardian/Boundary as SlimeVR can't get your height correctly otherwise.
-- During the recording, you **must** keep your heels in the same position, otherwise the resulting values will be invalid.
-```
+> [!WARNING]
+> - Make sure the headset is ON and worn on your head during this process.
+> - If you use an standalone headset, remember to enable the Guardian/Boundary as SlimeVR can't get your height correctly otherwise.
+> - During the recording, you **must** keep your heels in the same position, otherwise the resulting values will be invalid.
 
 #### Text guide
 
@@ -252,7 +251,5 @@ autoBone:
 | `randSeed`                    | Long Integer | `4`           | The seed to use for randomization to make it predictable between runs |
 
 [1]: https://wikipedia.org/wiki/Hyperparameter_optimization "Wikipedia - In machine learning, hyperparameter optimization or tuning is the problem of choosing a set of optimal hyperparameters for a learning algorithm."
-
-*Created by butterscotch.v, eiren and calliepepper, edited and styled by calliepepper, erimel, emojikage, butterscotch.v, zrock35  and spazzwan.*
 
 <script src="../assets/js/bp.js"></script>

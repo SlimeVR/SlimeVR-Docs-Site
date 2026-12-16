@@ -13,7 +13,7 @@ Builds that are not open-source or lack sufficient documentation to be replicate
 
 ## Stacked Community Builds
 
-In stacked designs IMU sits on top of board. This allows easy swap of cases, if battery also fit.
+In stacked designs, the IMU sits on top of the board. This makes the tracker smaller and easier to build.
 
 <div class="table-wrapper">
   <table class="transform-table-to-list-on-mobile table-sort table-arrows">
@@ -167,9 +167,8 @@ In stacked designs IMU sits on top of board. This allows easy swap of cases, if 
 ## Non Stacked Community Builds
 
 
-```admonish note
-Ibis Chrysalis listed as non stacked, as it require "Chrysalis" shield. It makes it incompatible with other stacked cases, and it's cases are incompatible with stacked designs, that not use this shield.
-```
+> [!NOTE]
+> The Ibis Chrysalis case is listed as non-stacked, as it requires the "Chrysalis" shield. This makes it incompatible with other stacked cases. It is also incompatible with other stacked designs that do not use this shield.
 
 <div class="table-wrapper">
   <table class="transform-table-to-list-on-mobile table-sort table-arrows">
@@ -368,8 +367,6 @@ Ibis Chrysalis listed as non stacked, as it require "Chrysalis" shield. It makes
   - What battery size/type does it use?
   - Is it compatible with a dock? / Does it include a dock?
 - Submit your case by opening a pull request.
-
-_Created by Shine Bright ✨ and [Depact](https://github.com/Depact)_
 
 <style>
 .case-image img {

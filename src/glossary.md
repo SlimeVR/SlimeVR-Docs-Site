@@ -1,7 +1,6 @@
 # SlimeVR Terminology / Glossary
-```admonish warning
-Definitions provided in this page are relative to their use in this documentation and for SlimeVR. They may be inaccurate or lack information relative to other, non-SlimeVR projects.
-```
+> [!WARNING]
+> Definitions provided in this page are relative to their use in this documentation and for SlimeVR. They may be inaccurate or lack information relative to other, non-SlimeVR projects.
 
 ## Table Of Contents
 
@@ -41,21 +40,6 @@ The SlimeVR driver for SteamVR that sends the [VR Headset](#vr-headset) position
 - SlimeVR Driver
 
 ### Related Terms {#steamvr-driver-related}
-
-- [SlimeVR Server](#slimevr-server)
-
-## Feeder App
-
-The feeder app is a program that connects to SteamVR and forwards tracker data from external sources to the [SlimeVR Server](#slimevr-server). The trackers forwarded are generally VR controllers, Vive trackers, or Tundra trackers.
-
-It is a common misconception that the feeder app also forwards the [VR Headset](#vr-headset) tracking data, but that is done by the [SteamVR Driver](#steamvr-driver).
-
-### Synonyms {#feeder-app-synonyms}
-
-- SlimeVR Feeder
-- Feeder
-
-### Related Terms {#feeder-app-related}
 
 - [SlimeVR Server](#slimevr-server)
 
@@ -183,5 +167,3 @@ An acronym for Inertial Measurement Unit. It is a type of integrated circuit tha
 - [Full Reset](#full-reset)
 - [Mounting Calibration](#mounting-calibration)
 - [Yaw Reset](#yaw-reset)
-
-*Updated and edited by Amebun.*

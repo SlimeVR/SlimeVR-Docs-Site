@@ -1,9 +1,8 @@
 # Not Recommended Cases Designs
 # Obsolete Community-built Cases
 
-```admonish info
-If you are looking for official cases as a replacement or for official DIY kits [those can be found here!](https://shop.slimevr.dev/products/copy-of-slimevr-main-case-pc-plastic).
-```
+> [!NOTE]
+> If you are looking for official cases as a replacement or for official DIY kits [those can be found here](https://shop.slimevr.dev/products/copy-of-slimevr-main-case-pc-plastic)!
 
 The SlimeVR community has built a huge number of cases for style, internals and purpose. If you wish to add your case to this page, please fork the docs on Github.
 
@@ -14,9 +13,8 @@ The SlimeVR community has built a huge number of cases for style, internals and 
 
 ## Obsolete/Not Recommended Case Designs
 
-```admonish warning
-These cases are not recommended for new builds due to size, internal geometry, or reliance on no longer recommended or supported DIY configurations.
-```
+> [!WARNING]
+> These cases are not recommended for new builds due to size, internal geometry, or reliance on no longer recommended or supported DIY configurations.
 
 ### Shine Bright's Hyperion PCB Case
 
@@ -282,7 +280,7 @@ Modified, refined and with a few feature additions by Rosdayle
      src="https://raw.githubusercontent.com/strnadik/SlimeVR-SlimeCon/main/pictures/Slimecon.gif"
      alt="Case">
 
-* Thin, Joy-Con–sized form factor
+* Thin, Joy-Con-sized form factor
 * Custom quick-solder PCB
 * Compatible with widely available Joy-Con velcro pouches
 * TP4056 USB-C charging module

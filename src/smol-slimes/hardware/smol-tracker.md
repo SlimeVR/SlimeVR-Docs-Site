@@ -139,9 +139,8 @@ Buttons and slide switches are recommended but not required. Buttons can be adde
   class="chip"
 ></div>
 
-```admonish warning
-The INT pin is required, even if the tracker is not sleep enabled.
-```
+> [!WARNING]
+> The INT pin is required, even if the tracker is not sleep enabled.
 
 ## Tracker Parts
 
@@ -217,10 +216,9 @@ The INT pin is required, even if the tracker is not sleep enabled.
   </table>
 </div>
 
-```admonish warning
-A wrong pull-up resistor on black nRF52840 boards can mean up to 80% worse battery drain while powered off.
-You can also remove the resistor.
-```
+> [!WARNING]
+> A wrong pull-up resistor on black nRF52840 boards can mean up to 80% worse battery drain while powered off.
+> You can also remove the resistor.
 
 ### 🧭 Inertial Measurement Units
 
@@ -344,9 +342,8 @@ Notes:
 
 ### 📏 Kapton Tape (Stacked Only)
 
-```admonish warning
-Do not skip this part when making stacked smol trackers.
-```
+> [!WARNING]
+> Do not skip this part when making stacked smol trackers.
 
 It is placed between the board and the IMU, on the back of the IMU, to prevent shorts and protect components.
 
@@ -354,19 +351,15 @@ It is placed between the board and the IMU, on the back of the IMU, to prevent s
 
 Tracker require straps or mounting solutions for practical use.
 
-Community-designed strap solutions can be found on the  
+Community-designed strap solutions can be found on the
 [Smol Strap Designs](./smol-slimes-strap-designs.md) page.
 
 ### 📦 Case
 
 Case protect components, improve durability, and make trackers easier to mount or wear.
 
-Community-designed cases can be found on the  
+Community-designed cases can be found on the
 [Smol Community Builds](./smol-slimes-community-builds.md) page.
-
----
-
-*Created by Shine Bright ✨, [Depact](https://github.com/Depact), [Aed](https://github.com/Aed-1), and [Seneral](https://github.com/Seneral) with images from [Meia](https://github.com/kounocom) and [Firmata](https://github.com/Firmatorenio)*
 
 <link rel="stylesheet" href="../assets/css/smol-slimes.css" />
 <link rel="stylesheet" href="../assets/css/smol-tracker-schematics.css" />

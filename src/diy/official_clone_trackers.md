@@ -51,7 +51,7 @@ To flash the firmware you will need:
 - USB-C cable with data pins (official SlimeVR cable is recommended).
 - Paperclip or tweezers to bridge a connection on the PCB.
 
-Flashing the firmware for these official trackers is practically identical to the process of [flashing DIY trackers](https://docs.slimevr.dev/firmware/README.md).
+Flashing the firmware for these official trackers is practically identical to the process of [flashing DIY trackers](../firmware/index.md).
 A link to the online flasher with all the settings pre-configured can be found [here](https://slimevr-firmware.bscotch.ca/?config=eyJib2FyZCI6eyJ0eXBlIjoiQk9BUkRfU0xJTUVWUiIsInBpbnMiOnsiaW11U0RBIjoiMTQiLCJpbXVTQ0wiOiIxMiIsImxlZCI6IjIifSwiZW5hYmxlTGVkIjp0cnVlfSwiaW11cyI6W3sidHlwZSI6IklNVV9CTk8wODUiLCJpbXVJTlQiOiIxNiIsImVuYWJsZWQiOnRydWUsInJvdGF0aW9uIjoiMjcwIn0seyJlbmFibGVkIjp0cnVlLCJ0eXBlIjoiSU1VX0JOTzA4NSIsInJvdGF0aW9uIjoiMjcwIiwiaW11SU5UIjoiMTMifV0sImJhdHRlcnkiOnsidHlwZSI6IkJBVF9FWFRFUk5BTCIsInJlc2lzdGFuY2UiOjE4MCwicGluIjoiMTcifSwidmVyc2lvbiI6IlNsaW1lVlIvbWFpbiJ9).
 If the link does not work or the settings don't show up right after clicking you can find the manual settings a little further down in this section.
 As opposed to DIY trackers the official trackers need to be started in flash mode. You can do this by bridging the pads on the top side of the PCB as show below:
@@ -77,7 +77,7 @@ IMU Rotation should be set at 270 for both in case of the official setup using t
 
 </details>
 
-## Final Assembly  
+## Final Assembly
 For final assembly we would like to refer to the official SlimeVR repair guide. This contains information regarding both assembly and disassembly. On an additional note, the sticky foam pad usually sits on the printed side of the battery (in the case of production units).
 
 <div class="video-container">
@@ -107,6 +107,3 @@ Place the bottom case halve on the assembled top halve.
 Screw the m3 screws into the cases to securely close it up, be careful not to pinch the battery cable!
 Place the sticker on the back.
 </details>
-
----
-*Created by Smeltie*

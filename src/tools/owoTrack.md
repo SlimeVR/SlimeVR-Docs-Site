@@ -1,7 +1,7 @@
 # owoTrack App
 
 owoTrack is a mobile application that can be used for VR tracking using your phone.
-The application uses SlimeVR Server for tracking. To set up SlimeVR Server, refer to [SlimeVR setup guide](../server/README.md).
+The application uses SlimeVR Server for tracking. To set up SlimeVR Server, refer to [SlimeVR setup guide](../server).
 
 If you're using trackers/phones with owoTrack app for tracking, there is minimum amount of 5 trackers/phones for full body tracking. One phone can be used if you want only waist tracking. Waist tracking can also work with [owoTrack SteamVR driver](https://github.com/abb128/owo-track-driver), without SlimeVR.
 
@@ -17,8 +17,6 @@ Your PC and trackers/phones should connected to the same local network.
 Android build available on Google Play: [https://play.google.com/store/apps/details?id=org.ovrgyrotrackersync](https://play.google.com/store/apps/details?id=org.ovrgyrotrackersync)
 
 IOS build available on the App Store: [https://apps.apple.com/au/app/owotrack/id1563711037](https://apps.apple.com/au/app/owotrack/id1563711037)
-
-Created by ferdimarti#2111
 
 ## FAQ
 
@@ -36,13 +34,13 @@ You can't. You will have a bad time, and that's not our fault. Your knees won't 
 
 ### I try to run SlimeVR but nothing happens. Why?
 
-Refer to the [SlimeVR setup guide](../server/README.md) for how to set up SlimeVR.
+Refer to the [SlimeVR setup guide](../server) for how to set up SlimeVR.
 
 ### My trackers are connected to the SlimeVR Server, but they are not moving in SteamVR
 
 ​Make sure you have the correct roles selected in the SlimeVR Server for your trackers/phones. They should be Waist, Left Uppper Leg, Right Uppper Leg, Left Lower Leg and Right Lower Leg.
 
-To learn how to set up tracker roles, refer to [SlimeVR setup guide](../server/README.md).
+To learn how to set up tracker roles, refer to [SlimeVR setup guide](../server).
 
 ### My controller is a tracker. How do I fix this?
 
@@ -52,7 +50,7 @@ To learn how to set up tracker roles, refer to [SlimeVR setup guide](../server/R
 1. In the tracker list, find the ones named `/devices/SlimeVR/SlimeVRTracker#` and give them the roles WAIST, LEFT_FOOT, RIGHT_FOOT from top to bottom.
 1. Restart SteamVR.
 
-To learn how to set up tracker roles, refer to [SlimeVR setup guide](../server/README.md).
+To learn how to set up tracker roles, refer to [SlimeVR setup guide](../server).
 
 ### In what order should I start SteamVR and SlimeVR Server?
 
@@ -66,7 +64,7 @@ The order does not matter.
 
 To check your IP address, you can open the PowerShell window or Command Prompt window (cmd.exe) and execute `ipconfig` command and get your PC IPv4 address field - for example 192.168.1.2 and put it in owoTrack app.
 
-If you're using an iPhone, check that **OwOTrack** can communicate with devices on your local network. 
+If you're using an iPhone, check that **OwOTrack** can communicate with devices on your local network.
 You can find this in **Settings** > **Privacy** > **Local Network**, ensure that the toggle next to **OwOTrack** is on.
 
 ### I have an iPhone and it disconnects after 10 minutes
@@ -98,5 +96,3 @@ This is expected behavior, check if trackers present in VR.
 ### Other issues
 
 You may also need to set correct firewall settings for owoTrack to work correctly. Download [firewall.bat](../files/firewall.bat), move it to a directory without spaces or symbols in its name and run the bat file as administrator.
-
-*Created by adigyran with help of mightygood, edited and styled by calliepepper and emojikage*

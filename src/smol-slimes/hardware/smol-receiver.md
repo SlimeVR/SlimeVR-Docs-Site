@@ -175,9 +175,8 @@ These dongles are equipped with relatively well-optimized PCB antennas. For impr
 ## 📡 Microcontrollers Modified Into USB Dongles
 
 #### 🚫 Option 1: Unmodified Board {#option-1-unmodified-board}
-```admonish warning
-Not recommended due to the simplicity of upgrading to a modified version.
-```
+> [!WARNING]
+> Not recommended due to the simplicity of upgrading to a modified version.
 
 Consist of <a href="#-microcontrollers-modified-into-usb-dongles">ProMicro nRF52840</a> or <a href="#-microcontrollers-modified-into-usb-dongles">Seeed Studio XIAO nRF52840</a>.
 
@@ -203,9 +202,8 @@ Recommended due to a good balance between build difficulty, performance, and cos
   Example receiver from <a href="./smol-slimes-community-builds.md#LyallUlric-Stacked-SmolSlime-build">LyallUlric's Stacked SmolSlime build</a>, equipped with an OOTDTY 2.4G/5.8G Dual Band Antenna.
 </div>
 
-```admonish info
-Refer to <a href="./smol-tracker.md#schematics">Smol Schematics -> Antenna (extra option)</a> for the area to remove and solder the IPEX or SMA connector.
-```
+> [!NOTE]
+> Refer to <a href="./smol-tracker.md#schematics">Smol Schematics -> Antenna (extra option)</a> for the area to remove and solder the IPEX or SMA connector.
 
 ##### Community-Tested Antennas
 
@@ -243,7 +241,7 @@ Refer to <a href="./smol-tracker.md#schematics">Smol Schematics -> Antenna (extr
 </div>
 
 
-###### IPX–SMA Conversion Setup
+###### IPX-SMA Conversion Setup
 
 <div class="table-wrapper">
   <table>
@@ -307,7 +305,3 @@ Refer to <a href="./smol-tracker.md#schematics">Smol Schematics -> Antenna (extr
     </tbody>
   </table>
 </div>
-
-<hr/>
-
-*Created by Shine Bright ✨, [Depact](https://github.com/Depact) and [Seneral](https://github.com/Seneral)*

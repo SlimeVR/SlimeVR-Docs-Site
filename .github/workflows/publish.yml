@@ -40,7 +40,7 @@ jobs:
             - name: Install mdbook
               uses: taiki-e/install-action@v2
               with:
-                  tool: mdbook@0.4.51,mdbook-toc@0.14.2,mdbook-i18n-helpers@0.3.6,mdbook-admonish@1.20.0,lychee@0.24.2,mdbook-linkcheck@0.7.7,cargo-alias-exec
+                  tool: mdbook@0.5.4,mdbook-toc@0.15.4,mdbook-i18n-helpers@0.4.0,lychee@0.24.2
 
             - name: Build course in English
               run: mdbook build -d book
@@ -51,7 +51,7 @@ jobs:
             - name: Generate sitemap
               run: |
                   cd book
-                  npx sscli --no-clean --base https://docs.slimevr.dev
+                  npx sscli --urls raw --base https://docs.slimevr.dev
 
             - name: Build all translations
               # Easier to edit a bash array from here.

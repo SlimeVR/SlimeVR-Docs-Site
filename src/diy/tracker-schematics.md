@@ -4,6 +4,9 @@ If you are new to DIY projects it is recommended to use a carrier PCB like [Shin
 
 If you are using wires to assemble your trackers it is generally recommended to use 28AWG shielded, stranded wiring. Alternatively, you can salvage shielded wires out of various disused cables you might have, such as VGA cables, Ethernet, or USB.
 
+> [!IMPORTANT]
+> SPI is the preferred protocol due to its better performance and energy efficiency. As a result, I2C may eventually be phased out and might not be supported in future firmware updates. Note that the magnetometer is not yet available over SPI.
+
 ## Wemos D1 Mini
 
 <ul>
@@ -89,7 +92,5 @@ If you are using a ribbon cable or similar layout, use the following cable layou
 If you are using a twisted pair cable or similar layout, use the following cable layout as a reference:
 
 ![Twisted pair cable I2C layout](../assets/img/twisted_pair.png)
-
-*Code put together by Carl (<https://github.com/carl-anders>), with images made by Lune#0241, nwbx01, Meia, Aed, Reclusious#2022, and puppy sky thanks to the help of the whole DIY community. Doc page integration by emojikage. Edited by calliepepper, Aed, Amebun, and puppy sky. Thanks to snapchat_hotdog for the testing on the extension lengths.*
 
 <script src="../assets/js/schematics.js"></script>

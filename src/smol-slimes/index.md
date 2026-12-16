@@ -1,8 +1,7 @@
 <link rel="stylesheet" href="assets/css/smol-slimes.css">
 
-```admonish warning
-**Disclaimer:** This project is highly experimental. These devices may be incompatible with older versions of the SlimeVR Server and could require frequent firmware updates. Nothing is final at this stage, including hardware, firmware, and communication protocols.
-```
+> [!WARNING]
+> **Disclaimer:** This project is highly experimental. These devices may be incompatible with older versions of the SlimeVR Server and could require frequent firmware updates. Nothing is final at this stage, including hardware, firmware, and communication protocols.
 
 # Smol (nRF-Based) vs Normal ESP (WiFi-Based) SlimeVR Trackers
 Currently, Official SlimeVR trackers and most DIY trackers connect to the SlimeVR Server via a 2.4 Ghz WiFi network. Smol Trackers change this by communicating wirelessly with a dongle plugged into the user’s computer/headset/phone, removing the need for an available WiFi network.
@@ -63,16 +62,16 @@ Smol Trackers have the additional benefit of a much smaller PCB, leading to an a
 
 #### An Official Tracker (left) and Ibis 2.0 Smol Tracker (right)
  <img src="assets/img/size_comparison.webp" loading="lazy" />
- 
+
 *Image by Zrock35. Note that the Ibis 2.0 Tracker pictured is roughly 3 cm by 3 cm and weighs 10 grams.*
 
 ### 3. DIY differences
-*This is explained in greater detail in the respective DIY guides for [WiFi-based](../diy/README.md) and [nRF-based](hardware/hardware-index.md) trackers.*
+*This is explained in greater detail in the respective DIY guides for [WiFi-based](../diy/index.md) and [nRF-based](hardware/hardware-index.md) trackers.*
 - WiFi-based trackers currently require a carrier PCB, an IMU board, and a charging board, alongside a battery.
 - A typical Stacked Smol set consists of five or more trackers connected to one or more receivers.
   - Trackers based on nRF52840 boards, with one IMU and battery per board
   - Receivers, aka dongles, are required to connect trackers to the server. These are also typically based on nRF52840 or nRF54L boards.
-  - For more information, see the [official Smol documentation](https://docs.slimevr.dev/smol-slimes/hardware/README.md)
+  - For more information, see the [official Smol documentation](../smol-slimes/hardware/hardware-index.md)
 
 ### 4. Standalone Compatible?
 Yes, Smol Trackers are compatible with standalone VRChat.
@@ -81,12 +80,10 @@ An OTG adapter is required if the device running SlimeVR does not have a USB-A p
 The Open Sound Control (OSC) protocol must be configured in SlimeVR to send tracking data from the server over WiFi to standalone VRChat.
 
 ## I heard Butterfly. What's that?
-### 🦋 Introducing the Butterfly Tracker – SlimeVR's Official Smol Tracker
+### 🦋 Introducing the Butterfly Tracker: SlimeVR's Official Smol Tracker
 Looking for something simpler than building your own? The Butterfly Tracker will be SlimeVR’s official take on the Smol Tracker—ultra-thin, lightweight, and ready to use out of the box.
 
 <img src="assets/img/ect/Butterfly_Tracker.webp" alt="SlimeVR's Butterfly Tracker">
 
 🔗 Learn more and view the campaign on <a href="https://www.crowdsupply.com/slimevr/slimevr-butterfly-trackers" target="_blank">CrowdSupply</a>.
 <hr/>
-
-*Created by Shine Bright ✨, Amebun, [Depact](https://github.com/Depact) and [Seneral](https://github.com/Seneral)*

@@ -10,7 +10,7 @@ To set up reset bindings using the built-in bindings provider, do the following:
 
 1. Head over to your SteamVR settings (make sure "Advanced Settings" is enabled).
 2. Go to Controllers > "Show Binding UI" > "Show More Applications".
-3. Scroll down and select "SlimeVR-Bindings-Provider".
+3. Find and select "SlimeVR".
 4. Click the plus icon to the right of the button you'd like to use for triggering the reset.
 5. Select the Button mode.
 6. Set one of the inputs (Click/Touch, or Long/Held/Touch which are visible after clicking More options) to the reset you'd like to trigger.
@@ -146,5 +146,3 @@ return
 - OpenVR Advanced Settings' keybinds may not work well in certain languages. If this is the case for you, start SteamVR with your system's language set to English.
 - SlimeVR Server uses [Java 17](https://adoptium.net/releases.html?variant=openjdk17&jvmVariant=hotspot).
 - If you need the SlimeVR Steam driver you can find it [here](https://github.com/SlimeVR/SlimeVR-OpenVR-Driver/releases/latest/download/slimevr-openvr-driver-win64.zip).
-
-_Created by Eiren, edited by adigyran, calliepepper, smeltie, emojikage and nullstalgia, styled by calliepepper. Videos created by zrock35. OVRT GIFs created by nullstalgia._
