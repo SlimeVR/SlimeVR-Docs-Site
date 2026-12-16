@@ -1,6 +1,6 @@
 # SlimeVR Documentation
 
-Welcome to the SlimeVR documentation. This site covers how to [build your own SlimeVR trackers](diy/README.md), [install or update an existing tracker's firmware](firmware/README.md), [install and configure the SlimeVR Server](server/README.md), and [provides a wide collection of community built tools](tools/README.md).
+Welcome to the SlimeVR documentation. This site covers how to [build your own SlimeVR trackers](diy), [install or update an existing tracker's firmware](firmware/index.md), [install and configure the SlimeVR Server](server/index.md), and [provides a wide collection of community built tools](tools/index.md).
 
 ## What Is SlimeVR?
 
@@ -14,9 +14,8 @@ Welcome new SlimeVR user, we're happy to have you here! For the simplest setup p
 
 There are currently multiple ways to approach putting together your own SlimeVR FBT solution.
 
-``` admonish note
-A minimum of 5 SlimeVR trackers is required for proper full-body tracking (FBT). Alternatively, you may purchase or build a single tracker exclusively for chest tracking if you want to test partial tracking without investing in a full kit. Other options, such as using phones or Joy-Cons—do exist, but tracking quality is heavily restricted by the specific device—so expect significantly worse results.
-```
+> [!NOTE]
+> A minimum of 5 SlimeVR trackers is required for proper full-body tracking (FBT). Alternatively, you may purchase or build a single tracker exclusively for chest tracking if you want to test partial tracking without investing in a full kit. Other options, such as using phones or Joy-Cons—do exist, but tracking quality is heavily restricted by the specific device—so expect significantly worse results.
 
 ### 1. Buying Trackers
 
@@ -36,9 +35,8 @@ Third-party sellers are common, with prebuilt trackers and custom commissions of
 
 As the two most important aspects of every SlimeVR Trackers are the IMU (used to measure movement) and the communication protocol (how the tracker communicates with your device), we suggest checking the [IMU comparison page](diy/imu-comparison.md) to get an idea of what to expect from any available tracker.
 
-```admonish warning
-SlimeVR cannot ensure that non-marketplace, third-party trackers trackers meet any specific quality requirements. Please assume that purchasing from a third-party seller is comparable to buying from a small creator, and your own research into the quality of these trackers is important. We suggest checking reviews or speaking with others who have purchased from the seller. If any of your third-party trackers develop a fault, contact the seller for support. However, you may need some understanding of soldering and tracker assembly to perform repairs yourself.
-```
+> [!WARNING]
+> SlimeVR cannot ensure that non-marketplace, third-party trackers trackers meet any specific quality requirements. Please assume that purchasing from a third-party seller is comparable to buying from a small creator, and your own research into the quality of these trackers is important. We suggest checking reviews or speaking with others who have purchased from the seller. If any of your third-party trackers develop a fault, contact the seller for support. However, you may need some understanding of soldering and tracker assembly to perform repairs yourself.
 
 **Note:** You need at least 5 trackers for proper full-body tracking (FBT). Alternatively, you may build or purchase a single tracker exclusively for chest tracking if you want to test partial tracking without investing in a full kit. Other options—such as using phones or Joy-Cons—do exist, but tracking quality is heavily restricted by the specific device, so expect significantly worse results.
 
@@ -53,7 +51,7 @@ Building trackers is currently the cheapest method of obtaining SlimeVR trackers
 
 The most common way of assembling SlimeVR Trackers is by soldering multiple PCBs onto a carrier board.
 
-- For Wi-Fi-based Trackers ("big" or "normal" Trackers), the component and assembly guide can be viewed [here](diy/README.md).
+- For Wi-Fi-based Trackers ("big" or "normal" Trackers), the component and assembly guide can be viewed [here](diy/index.md).
 - For nRF (“Smol”) Trackers, the component and assembly guide can be viewed [here](smol-slimes/index.md).
 
 PCB-based builds are also frequently used, which can be manufactured through JLCPCB or other suppliers at low cost. These boards can greatly simplify the process and reduce the amount of soldering required. Many popular options are available, with instructions and 3D printable files:[community cases](diy/cases.md)

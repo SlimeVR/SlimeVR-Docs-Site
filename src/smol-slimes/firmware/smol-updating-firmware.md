@@ -21,10 +21,8 @@ For flashing new trackers and receivers, check the [Flashing Firmware Guide](smo
 5. Copy the UF2 firmware file to your tracker.
 6. If your tracker isn't paired after update, see [Adding More Trackers](smol-pairing-and-calibration.md#adding-more-trackers).
 
-```admonish info
-A Windows error after copying firmware is common and does **not** mean it failed. Check the commit version in the terminal if you are unsure.
-```
+> [!NOTE]
+> A Windows error after copying firmware is common and does **not** mean it failed. Check the commit version in the terminal if you are unsure.
 
-```admonish warning
-Be sure to flash the correct firmware version! Incorrect firmware can cause your tracker to become unresponsive.
-```
+> [!WARNING]
+> Be sure to flash the correct firmware version! Incorrect firmware can cause your tracker to become unresponsive.

@@ -70,9 +70,8 @@ The mainboards feature a Micro JST-MX 1.25mm male connector port for attaching a
 
 ![JST polarity example](../assets/img/JST_polarity.png)
 
-```admonish danger
-Ensure your battery polarity matches the polarity markings on the PCB, as shown in the example above.
-```
+> [!CAUTION]
+> Ensure your battery polarity matches the polarity markings on the PCB, as shown in the example above.
 
 <details>
 <summary><u>Using the official case designs?</u></summary>
@@ -90,7 +89,7 @@ To use the case without further alterations and ensure safe battery installation
 ## Choosing your straps
 You have the option of buying, crafting, and/or customising your straps to your personal preferences. We highly recommend you use elasticised straps with hook and loop fastening, to ensure a comfortable experience and prevent tracker migration.
 
-*For tips on making your own straps, check out the [DIY Straps Guide](https://docs.slimevr.dev/diy/diy-straps.md).*
+*For tips on making your own straps, check out the [DIY Straps Guide](./community-diy-straps.md).*
 
 We recommend the following strap lengths as a baseline guide for choosing your strap design:
 * Chest and Hip: 100cm / 40"

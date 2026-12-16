@@ -1,11 +1,10 @@
 # Smol DIY Set Cost Calculator
 
-```admonish info
-Default selected values are chosen to offer the best price-to-performance balance.
-
-For better performance, change the selection to the following value:
-- IMU: ICM-45686
-```
+> [!NOTE]
+> Default selected values are chosen to offer the best price-to-performance balance.
+>
+> For better performance, change the selection to the following value:
+> - IMU: ICM-45686
 
 
 ## Select Number of Trackers
