@@ -72,7 +72,7 @@ In order to communicate between the ESP and the IMU you will need to bridge a fe
 
 In order for the ESP to communicate with the IMU you will need to **bridge pads 1, 2, and 3** along with one other pad depending on if it is the Main IMU or if it is an Extension IMU. For the Main IMU you will need to **bridge pad 9**. For the Extension IMU you will need to **bridge pad 4**. Check the wiring diagram images above if you are confused.
 
-If you would also like to hookup the Magnetometer you might need to bridge a few more pads depending on the version of module you have. Check the bottom of your module to identify it's version, if it is v1.2 or newer then the Magnetometer is already hooked up by default and you do not need to bridge any additional pads. If you have an older module version or it does not show a version number then you will need to **bridge pads 5-8** in order to hook up the Magnetometer.
+If you would also like to hookup the magnetometer you might need to bridge a few more pads depending on the version of module you have. Check the bottom of your module to identify it's version, if it is v1.2 or newer then the magnetometer is already hooked up by default and you do not need to bridge any additional pads. If you have an older module version or it does not show a version number then you will need to **bridge pads 5-8** in order to hook up the Magnetometer.
 
 | ICM-45686 (SlimeVR) | LSM6DSV (Moffshop) |
 | --- | --- |
