@@ -9,7 +9,7 @@ To better understand what you need, consider looking at the documentation of you
 
 ## Calculate Your Costs
 ```admonish warning
-As of firmware version 0.5.3, the ESP8266 (including the WEMOS D1 Mini) can only support a single IMU — with the only exception being the BNO085.
+As of firmware version 0.5.3, the ESP8266 (including the WEMOS D1 Mini) can only support a single IMU—with the only exception being the BNO085.
 This limitation is due to the processing load required for handling multiple IMUs. For this reason, we do not recommend using additional IMUs as extensions.
 
 Official SlimeVR Tracker v1.2 hardware uses an SPI interface to overcome this limitation.

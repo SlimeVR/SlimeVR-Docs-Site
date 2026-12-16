@@ -6,14 +6,14 @@ Github page: [SmolSlimeConfigurator](https://github.com/ICantMakeThings/SmolSlim
 
 # Features
 
-- **Easy-to-use interface** — clean, modern, simple to use, with helpful tooltips.
-- **Effortless configuration** — one-click buttons for calibration, pairing, and more.
-- **Automatic firmware updater** — plug your tracker in via USB, select your firmware type, and flash the latest build instantly.
-- **Always up to date** — the firmware list automatically fetches the latest daily builds from GitHub.
-- **Custom firmware support** — flash your own `.uf2` or `.hex` files with ease (now supports all dongles and trackers).
-- **Favorites system** — star your most-used firmware versions by right-clicking (middle-click on macOS).
-- **Cross-platform** — available for **Windows**, **Linux**, **macOS**, and **Android**.
-- **Theme customization** — switch between **light/dark mode** and choose your favorite accent color.
+- **Easy-to-use interface**: clean, modern, simple to use, with helpful tooltips.
+- **Effortless configuration**: one-click buttons for calibration, pairing, and more.
+- **Automatic firmware updater**: plug your tracker in via USB, select your firmware type, and flash the latest build instantly.
+- **Always up to date**: the firmware list automatically fetches the latest daily builds from GitHub.
+- **Custom firmware support**: flash your own `.uf2` or `.hex` files with ease (now supports all dongles and trackers).
+- **Favorites system**: star your most-used firmware versions by right-clicking (middle-click on macOS).
+- **Cross-platform**: available for **Windows**, **Linux**, **macOS**, and **Android**.
+- **Theme customization**: switch between **light/dark mode** and choose your favorite accent color.
 
 
 # Download

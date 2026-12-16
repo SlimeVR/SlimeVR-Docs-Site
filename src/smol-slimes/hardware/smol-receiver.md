@@ -243,7 +243,7 @@ Refer to <a href="./smol-tracker.md#schematics">Smol Schematics -> Antenna (extr
 </div>
 
 
-###### IPX–SMA Conversion Setup
+###### IPX-SMA Conversion Setup
 
 <div class="table-wrapper">
   <table>

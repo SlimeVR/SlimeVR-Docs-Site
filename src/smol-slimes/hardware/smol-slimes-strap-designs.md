@@ -254,8 +254,8 @@ Velcro patch sewn onto strap, adhesive side of velcro tape stuck to case bottom.
 
 | Item                                     | Notes                                       | Source                                                                                                                     |
 | ---------------------------------------- | ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| 30mm silicone elastic band (non-slip)    | 2–5m depending on tracker count             | [AliExpress](https://aliexpress.com/item/1005008272812970.html)                                                            |
-| Sew-on hook-and-loop tape (non-adhesive) | Loop side (soft) for strap; 16mm–50mm width | [AliExpress](https://www.aliexpress.com/item/1005002862699884.html)                                                        |
+| 30mm silicone elastic band (non-slip)    | 2-5m depending on tracker count             | [AliExpress](https://aliexpress.com/item/1005008272812970.html)                                                            |
+| Sew-on hook-and-loop tape (non-adhesive) | Loop side (soft) for strap; 16mm-50mm width | [AliExpress](https://www.aliexpress.com/item/1005002862699884.html)                                                        |
 | Self-adhesive hook-and-loop tape         | Hook side (rough) for case bottom           | [AliExpress](https://aliexpress.com/item/1005008938790125.html)                                                            |
 | Brackles V2 50mm                         | Print in PETG                               | [Documentation](https://docs.slimevr.dev/diy/diy-strap-components.html#-brackles-v2-303850mm-for-elastic-straps-by-rdtiel) |
 

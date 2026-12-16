@@ -15,7 +15,7 @@ Welcome new SlimeVR user, we're happy to have you here! For the simplest setup p
 There are currently multiple ways to approach putting together your own SlimeVR FBT solution.
 
 ``` admonish note
-A minimum of 5 SlimeVR trackers is required for proper full-body tracking (FBT). Alternatively, you may purchase or build a single tracker exclusively for chest tracking if you want to test partial tracking without investing in a full kit. Other options, such as using phones or Joy-Cons — do exist, but tracking quality is heavily restricted by the specific device—so expect significantly worse results.
+A minimum of 5 SlimeVR trackers is required for proper full-body tracking (FBT). Alternatively, you may purchase or build a single tracker exclusively for chest tracking if you want to test partial tracking without investing in a full kit. Other options, such as using phones or Joy-Cons—do exist, but tracking quality is heavily restricted by the specific device—so expect significantly worse results.
 ```
 
 ### 1. Buying Trackers

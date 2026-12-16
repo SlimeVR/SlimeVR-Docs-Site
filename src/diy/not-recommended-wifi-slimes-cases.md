@@ -282,7 +282,7 @@ Modified, refined and with a few feature additions by Rosdayle
      src="https://raw.githubusercontent.com/strnadik/SlimeVR-SlimeCon/main/pictures/Slimecon.gif"
      alt="Case">
 
-* Thin, Joy-Con–sized form factor
+* Thin, Joy-Con-sized form factor
 * Custom quick-solder PCB
 * Compatible with widely available Joy-Con velcro pouches
 * TP4056 USB-C charging module

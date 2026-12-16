@@ -81,7 +81,7 @@ An OTG adapter is required if the device running SlimeVR does not have a USB-A p
 The Open Sound Control (OSC) protocol must be configured in SlimeVR to send tracking data from the server over WiFi to standalone VRChat.
 
 ## I heard Butterfly. What's that?
-### 🦋 Introducing the Butterfly Tracker – SlimeVR's Official Smol Tracker
+### 🦋 Introducing the Butterfly Tracker: SlimeVR's Official Smol Tracker
 Looking for something simpler than building your own? The Butterfly Tracker will be SlimeVR’s official take on the Smol Tracker—ultra-thin, lightweight, and ready to use out of the box.
 
 <img src="assets/img/ect/Butterfly_Tracker.webp" alt="SlimeVR's Butterfly Tracker">
