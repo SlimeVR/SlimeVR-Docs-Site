@@ -7,7 +7,7 @@ The latest [SlimeVR Installer can be found here.](https://slimevr.dev/download) 
 
 ![The Installer wizard](../assets/img/Setup_Installer.png)
 
-Bear in mind, if you plan on using the server purely for [standalone usage via OSC](osc-information.md), and not PC VR via SteamVR, you can de-select **SteamVR Driver**, **SlimeVR Feeder App**, and **USB drivers**. If you don't already have SteamVR installed and have launched it previously, you may encounter an error.
+Bear in mind, if you plan on using the server purely for [standalone usage via OSC](osc-information.md), and not PC VR via SteamVR, you can de-select **SteamVR Driver** and **USB drivers**. If you don't already have SteamVR installed and have launched it previously, you may encounter an error.
 
 ## Test Your Trackers
 Turn each tracker on and see if they work.
@@ -43,5 +43,3 @@ Depending on what IMU you are using, you will need to calibrate them in differen
 1. In SlimeVR Server, you should see the rotation change for your headset and controllers as you move them around:
 
    ![Image of trackers in SlimeVR](../assets/img/HMD_position.png)
-
-*Created by Eiren, edited by adigyran, calliepepper, emojikage and nwbx01, styled by calliepepper.*

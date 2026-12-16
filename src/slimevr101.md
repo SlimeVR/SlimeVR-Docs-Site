@@ -150,5 +150,3 @@ The suggested extension locations are:
 On the Crowd Supply store page and our Discord server, you may find a notation that specifies the number of primary and auxiliary IMUs with a plus sign. For example, the Enhanced Core Set noted above would be called a 6+2 set up, which consists of 6 microcontrollers and 8 IMUs. For a better visual on how this looks when on a person, please check the [recommended mounting points section of the server set up](server/putting-on-trackers.md#recommended-mounting-points).
 
 Please note: Building extensions is not necessary, as the feet and hip locations can be provided by standalone trackers if you prefer. However, these docs assume that you are building them as extensions.
-
-*Created by calliepepper. Edited by Amebun, spazzwan and [Depact](https://github.com/Depact). Video created by zrock35.*

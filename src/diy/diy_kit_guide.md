@@ -122,7 +122,3 @@ SlimeVR DIY Kits Mainboard features a USB Type-C female connector for both recha
 We recommend a USB-A to USB-C cable to charge your SlimeVR trackers, and charging using an external USB-A power supply.
 
 Not all cables are built equal, however,  most cables will work for charging, as SlimeVR only uses 5 volts at low current. For serial connection, a cable with Data connections is required. If USB serial connection issues arise, ensure your cable features data lines or try a different cable.
-
-
----
-*Created by vyolex and spazzwan. Photography by eiren. Exploded view renders made by tomyum3dp*

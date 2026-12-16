@@ -28,7 +28,3 @@ A Windows error after copying firmware is common and does **not** mean it failed
 ```admonish warning
 Be sure to flash the correct firmware version! Incorrect firmware can cause your tracker to become unresponsive.
 ```
-
----
-
-*Created by Shine Bright ✨, [Depact](https://github.com/Depact) and [Seneral](https://github.com/Seneral). Edited by [Brisfknibis](https://github.com/brisfknibis).*

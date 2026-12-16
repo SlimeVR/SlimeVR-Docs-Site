@@ -237,9 +237,9 @@ Please open a GitHub issue for any firmware bugs or issues in the corresponding 
 
 #### J-Link, nRF52/nRF52840 Development Kit, and OB-ARM Debugger
 
-1. Install J-Link Software and Documentation Pack: 
+1. Install J-Link Software and Documentation Pack:
     <a href="https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack">https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack</a>
-2. Download Bootloader HEX File for your device 
+2. Download Bootloader HEX File for your device
 <div class="table-wrapper">
   <table>
     <thead>
@@ -309,7 +309,3 @@ Please open a GitHub issue for any firmware bugs or issues in the corresponding 
 | Name              | Author     | Description                                                                | Links                                                      |
 | ----------------- | ---------- | -------------------------------------------------------------------------- | ---------------------------------------------------------- |
 | Stacked-SmolSlime | LyallUlric | Fork of main branch with firmware tailored for stacked ProMicro trackers. | [Github](https://github.com/LyallUlric/Stacked-SmolSlime/) |
-
-<hr/>
-
-*Created by Shine Bright ✨, [Depact](https://github.com/Depact) and [Seneral](https://github.com/Seneral)*

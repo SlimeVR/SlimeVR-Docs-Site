@@ -37,5 +37,3 @@ Having a fast connection will improve your experience.
 Upload speed and latency is very important for a good experience as well.
 
 *This guide was written by various community members, ShadowPC is not affiliated with SlimeVR.*
-
-*Original write up: blaineam, Edited for Docs usage by: smeltie, Updated to reflect recent ShadowPC client changes by blaineam. Updated again by Amebun based on community testing and feedback.*

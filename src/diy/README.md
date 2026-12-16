@@ -67,5 +67,3 @@ Download the firmware from our GitHub, define what boards you have put in your t
 **5. Install and set up the SlimeVR Server**
 
 This final step requires you to install and configure your server to allow your trackers to be used on your computer. These steps can be found on our [SlimeVR Server setup page](../server/README.md).
-
-*Created by calliepepper. Edited by Amebun.*

@@ -93,5 +93,3 @@ NOTE: On Linux, nRF Connect for Desktop installs nodeJS tools into `~/.nrfconnec
 Not documented yet. Relevant documentation:
 - <a href="https://docs.nordicsemi.com/bundle/nrfutil/page/nrfutil-device/guides/programming.html">device command documentation</a>
 - <a href="https://docs.nordicsemi.com/bundle/nrfutil/page/guides-nrf5sdk/dfu_generating_packages.html">nrf5sdk pkg building guide</a>
-
-*Created by Shine Bright ✨, [Depact](https://github.com/Depact), [Seneral](https://github.com/Seneral), and [Kresny](https://github.com/Krzeszny)*

@@ -219,7 +219,3 @@ Status codes consist of one or more status values (added together) listed below:
 | 16   | SYS_STATUS_PLUGGED             |
 | 32   | SYS_STATUS_CALIBRATION_RUNNING |
 | 64   | SYS_STATUS_BUTTON_PRESSED      |
-
----
-
-_Created by Shine Bright ✨, [Depact](https://github.com/Depact) and [Seneral](https://github.com/Seneral). Edited by [Brisfknibis](https://github.com/brisfknibis)._

@@ -79,16 +79,12 @@ Once finished, you can make an exact replica for the opposite side of your body.
 
 ## Contributing
 
-Want to share your own DIY strap design, tip, or resource?  
+Want to share your own DIY strap design, tip, or resource?
 We welcome community contributions!
 
-- **How to contribute:**  
+- **How to contribute:**
   - Open a pull request on the [SlimeVR Docs GitHub repository](https://github.com/SlimeVR/SlimeVR-Docs-Site).
   - Or suggest changes and share your ideas in the [SlimeVR Discord](https://discord.gg/slimevr) -> [Suggestions on strap improvements](https://discord.com/channels/817184208525983775/1202031023945416725) channel.
 
 When contributing, please include clear photos, a description, and any relevant links or files.
 Your contribution helps make VR more accessible and easier to build for everyone!
-
----
-
-*Created by smeltie, tomyum3dp, fadetoblk27, and Depact*

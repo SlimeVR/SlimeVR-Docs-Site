@@ -471,6 +471,5 @@ Some IMUs, such as the BMI270, BMI160, MPU9250, and MPU+QMC5883L, require manual
 
 ---
 ### Credits
-*Created by smeltie, edited by calliepepper, nwbx01, Aed, Amebun and [Depact](https://github.com/Depact)*
 
 A big thanks to everyone who took the time to fill out the survey.
