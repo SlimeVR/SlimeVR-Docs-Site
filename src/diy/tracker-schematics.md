@@ -1,6 +1,6 @@
 # Tracker Schematics
 
-If you are new to DIY projects it is recommended to use a carrier PCB like [Shine Bright's meowCarrier](https://docs.slimevr.dev/diy/cases.html#shine-brights-meowcarrier-pcb-case) PCB ([GitHub](https://github.com/Shine-Bright-Meow/meowCarrier)) instead of using wires to assemble your trackers, since using wires can result in lower durability and a shorter tracker lifespan. 
+If you are new to DIY projects it is recommended to use a carrier PCB like [Shine Bright's meowCarrier](/diy/cases.html#shine-brights-meowcarrier-pcb-case) PCB ([GitHub](https://github.com/Shine-Bright-Meow/meowCarrier)) instead of using wires to assemble your trackers, since using wires can result in lower durability and a shorter tracker lifespan. 
 
 If you are using wires to assemble your trackers it is generally recommended to use 28AWG shielded, stranded wiring. Alternatively, you can salvage shielded wires out of various disused cables you might have, such as VGA cables, Ethernet, or USB.
 
@@ -11,7 +11,7 @@ If you are using wires to assemble your trackers it is generally recommended to 
 
 <ul>
   <li>
-    IMUs ranked from best -> worst (<a href="https://docs.slimevr.dev/diy/imu-comparison.html">IMU Comparison Guide</a>)
+    IMUs ranked from best -> worst (<a href="/diy/imu-comparison.html">IMU Comparison Guide</a>)
     <ul>
       <li><input id="ICM45" type="radio" name="d1-imu" value="ICM45" checked="checked"> <label for="ICM45">ICM-45686</label> (🟢<span style="color:#2ecc40;font-weight:bold">Superior</span>) - Best currently available. Reliable, accurate, and stays accurate the longest.</li>
       <li><input id="DSV" type="radio" name="d1-imu" value="DSV"> <label for="DSV">LSM6DSV</label> (🟢<span style="color:#2ecc40;font-weight:bold">Superior</span>) - About equal to ICM45686, reliable, accurate.</li>
