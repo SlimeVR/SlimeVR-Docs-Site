@@ -336,7 +336,7 @@ Cheap and easy way to improve signal strength.
 
 Consists of 31.2 mm wire attached to the antenna pin to form a basic monopole antenna. Longer is fine too.
 
-Refer to <a href="#schematics">Smol Schematics -> Antenna (extra option)</a> for the solder point location.
+Refer to <a href="#tracker-schematic">Smol Schematics -> Antenna (extra option)</a> for the solder point location.
 
 Notes:
 - Has to be isolated to avoid a short circuit on other components.
