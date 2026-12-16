@@ -10,7 +10,7 @@ To set up reset bindings using the built-in bindings provider, do the following:
 
 1. Head over to your SteamVR settings (make sure "Advanced Settings" is enabled).
 2. Go to Controllers > "Show Binding UI" > "Show More Applications".
-3. Scroll down and select "SlimeVR-Bindings-Provider".
+3. Find and select "SlimeVR".
 4. Click the plus icon to the right of the button you'd like to use for triggering the reset.
 5. Select the Button mode.
 6. Set one of the inputs (Click/Touch, or Long/Held/Touch which are visible after clicking More options) to the reset you'd like to trigger.
