@@ -312,8 +312,8 @@ Ranking criteria:
 
 #### 🔴 SlimeVR Straps Clip Hook Extended by Astrlx
 <img
-  src="./assets/img/diy-straps/printed-buckles/SlimeVR Straps Clip Hook Extended (Astrix Remix) by Astrlx.webp"
-  loading="lazy" class="small-size-image" alt="Astrix's Remixed Strap Clip Hook Extended"
+  src="./assets/img/diy-straps/printed-buckles/SlimeVR Straps Clip Hook Extended (Astrlx Remix) by Astrlx.webp"
+  loading="lazy" class="small-size-image" alt="Astrlx's Remixed Strap Clip Hook Extended"
 />
 
 <div class="table-wrapper">

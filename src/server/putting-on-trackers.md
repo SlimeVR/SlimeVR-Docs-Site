@@ -25,7 +25,7 @@ Put trackers on based on your predefined positions. You can use any comfortable 
 
 - Upper Chest: facing forward, above the breasts.
 - Chest: facing forward, on the middle or lower part of the chest.
-- Waist: facing foward or to the side on your waist (above you hip, around the level of your belly button) depending on your build.
+- Waist: facing forward or to the side on your waist (above you hip, around the level of your belly button) depending on your build.
 - Hip: facing forward or back on your hip (where you put your belt).
 - Upper leg: just above the knee or higher up the thigh depending on your build.
 - Lower leg: on the ankle facing any direction you like.

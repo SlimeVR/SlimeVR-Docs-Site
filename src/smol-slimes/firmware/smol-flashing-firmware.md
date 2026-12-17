@@ -5,7 +5,7 @@
 * TOC
 {:toc}
 
-## Flashing Boards with Adafruits UF2 Bootloader (ProMicro / XIAO)
+## Flashing Boards with Adafruit's UF2 Bootloader (ProMicro / XIAO)
 
 ### Flashing the Bootloader
 1. Download firmware.
@@ -46,7 +46,7 @@
 4. If the device's LED is not fading on and off, press the reset button twice (or briefly short the RST and GND pins) twice within 0.5 seconds.
   If the device has existing SlimeNRF firmware, reset it four times.
 5. Navigate to your Downloads folder and copy the UF2 file.
-6. Navigate to the Mass Storage Drive (ex. NICENANO/XIAO-SENSE) from ThisPC.
+6. Navigate to the Mass Storage Drive (ex. `NICENANO/XIAO-SENSE`) from ThisPC.
 7. Paste the file there, and the window should close, causing the device to reboot.
 
 > [!IMPORTANT]
@@ -58,16 +58,16 @@
 1. Connect the device to your computer using a USB data cable.
 1. The device should initially start in DFU mode when new and without a bootloader. The LED should fade on and off.
 1. If the device's LED is not fading on and off, press the reset button twice (or briefly short the RST and GND pins) twice within 0.5 seconds. If the device has existing SlimeNRF firmware, reset it four times.
-1. Obtain the fimware:
+1. Obtain the firmware:
    1. For local builds, navigate to the local Receiver or Tracker repository, then go to ```build\REPOSITORY_NAME\zephyr\``` and copy the "zephyr.uf2" file.
    1. Alternatively, use the [pre-compiled firmware](./smol-pre-compiled-firmware.md).
-1. Navigate to the Mass Storage Drive (ex. NICENANO/XIAO-SENSE) from ThisPC.
+1. Navigate to the Mass Storage Drive (ex. `NICENANO/XIAO-SENSE`) from ThisPC.
 1. Paste the file there, and the window should close, causing the device to reboot.
 
 ### Flashing the Firmware using adafruit-nrfutil
 This uses the bootloaders serial protocol to flash it using command line tools. <br>
 See <a href="https://github.com/adafruit/Adafruit_nRF52_nrfutil">Adafruit nRF52 nrfutil Github Repo</a> for install and usage instructions. <br>
-Recommended: Use a python venv to install the adafruit-nrfutil python tool.
+Recommended: Use a python venv to install the `adafruit-nrfutil` python tool.
 
 ## Flashing Dongles with SoftDevice/Nordic Bootloader (eByte/Nordic/Holyiot)
 

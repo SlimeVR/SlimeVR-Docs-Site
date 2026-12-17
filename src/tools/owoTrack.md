@@ -38,7 +38,7 @@ Refer to the [SlimeVR setup guide](../server) for how to set up SlimeVR.
 
 ### My trackers are connected to the SlimeVR Server, but they are not moving in SteamVR
 
-​Make sure you have the correct roles selected in the SlimeVR Server for your trackers/phones. They should be Waist, Left Uppper Leg, Right Uppper Leg, Left Lower Leg and Right Lower Leg.
+​Make sure you have the correct roles selected in the SlimeVR Server for your trackers/phones. They should be Waist, Left Upper Leg, Right Upper Leg, Left Lower Leg and Right Lower Leg.
 
 To learn how to set up tracker roles, refer to [SlimeVR setup guide](../server).
 

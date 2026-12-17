@@ -68,7 +68,7 @@ You will need various tools to be able to put together a tracker. You may have t
 * (Optional) A soldering third hand
 * (Optional) A multimeter to check your connections.
 * (Optional) A solder sucker or desoldering braid. To more easily be able to fix mistakes when soldering.
-* (Optional) A heatgun or lighter for shrinkwrap (or alternatively use electrical tape)
+* (Optional) A heat gun or lighter for shrinkwrap (or alternatively use electrical tape)
 * (Optional) Brass sponge and holder or wet sponge. To easily clean and maintain soldering iron
 * (Optional) Fume extractor. To handle the smoke and fumes from soldering
 

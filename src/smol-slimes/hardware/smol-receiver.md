@@ -1,3 +1,5 @@
+<!-- cspell:ignore OOTDTY -->
+
 <link rel="stylesheet" href="../assets/css/smol-slimes.css">
 
 # Smol Receiver
@@ -261,7 +263,7 @@ Recommended due to a good balance between build difficulty, performance, and cos
         </td>
         <td>
           2PCS Mini Rubber 3dBi 2.4ghz WIFI Antenna SMA Male Router Bluetooth
-          Antennas Wireless Module 2.4g Antena External Aerial
+          Antennas Wireless Module 2.4g Antenna External Aerial
         </td>
         <td>Best tested performance (based on Lyall’s tests)</td>
         <td>Color: B</td>

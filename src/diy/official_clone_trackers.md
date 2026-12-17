@@ -27,18 +27,18 @@ After this you should be able to continue with the ordering process and then the
 > **BEWARE** Sometimes when you get redirected to JLCPCB it won't fully load, in this case you might have to try again.
 
 ## Soldering the IMU to the main PCB
-The soldering process for official slimes is a little different than your usual DIY slimes. Where normally DIY slimes are soldered together with through hole wiring, SlimeVR on the other hand uses castelated edges. This makes soldering the IMU very fast and efficient.
+The soldering process for official slimes is a little different than your usual DIY slimes. Where normally DIY slimes are soldered together with through hole wiring, SlimeVR on the other hand uses castellated edges. This makes soldering the IMU very fast and efficient.
 
 What do you need to solder the IMU to the main PCB?
 - Soldering iron.
-- Leadfree Solder.
+- Lead-free Solder.
 - Chisel style soldering tip (optional but recommended).
 - Assembly jig (optional).
 
 Instructions:
 Place the IMU module on top of the main tracker PCB as shown below.
 ![image](../assets/img/tracker_IMU_orientation.png)
-Now solder the 6 castelated edges to the main board as shown in the picture above.
+Now solder the 6 castellated edges to the main board as shown in the picture above.
 Using a chisel tip makes this process significantly faster and easier.
 For more soldering tips you can check out this video:
 <div class="video-container">

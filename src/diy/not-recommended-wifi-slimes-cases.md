@@ -26,7 +26,7 @@ The SlimeVR community has built a huge number of cases for style, internals and 
 
 *Image: Shine Bright*
 
-* Customisable, see the Github for more information.
+* Customizable, see the Github for more information.
 * PCB, see Github for more details.
 * LSM6DSR, LSM6DSV, ICM-45686, BNO085
 * Many community made adaptations/modifications.
@@ -42,7 +42,7 @@ The SlimeVR community has built a huge number of cases for style, internals and 
      src="https://github.com/Smeltie/Hyperion/blob/8f7968ad01a23a9b76815f441bbcd61ac2962d91/Docs/Case_360.gif?raw=true"
      alt="Case">
 
-* Customisable, see the Github for more information.
+* Customizable, see the Github for more information.
 * D1 Mini.
 * MPU6050, MPU9250 & BNO085.
 * Countless community made adaptations/modifications.

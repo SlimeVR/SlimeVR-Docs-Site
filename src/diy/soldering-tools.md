@@ -140,14 +140,14 @@ Use if your tip is oxidized. Oxidized tip looks dark, rough, not as reflective.
 
 ## SnPb, Sn60Pb40, Sn63Pb37 Solder Safety Rules {#snpb-sn60pb40-sn63pb37-solder-safety-rules}
 
-**RULE 1: Blow the Smoke Away: Flux Smoke Is Respiratory Hazard (Causes Astma)**
+**RULE 1: Blow the Smoke Away: Flux Smoke Is Respiratory Hazard (Causes Asthma)**
 
 - Minimum: Solder next to an open window with a small fan blowing the smoke away from you
 - Better: Use cheap fume extractor(fan with charcoal filter) and place it right next to your iron.
 
 **RULE 2: No Eating, Drinking, or Smoking in Soldering Area: Microplastic Is Bad, Lead Dust Is Worse**
 
-- Soldering release lead dust in the air, that settle around you. Getting your favourite mug with a note of lead is not great. Keep everything that you eat, drink or touch with your mouth out of soldering area.
+- Soldering release lead dust in the air, that settle around you. Getting your favorite mug with a note of lead is not great. Keep everything that you eat, drink or touch with your mouth out of soldering area.
 
 **RULE 3: Wash Your Hands: Microscopic Lead Dust Is Bad**
 
