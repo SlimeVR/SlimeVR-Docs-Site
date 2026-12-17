@@ -99,7 +99,7 @@ Press the "Get Wi-Fi Scan" button and check the Wi-Fi name you entered against t
 ↳ **Cause**: Your router is not responding to the tracker's attempts at connection.<br>
 Unplugging ALL your routers and extenders for at least 20 seconds then plugging them back in will usually fix this.
 
-_Note: These error messages will only show on trackers with recent firmware (**0.6.2** or newer)_
+_Note: These error messages will only show on trackers with recent firmware (**0.6.2** or newer)._
 
 ## The trackers are connected to Wi-Fi but can't find the server
 
