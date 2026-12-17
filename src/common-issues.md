@@ -73,7 +73,7 @@ There are two common causes that you should check:
 The most common issues that cause this error are:
 
 - Make sure you are connecting to a 2.4GHz network, 5GHz networks are not supported.
-- Check your SSID for special characters and correct capitalisation. At the time of writing SlimeVR only supports network SSIDs that contain alphanumerical characters.
+- Check your SSID for special characters and correct capitalization. At the time of writing SlimeVR only supports network SSIDs that contain alphanumerical characters.
 - Make sure you are using WiFi channels 1-11. Avoid using channels 12-14 because connection issues may occur.
 - Ensure WPA3 WiFi security is not being used, as the SlimeVR trackers do not support this security protocol. We recommend using WPA2, which is fully supported by SlimeVR.
 - Try restarting your router to see if this resolves the issue.
