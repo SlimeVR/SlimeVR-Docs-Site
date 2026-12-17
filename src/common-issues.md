@@ -206,7 +206,7 @@ If you are experiencing connection problems, **first reboot your router**. This 
 
 If the issue persists after rebooting the router, the following list of **router settings** can help in the case of **disconnections** and **connectivity** issues:
 * Set security settings to WPA2 (often called WPA2 PSK)
-* Split your Wi-Fi into separate 2.4ghz and 5ghz bands (this helps a lot if your trackers are losing connection)
+* Split your Wi-Fi into separate 2.4GHz and 5GHz bands (this helps a lot if your trackers are losing connection)
 * Disable Fast Roaming
 * Disable Beamforming
 
