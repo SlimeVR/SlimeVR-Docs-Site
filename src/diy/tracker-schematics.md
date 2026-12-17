@@ -71,10 +71,10 @@ If you want to connect the magnetometer you may need to connect a few more jumpe
 | 2 | SDA               | Using I2C                                   | Connects 4k7R pull-up to +3v3 for the SDA pin            |
 | 3 | CS                | Using I2C                                   | Connects 4k7R pull-up to +3v3 for the CS pin             |
 | 4 | SDO (Aux pull-up) | Using I2C (Only Aux Sensor / Extension IMU) | Connects 4k7R pull-up to +3v3 for the SDO pin            |
-| 5 | IMU SCX → Mag SCL | Using magnetomer                            | Connects the magnetometer's SCL pin to the IMU's SCX pin |
-| 6 | SCX               | Using magnetomer                            | Connects 10kR pull-up to +3v3 for SCX                    |
-| 7 | IMU SDX → Mag SCA | Using magnetomer                            | Connects the magnetometer's SDA pin to the IMU's SDX pin |
-| 8 | SCX               | Using magnetomer                            | Connects 10kR pull-up to +3v3 for SDX                    |
+| 5 | IMU SCX → Mag SCL | Using magnetometer                          | Connects the magnetometer's SCL pin to the IMU's SCX pin |
+| 6 | SCX               | Using magnetometer                          | Connects 10kR pull-up to +3v3 for SCX                    |
+| 7 | IMU SDX → Mag SCA | Using magnetometer                          | Connects the magnetometer's SDA pin to the IMU's SDX pin |
+| 8 | SCX               | Using magnetometer                          | Connects 10kR pull-up to +3v3 for SDX                    |
 | 9 | SDO (pull-down)   | Using I2C (Only Main Sensor)                | Connects SDO to GND                                      |
 
 | ICM-45686 (SlimeVR) | LSM6DSV (Moffshop) |
