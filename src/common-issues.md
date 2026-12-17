@@ -89,7 +89,7 @@ To find out more, press the "I'm having trouble connecting" button and check the
 Try using the **SET WIFI "wifiname" "wifipassword"** command in the command box at the bottom of the page (e.g. **SET WIFI "SpazzWiFi" "Passw0rd1234"**). When successful, the serial log should display "WIFI SET OK".
 
 `[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: SSID not found.`<br>
-↳ **Cause**: The WiFi name that was input is not transmitting a 2.4ghz signal _or_ the name was misspelled.<br>
+↳ **Cause**: The Wi-Fi name that was input is not transmitting a 2.4ghz signal _or_ the name was misspelled.<br>
 Press the "Get Wi-Fi Scan" button and check the Wi-Fi name you entered against the results to ensure correct capitalisation and check for hidden spaces. 
 
 `[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: incorrect password.`<br>
