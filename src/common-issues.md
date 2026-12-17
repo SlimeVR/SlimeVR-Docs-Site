@@ -108,7 +108,7 @@ The most common fixes for "Searching for the server on the local network..." and
 1. **Close and reopen SlimeVR**. If changes to the network were made after it was opened, it needs to be relaunched.
 1. **Restart your PC**. ___'Restart' specifically___ and not shutdown!
 1. **Restart the router**. If you have multiple routers or extenders, be sure to reboot __all of them__ at the same time.
-1. **Firewall incorrectly set**. Ensure your Ethernet/WiFi connection is set to **Private**. More details [here](common-issues.md#network-profile-is-currently-set-to-public).
+1. **Firewall incorrectly set**. Ensure your Ethernet/Wi-Fi connection is set to **Private**. More details [here](common-issues.md#network-profile-is-currently-set-to-public).
 1. **Multiple SlimeVR Instances**. Check that you do not have two copies of the SlimeVR server running on the network.
 1. **Firewall issue**. Go to the SlimeVR Server folder and run `firewall.bat` as administrator to add the firewall rules to Windows Defender Firewall.
 
