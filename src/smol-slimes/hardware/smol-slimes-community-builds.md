@@ -1,3 +1,5 @@
+<!-- cspell:ignore Panini -->
+
 <link rel="stylesheet" href="../assets/css/smol-slimes.css">
 
 # Smol Community Builds

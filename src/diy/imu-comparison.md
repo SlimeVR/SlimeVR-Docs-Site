@@ -1,3 +1,5 @@
+<!-- cspell:ignore CJMCU Pimoroni -->
+
 # IMU Comparison
 This page is built on large amounts of community feedback, compared against a community survey, alongside side-by-side IMU tests conducted by various community members.
 

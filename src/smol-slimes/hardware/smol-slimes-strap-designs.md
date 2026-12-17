@@ -1,3 +1,6 @@
+<!-- cspell:ignore Guidoo Gopro Hero 9 8 7 6 5 4 Insta360 R X2 DJI OSMO Action Camera Harness for Go Pro SJCAM EKEN Accessories -->
+<!-- cspell:ignore Meetee Tatical Molle -->
+
 <link rel="stylesheet" href="../assets/css/smol-slimes.css">
 
 # Smol Strap Designs
