@@ -6,7 +6,7 @@ Welcome to the SlimeVR documentation. This site covers how to [build your own Sl
 
 SlimeVR is a set of open-source software and hardware sensors designed to facilitate full-body tracking (FBT) in virtual reality. The project is built around the core concept of creating a system that can be fully customized to suit each user’s needs. This documentation provides a full breakdown of how to set up prebuilt trackers, as well as guides on building compatible DIY SlimeVR Trackers. For a more detailed explanation of how SlimeVR works, check [SlimeVR 101](slimevr101.md).
 
-## I Have Prebuilt Trackers, What Do I Do Now?
+## I Hqve Prebuilt Trackers, What Do I Do Now?
 
 Welcome new SlimeVR user, we're happy to have you here! For the simplest setup process we suggest you visit our [Quick Setup Guide](quick-setup.md).
 
