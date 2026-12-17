@@ -2,7 +2,7 @@
 
 # Smol Community Docks
 
-Welcome to the Smol Community Docks page!  
+Welcome to the Smol Community Docks page!
 Here you'll find a curated collection of DIY dock solutions contributed by the SlimeVR community.
 
 ## Table Of Contents
@@ -32,16 +32,12 @@ Assembly is as simple as inserting the OTG connectors into the hub.
 
 ## Contributing
 
-Want to share your own DIY strap design, tip, or resource?  
+Want to share your own DIY strap design, tip, or resource?
 We welcome community contributions!
 
-- **How to contribute:**  
+- **How to contribute:**
   - Suggest changes and share your ideas and experience in the [SlimeVR Discord](https://discord.gg/slimevr) -> [Suggestions on strap improvements](https://discord.com/channels/817184208525983775/1202031023945416725) channel.
   - Or, open a pull request on the [SlimeVR Docs GitHub repository](https://github.com/SlimeVR/SlimeVR-Docs-Site).
 
 When contributing, please include clear photos, a description, and any relevant links or files.
 Your contribution helps make VR more accessible and easier to build for everyone!
-
-<hr/>
-
-*Created by Shine Bright ✨ and [Depact](https://github.com/Depact)*

@@ -15,7 +15,7 @@ Open SlimeVR from Applications. (You will get this error shown below)
 
 ## 4. Security
 
-Go to System Settings - > Privacy and Security -> You should see SlimeVR was blocked as shown below. Click "Open Anyway". 
+Go to System Settings - > Privacy and Security -> You should see SlimeVR was blocked as shown below. Click "Open Anyway".
 
 ![mac4](../assets/img/mac%204.png)
 
@@ -37,9 +37,7 @@ Go to System Settings - > Privacy and Security -> Scroll to the bottom -> Securi
 
 ## Allow network access
 
-Open SlimeVR and follow the Setup Guide to connect a tracker. You may run into the below message. Click "Allow" to connect trackers. 
+Open SlimeVR and follow the Setup Guide to connect a tracker. You may run into the below message. Click "Allow" to connect trackers.
 
 
 ![mac3](../assets/img/mac%203.png)
-
-*Created by [Sigtyr](https://github.com/Sigtyr-1), edited by [Smeltie](https://github.com/smeltie)*

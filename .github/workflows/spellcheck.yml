@@ -1,0 +1,96 @@
+name: spellcheck
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  cspell:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run cspell
+        id: cspell
+        run: |
+          set +e
+          npx --yes cspell@10 --no-progress --no-summary --no-color --show-suggestions "src/**/*.md" > cspell-output.txt
+          echo "exit_code=$?" >> "$GITHUB_OUTPUT"
+          cat cspell-output.txt
+
+      - name: Build Report
+        id: report
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          {
+            echo "<!-- cspell-report -->"
+            echo "## Spellcheck Report"
+            echo
+
+            issues=$(grep -c ' - Unknown word ' cspell-output.txt || true)
+            if [ "$issues" -eq 0 ]; then
+              echo "No spelling issues found :white_check_mark:"
+            else
+              echo "Found **$issues** spelling issue(s). :x:"
+              echo
+              echo "| File | Line | Word | Suggestion |"
+              echo "|------|------|------|------------|"
+              grep ' - Unknown word ' cspell-output.txt | head -n 200 | \
+                sed -E 's/^(.+):([0-9]+):[0-9]+ - Unknown word \(([^)]*)\)( Suggestions: \[(.*)\])?.*$/| `\1` | \2 | `\3` | \5 |/' | \
+                sed 's/\*/\\*/g' # cspell marks preferred fixes with *, escape for Markdown
+              if [ "$issues" -gt 200 ]; then
+                echo
+                echo "_Showing the first 200 results, see the workflow log for a full list._"
+              fi
+              echo
+              echo "Fix the spelling, or if they are correct, but not recognized as such, add them to the project-words.txt file."
+            fi
+
+            echo
+            echo '### Words added to the dictionary'
+            echo
+            added=$(git diff "origin/${BASE_REF}...HEAD" -- project-words.txt \
+              | grep -E '^\+[^+]' | sed 's/^+//' | sed '/^[[:space:]]*$/d' || true)
+
+            if [ -z "$added" ]; then
+              echo "No new words in the dictionary."
+            else
+              echo "$added" | sed 's/.*/- `&`/'
+            fi
+          } > report.md
+          cat report.md
+
+      - name: Post or update PR comment
+        if: github.event_name == 'pull_request'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          comment_id=$(gh api "repos/$REPO/issues/$PR/comments" --paginate \
+            --jq '.[] | select(.body | startswith("<!-- cspell-report -->")) | .id' | tail -n 1)
+          if [ -n "$comment_id" ]; then
+            gh api --method PATCH "repos/$REPO/issues/comments/$comment_id" -F body=@report.md > /dev/null
+            echo "Updated comment $comment_id"
+          else
+            gh api --method POST "repos/$REPO/issues/$PR/comments" -F body=@report.md > /dev/null
+            echo "Created a new comment"
+          fi
+
+      - name: Fail if spelling issues were found
+        if: steps.cspell.outputs.exit_code != '0'
+        run: exit 1

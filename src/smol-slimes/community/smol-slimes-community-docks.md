@@ -56,7 +56,3 @@ We welcome community contributions!
 
 When contributing, please include clear photos, a description, and any relevant links or files.
 Your contribution helps make VR more accessible and easier to build for everyone!
-
-<hr/>
-
-*Created by Shine Bright ✨ and [Depact](https://github.com/Depact)*

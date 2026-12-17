@@ -12,7 +12,3 @@ This section provides an overview of the hardware used in Smol Slimes trackers a
 
 - **[DIY Set Cost Calculator](./smol-diy-set-cost-calculator.md)**
   An interactive tool to help you estimate the cost of building your own Smol tracker set.
-
----
-
-*Created by Shine Bright ✨ and [Depact](https://github.com/Depact)*

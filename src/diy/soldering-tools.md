@@ -1,6 +1,6 @@
 # Tools for Soldering Trackers
 
-This is a curated list of soldering gear and supplies, chosen for providing affordable and performing well entry point. 
+This is a curated list of soldering gear and supplies, chosen for providing affordable and performing well entry point.
 
 If you cannot order from AliExpress, try to find them by name on your preferred online store.
 
@@ -13,7 +13,7 @@ If you cannot order from AliExpress, try to find them by name on your preferred 
 
 ### Soldering Iron
 
-- [Sequre S99 (AliExpress)](https://www.aliexpress.com/item/1005007348547222.html) - Recommend the K-tip bundle, you can get it with or without a power supply. 
+- [Sequre S99 (AliExpress)](https://www.aliexpress.com/item/1005007348547222.html) - Recommend the K-tip bundle, you can get it with or without a power supply.
    Uses JBC T245 series tips, and if paired with a genuine tip this iron is basically endgame.
    Uses type-c cable, 21V maximum used voltage, up to 150W depending on tip type.
 
@@ -57,7 +57,7 @@ Tend to come with soldering iron.
 
 ### USB Charger to Power Soldering Iron
 
-If not bought in set with soldering iron. 
+If not bought in set with soldering iron.
 
 **Example links (Not Community Tested):**
 - [UGREEN Nexode X, 100W, USB-C x2, USB-A, GaN (EU brand store)](https://eu.ugreen.com/products/ugreen-nexode-x-100w-mini-gan-charger)
@@ -132,22 +132,22 @@ Use it when tip is dirty with old solder. Dirty on tip looks like dark, crusty s
 
 ### Solder Tip Tinner (Optional, Likely Not Gonna Be Needed)
 
-Not likely to be needed if making bellow 20 Smols. 
+Not likely to be needed if making bellow 20 Smols.
 
 Use if your tip is oxidized. Oxidized tip looks dark, rough, not as reflective.
 
 - [Tip tinner, generic brand (AliExpress)](https://www.aliexpress.com/item/1005008124514052.html) - Apparently quite toxic but it works really well. Get the powder not the goop, 6 grams is plenty
 
-## SnPb, Sn60Pb40, Sn63Pb37 Solder Safety Rules {snpb-sn60pb40-sn63pb37-solder-safety-rules}
+## SnPb, Sn60Pb40, Sn63Pb37 Solder Safety Rules {#snpb-sn60pb40-sn63pb37-solder-safety-rules}
 
-**RULE 1: Blow the Smoke Away: Flux Smoke Is Respiratory Hazard (Causes Astma)**
+**RULE 1: Blow the Smoke Away: Flux Smoke Is Respiratory Hazard (Causes Asthma)**
 
 - Minimum: Solder next to an open window with a small fan blowing the smoke away from you
 - Better: Use cheap fume extractor(fan with charcoal filter) and place it right next to your iron.
 
 **RULE 2: No Eating, Drinking, or Smoking in Soldering Area: Microplastic Is Bad, Lead Dust Is Worse**
 
-- Soldering release lead dust in the air, that settle around you. Getting your favourite mug with a note of lead is not great. Keep everything that you eat, drink or touch with your mouth out of soldering area.
+- Soldering release lead dust in the air, that settle around you. Getting your favorite mug with a note of lead is not great. Keep everything that you eat, drink or touch with your mouth out of soldering area.
 
 **RULE 3: Wash Your Hands: Microscopic Lead Dust Is Bad**
 
@@ -158,9 +158,3 @@ Use if your tip is oxidized. Oxidized tip looks dark, rough, not as reflective.
 ## Smols Soldering Text and Video Manuals
 
 - [Smol Tracker Soldering - SlimeVR Documentation](../smol-slimes/hardware/smol-tracker-soldering.md)
-
----
-
-**Contributors**
-
-Created by @nahkiofficial, Depact, @cosmica_t, @ashyfire33 and q3k
