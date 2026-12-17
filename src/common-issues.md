@@ -96,7 +96,7 @@ Press the "Get Wi-Fi Scan" button and check the Wi-Fi name you entered against t
 ↳ **Cause**: The password that was input is incorrect. Double check you have the correct password and try again.
 
 `[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: Timed out.`<br>
-↳ **Cause**: Your router is not responding to the trackers attempts at connection.<br>
+↳ **Cause**: Your router is not responding to the tracker's attempts at connection.<br>
 Unplugging ALL your routers and extenders for at least 20 seconds then plugging them back in will usually fix this.
 
 _Note: These error messages will only show on trackers with recent firmware (**0.6.2** or newer)_
