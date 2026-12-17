@@ -76,11 +76,11 @@ To find out more, press the "I'm having trouble connecting" button and check the
 
 `[INFO] [WiFiHandler] Loaded credentials for SSID  and pass length 0`<br>
 ↳ **Cause**: The Wi-Fi credentials are not being written to the tracker.<br>
-Try using the **SET WIFI "wifiname" "wifipassword"** command in the command box at the bottom of the page (e.g. **SET WIFI "SpazzWiFi" "Passw0rd1234"**). When successful, the serial log should display "WIFI SET OK".
+Try using the `SET WIFI "wifiname" "wifipassword"` command in the command box at the bottom of the page (e.g. `SET WIFI "SpazzWiFi" "Passw0rd1234"`). When successful, the serial log should display "WIFI SET OK".
 
 `[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: SSID not found.`<br>
 ↳ **Cause**: The Wi-Fi name that was input is not transmitting a 2.4ghz signal _or_ the name was misspelled.<br>
-Press the "Get Wi-Fi Scan" button and check the Wi-Fi name you entered against the results to ensure correct capitalization and check for hidden spaces. 
+Press the "Get Wi-Fi Scan" button and check the Wi-Fi name you entered against the results to ensure correct capitalization and check for hidden spaces.
 
 `[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: incorrect password.`<br>
 ↳ **Cause**: The password that was input is incorrect. Double check you have the correct password and try again.
@@ -100,7 +100,7 @@ The most common fixes for "Searching for the server on the local network..." and
 1. **Restart the router**. If you have multiple routers or extenders, be sure to reboot __all of them__ at the same time.
 1. **Firewall incorrectly set**. Ensure your Ethernet/Wi-Fi connection is set to **Private**. More details [here](common-issues.md#network-profile-is-currently-set-to-public).
 1. **Multiple SlimeVR Instances**. Check that you do not have two copies of the SlimeVR server running on the network.
-1. **Firewall issue**. Go to the SlimeVR Server folder, then right click `firewall.bat` and select "Run as administrator" to add the SlimeVR firewall rules to Windows Defender Firewall. 
+1. **Firewall issue**. Go to the SlimeVR Server folder, then right click `firewall.bat` and select "Run as administrator" to add the SlimeVR firewall rules to Windows Defender Firewall.
 
 If you are still having trouble, try manually adding the SlimeVR Server to your firewall.
 
