@@ -337,7 +337,7 @@ Refer to <a href="#schematics">Smol Schematics -> Antenna (extra option)</a> for
 
 Notes:
 - Has to be isolated to avoid a short circuit on other components.
-- Branded wire slightly worse than solid core, but not significantly.
+- Stranded wire is slightly worse than solid core, but not significantly.
 - Wire can be sourced from ethernet cable.
 
 ### 📏 Kapton Tape (Stacked Only)
