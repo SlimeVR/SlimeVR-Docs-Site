@@ -198,7 +198,7 @@ If it’s only off by a few degrees, shift your trackers inwards or outwards a b
 ## My avatar floats above the ground
 
 - Make sure your floor level is correct by redrawing your boundary and ensure your floor level is set by touching the controller against the floor. If on Quest or other standalone headsets, clear your boundary history beforehand.
-- Ensure your height in both SlimeVR and VRChat is set to your real height. You can measure this accurately using the 'Calculate my height automatically' button under the Body Proportions tab in Slimevr.
+- Ensure your height in both SlimeVR and VRChat is set to your real height. You can measure this accurately using the 'Calculate my height automatically' button under the Body Proportions tab in SlimeVR.
 - Some avatars can have issues with full-body tracking, try switching to an alternative avatar and recalibrating in VRChat. SlimeVR has a VRChat avatar of our mascot which is perfect for testing, and can be found [here](https://vrchat.com/home/avatar/avtr_f66839b2-3ae8-45ef-b5a5-0e768d5c6d34).
 - If you are using a Quest headset, turn off `Use in a lying position` (or similar options) in the headset settings. This can cause both floating and sinking issues.
 
