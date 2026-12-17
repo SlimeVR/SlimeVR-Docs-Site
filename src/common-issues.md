@@ -210,7 +210,7 @@ If it’s only off by a few degrees, shift your trackers inwards or outwards a b
 
 ## My legs cross when sitting down
 
-- Make sure your feet are positioned no closer than 5cm apart and no further than 10cm apart from each other in mounting calibration.
+- During Full Reset and Mounting Reset, make sure your legs go straight down vertically, keeping your feet positioned 8cm to 15cm apart depending on your build. This might feel unnatural, but it's okay.
 - Try mounting your upper leg trackers more outwards, at an angle.
 - Try mounting your upper leg trackers higher on your thighs or lower on your upper legs depending on your build.
 - Reset your body proportions and height in the body proportions menu using the 'Calculate my height automatically' button.
