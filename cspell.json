@@ -1,0 +1,100 @@
+{
+    "$schema": "https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json",
+    "version": "0.2",
+    "dictionaryDefinitions": [
+        {
+            "name": "project-words",
+            "path": "./project-words.txt",
+            "addWords": true
+        }
+    ],
+    "dictionaries": ["project-words", "softwareTerms", "rust"],
+    "ignorePaths": [
+        "book/**",
+        "project-words.txt",
+        "*.hbs",
+        "*.css",
+        "*.js",
+        "tasks/**",
+        "*.step",
+        "*.bat",
+        "*.ftl",
+        "/README.md",
+        "lychee.toml",
+        "flake.nix",
+        "CNAME",
+        "book.toml"
+    ],
+    "patterns": [
+        {
+            "name": "fenced-code-backtick",
+            "pattern": "/^\\s*(`{3,}).*$[\\s\\S]*?^\\s*\\1/gm"
+        },
+        {
+            "name": "fenced-code-tilde",
+            "pattern": "/^\\s*(~{3,}).*$[\\s\\S]*?^\\s*\\1/gm"
+        },
+        {
+            "name": "inline-code-double",
+            "pattern": "/``[\\s\\S]*?``/g"
+        },
+        {
+            "name": "inline-code",
+            "pattern": "/`[^`\\n]+`/g"
+        },
+        {
+            "name": "markdown-code",
+            "pattern": ["fenced-code-backtick", "fenced-code-tilde", "inline-code-double", "inline-code"]
+        },
+        {
+            "name": "embedded-video",
+            "pattern": "/<video [\\s\\S]*?<\\/video>/gm"
+        },
+        {
+            "name": "iframe",
+            "pattern": "/<iframe\\b[\\s\\S]*?<\\/iframe>/gm"
+        },
+        {
+            "name": "image-src",
+            "pattern": "/(<?<img [^>]*)src=\"[^\"]+\"/gm"
+        },
+        {
+            "name": "link-tag",
+            "pattern": "/<link [\\s\\S]*?>/gm"
+        },
+        {
+            "name": "id-attribute",
+            "pattern": "/id=\"[^\"]+\"/gm"
+        },
+        {
+            "name": "heading-anchor",
+            "pattern": "/(<?^#{1,6} [^\\{]+ )\\{#.*?\\}/gm"
+        },
+        {
+            "name": "href-attribute",
+            "pattern": "/href=\"[^\"]+\"/gm"
+        },
+        {
+            "name": "src-attribute",
+            "pattern": "/src=\"[^\"]+\"/gm"
+        }
+    ],
+    "languageSettings": [
+        {
+            "languageId": "markdown",
+            "ignoreRegExpList": [
+                "markdown-code",
+                "embedded-video",
+                "iframe",
+                "image-src",
+                "link-tag",
+                "id-attribute",
+                "heading-anchor",
+                "href-attribute",
+                "src-attribute"
+            ]
+        }
+    ],
+    "words": ["mdbook", "toml"],
+    "language": "en"
+}

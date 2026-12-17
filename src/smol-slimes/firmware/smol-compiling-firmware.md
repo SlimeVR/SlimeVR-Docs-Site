@@ -268,7 +268,7 @@ type    |id      |packet data                                                   
 
 ##### Flashing/Fixing bricked bootloader
 1. Launch "J-Flash Lite."
-    * **Target Device:** NRF52840_XXAA
+    * **Target Device:** `NRF52840_XXAA`
     * **Target Interface:** SWD
     * **Speed:** 4000
 1. Click the "OK" button.
@@ -278,7 +278,7 @@ type    |id      |packet data                                                   
 ##### RTT/Debugging
 1. Launch "RTT Viewer."
     * **Connection to J-Link:** USB
-    * **Specify Target Device:** NRF52840_XXAA
+    * **Specify Target Device:** `NRF52840_XXAA`
     * **Force go on connect:** Checked
     * **Target Interface & Speed:** SWD / 4000 hKz
     * **RTT Control Block:** Auto Detect

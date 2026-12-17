@@ -9,36 +9,36 @@ On this page you will find several ways to flash SlimeVR trackers and how to man
 # Update Your SlimeVR Trackers
 Under normal circumstances, official SlimeVR trackers should be updated using the icon that appears on the trackers in the main menu
 
-![update](assets/img/Official_Tracker_Update.png)
+![Tracker in the tracker list showing 'update required' icon](assets/img/Official_Tracker_Update.png)
 
 
 > [!WARNING]
 > Beware that the trackers need to be charged to at least 50% for this process.
 
-![updatelowbattery](assets/img/Official_Tracker_Update_Low_Battery.png)
+![Tracker in the tracker list cannot update, because of low battery](assets/img/Official_Tracker_Update_Low_Battery.png)
 
 
 Upon clicking the update icon, you should be met with the following screen, please select the trackers you wish to update and click "Update Selected Trackers".
 
-![update1](assets/img/Official_Tracker_Update_1.png)
+![Screen for selecting trackers to be updated](assets/img/Official_Tracker_Update_1.png)
 
 Now, turn the trackers selected for the update off and on again!
 > [!WARNING]
 > Do not unplug or turn off the tracker during the upload process unless told to do so, it may make the tracker unusable.
 
-![update2](assets/img/Official_Tracker_Update_2.png)
+![Tracker during update process asking to be restarted](assets/img/Official_Tracker_Update_2.png)
 
 Now, the software will upload the firmware to the selected trackers.
 
-![update3](assets/img/Official_Tracker_Update_3.png)
+![Tracker in the process of having the firmware uploaded to it](assets/img/Official_Tracker_Update_3.png)
 
 Next, the software will apply the updated firmware to the selected trackers.
 
-![update4](assets/img/Official_Tracker_Update_4.png)
+![Tracker in the process of applying the update](assets/img/Official_Tracker_Update_4.png)
 
 And that's it! Your tracker(s) should now be up to date!
 
-![update5](assets/img/Official_Tracker_Update_5.png)
+![Successfully updated tracker](assets/img/Official_Tracker_Update_5.png)
 
 Now, turn the trackers selected for the update off and on again!
 
@@ -61,7 +61,7 @@ Now, turn the trackers selected for the update off and on again!
 # USB Recovery
 
 This method should only be used when wireless (OTA) is not an option.
-You are expected to disasemble the tracker during these steps, **this does not void your warranty.**
+You are expected to disassemble the tracker during these steps, **this does not void your warranty.**
 
 > [!WARNING]
 > This method requires the following items:
@@ -74,36 +74,36 @@ You are expected to disasemble the tracker during these steps, **this does not v
 ## Disassembling The Tracker
 Start by turning off your tracker and removing the strap. Use a **pozidrive** screwdriver (JIS and Phillips head may work but can strip out the screws) to undo the screws on the back of the tracker.
 
-![Tracker Screw Disassembly](assets/img/Tracker_Unscrew.png)
+![Tracker upside down with the screws removed](assets/img/Tracker_Unscrew.png)
 
 After removing the back cover you can carefully lift out the battery and lay it on the side. Then you can gently lift the PCB out at an angle by lifting the back side of the pcb (opposite side to the power switch and USB port).
 
 > [!WARNING]
 > Make sure not to touch the black antenna found on the rear left side. As this can be fragile!
 
-![Tracker Disassembly](assets/img/Tracker_Disassemble.png)
+![Disassembled tracker](assets/img/Tracker_Disassemble.png)
 
 Inspect the back of the PCB to determine which revision you have.
 
-![Tracker PCB Revision](assets/img/Board_Identification.png)
+![Tracker circuit board showing the revision number "R14"](assets/img/Board_Identification.png)
 
 ## Flashing Via USB (Serial)
 You can find the "DIY Firmware Tool" under your settings menu in the SlimeVR software.
 
 If you are using official SlimeVR, select "SlimeVR" for v1.0 or v1.1 BNO based trackers, or "SlimeVR v1.2" for v1.2 ICM based trackers, then select the Firmware source "SlimeVR-Tracker-ESP".
 
-![step1](assets/img/Tracker_Flashing_1.png)
+![Selecting the board version](assets/img/Tracker_Flashing_1.png)
 
 Select the latest available firmware by selecting the highest number in the list and clicking "Next Step".
 
-![step2](assets/img/Tracker_Flashing_2.png)
+![Selecting the firmware version](assets/img/Tracker_Flashing_2.png)
 
 For this step, your tracker needs to be plugged in (Do not turn it on yet).
 To Flash the tracker via USB select "serial", enter your Wi-Fi Credentials, and select the detected serial device from the dropdown menu (should be "USB-SERIAL CH340")
 > [!WARNING]
 > The Wi-Fi name and password are both case-sensitive!
 
-![step3](assets/img/Tracker_Flashing_4_SRL.png)
+![Configuring flashing method for serial updates](assets/img/Tracker_Flashing_4_SRL.png)
 
 
 Now, for the next step, you will have to boot the tracker into bootloader mode by doing the following.
@@ -117,26 +117,26 @@ You know you will have done it correctly if the blue LED gives a single fast bli
 |    R12    |            Turn on the tracker whilst shorting the circular FLASH pad on the top side of the board, and the metal shield of the microcontroller.               |
 |    R14    |                                           Turn on the tracker while holding the FLASH button on the top side of the board, you can let go after turning it on.                           |
 
-![Tracker R11](assets/img/R11_board_reset.png)
-![Tracker R12](assets/img/R12_board_reset.png)
-![Tracker R14](assets/img/R14_board_reset_sw.png)
+![Entering boot mode on R11 trackers](assets/img/R11_board_reset.png)
+![Entering boot mode on R12 trackers](assets/img/R12_board_reset.png)
+![Entering boot mode on R14 trackers](assets/img/R14_board_reset_sw.png)
 
 
 Now click "Next Step", it should move on to the following screen where it will synchronize with the MCU.
 If this fails you might have to click retry. If that does not fix it, please retry the above step to ensure it's in bootloader mode (The Blue LED should give a single fast blue blink when powered on into bootloader mode).
 
-![step8](assets/img/Tracker_Flashing_8.png)
+![Tracker in the process of connecting to the update tool](assets/img/Tracker_Flashing_8.png)
 
 The update should now be getting applied to the tracker.
 > [!CAUTION]
 > Do not turn off the tracker while it is applying the update!
 
-![step9](assets/img/Tracker_Flashing_9.png)
+![Tracker in the process of applying the update](assets/img/Tracker_Flashing_9.png)
 
 The update should now be complete!
 If you get an error, try clicking retry. If that doesn't fix the problem, you may have to start over.
 
-![step10](assets/img/Tracker_Flashing_10.png)
+![Successfully updated tracker](assets/img/Tracker_Flashing_10.png)
 
 
 Finally, turn the tracker off and on again to reconnect it to the software. You can repeat the process for any other trackers that may need to be recovered.
@@ -148,35 +148,35 @@ You can find the "DIY Firmware Tool" under the settings menu in the SlimeVR soft
 
 If you are using official SlimeVR trackers, select "SlimeVR" and click "Next Step"
 
-![step1](assets/img/Tracker_Flashing_1.png)
+![Selecting the board version](assets/img/Tracker_Flashing_1.png)
 
 Select the latest available or desired firmware by selecting the version number from the list and click "Next Step"
 
-![step2](assets/img/Tracker_Flashing_2.png)
+![Selecting the firmware version](assets/img/Tracker_Flashing_2.png)
 
 To Flash the tracker wirelessly select "OTA" and then select all the trackers you wish to flash.
 For this step your trackers need to be on and connected to your Wi-Fi. When you have selected all the desired trackers, click "Next Step".
 
-![step3](assets/img/Tracker_Flashing_3_OTA.png)
+![](assets/img/Tracker_Flashing_3_OTA.png)
 
 On this step you will have to turn the tracker(s) off and back on again, this way we can verify OTA is enabled and start flashing the tracker(s).
 > [!WARNING]
 > If the tool says: "Timeout", you need to click "Retry" and follow the instructions on screen.
 
-![step5](assets/img/Tracker_Flashing_5.png)
+![Configuring the flashing method for OTA updates](assets/img/Tracker_Flashing_5.png)
 
 
 The tracker(s) will now start updating.
 > [!CAUTION]
 > Do not turn off the tracker while it is flashing!
 
-![step6](assets/img/Tracker_Flashing_6.png)
+![Tracker in the process of updating](assets/img/Tracker_Flashing_6.png)
 
 
 
 The tracker is now updated and ready to go!
 
-![step7](assets/img/Tracker_Flashing_7.png)
+![Successfully updated tracker](assets/img/Tracker_Flashing_7.png)
 
 > [!CAUTION]
 > If a tracker has stopped working after flashing it, do not flash any other trackers and refer to the USB flashing section above to recover it.

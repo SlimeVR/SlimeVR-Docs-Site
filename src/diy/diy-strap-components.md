@@ -1,3 +1,5 @@
+<!-- cspell:ignore Astrix -->
+
 # DIY Straps Components
 
 This page covers parts used to assemble DIY straps for both WiFi and Smol slime trackers.
