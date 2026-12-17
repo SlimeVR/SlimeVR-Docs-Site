@@ -34,6 +34,8 @@ If you are using wires to assemble your trackers it is generally recommended to 
 </ul>
 
 
+The ESP8266's ADC0/TOUT natively supports 0 to 1.0v. The D1 Mini's onboard 100k/220k voltage divider extends the range to 3.2v. The additional 180k resistor extends it to 5v, suitable for measuring Li-ion voltage.
+
 <div class="chip" id="d1" style="position: relative; width: 100%;"></div>
 
 <div class="diodeDirectionCont">
@@ -43,7 +45,7 @@ If you are using wires to assemble your trackers it is generally recommended to 
 
 | Label |  GPIO  |       Input      |    Output   |                     Description                     |
 |:-----:|:------:|:----------------:|:-----------:|:---------------------------------------------------:|
-| A0    | ADC0   | Analog Input     | No          | For analog input from 0 to 3.3v and no output.      |
+| A0    | ADC0   | Analog Input     | No          | For analog input from 0 to 3.2v and no output.      |
 | RX    | GPIO3  | Yes              | RX pin only | High at Boot.                                       |
 | TX    | GPIO1  | Tx pin only      | Yes         | High at Boot.                                       |
 | D0    | GPIO16 | No interrupt     | No I2C, PWM | Used to wake up chip from deep sleep, High at Boot. |
