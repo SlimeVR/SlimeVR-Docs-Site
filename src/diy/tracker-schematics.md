@@ -56,14 +56,14 @@ If you are using wires to assemble your trackers it is generally recommended to 
 
 The community provides a few IMU modules you can choose from depending on which IMU you want to use. The modules are default wired to use SPI communication. They include configuration jumper pads that you can use to connect the magnetometer and/or configure the module for I2C communication.
 
-To connect a jumper pad use a soldering iron to heat up one pad, melt on solder, then use your irons tip to bridge solder over onto the other pad. [(video tutorial by Adafruit)](https://www.youtube.com/shorts/uOp_2-7_1Hw?t=42)
+To connect a jumper pad use a soldering iron to heat up one pad, melt on solder, then use your iron's tip to bridge solder over onto the other pad. [(video tutorial by Adafruit)](https://www.youtube.com/shorts/uOp_2-7_1Hw?t=42)
 
 To configure the module as the **Main IMU** you will need to **connect jumper pads 1, 2, 3, and 9**. <br />
 To configure the module as an **Extension IMU** you will need to **connect jumper pads 1, 2, 3, and 4**. 
 
 Check the wiring diagrams above if you are confused.
 
-If you want to connect the magnetometer you may need to connect a few more jumper pads depending on your module version. Check the bottom of your module to identify it's version, if it is v1.2 or newer the magnetometer is already hooked up by default. If you have an older module version or it does not show a version number then you will need to **connect jumper pads 5, 6, 7, and 8** to use the magnetometer.
+If you want to connect the magnetometer you may need to connect a few more jumper pads depending on your module version. Check the bottom of your module to identify its version, if it is v1.2 or newer the magnetometer is already hooked up by default. If you have an older module version or it does not show a version number then you will need to **connect jumper pads 5, 6, 7, and 8** to use the magnetometer.
 
 | Jumper Pad |   Pin    |           When to connect/bridge            |                     Description                          |
 |:----------:|:--------:|:-------------------------------------------:|:--------------------------------------------------------:|
