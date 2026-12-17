@@ -85,7 +85,7 @@ To find out more, press the "I'm having trouble connecting" button and check the
 **Press the "Reboot" button or switch the tracker off/on to see the following debug messages:**
 
 `[INFO] [WiFiHandler] Loaded credentials for SSID  and pass length 0`<br>
-↳ **Cause**: The WiFi credentials are not being written the tracker.<br>
+↳ **Cause**: The Wi-Fi credentials are not being written to the tracker.<br>
 Try using the **SET WIFI "wifiname" "wifipassword"** command in the command box at the bottom of the page (e.g. **SET WIFI "SpazzWiFi" "Passw0rd1234"**). When successful, the serial log should display "WIFI SET OK".
 
 `[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: SSID not found.`<br>
