@@ -147,3 +147,12 @@ punt-cuncher
 rosdayle
 sctanf
 tomyum
+Linksys
+Tenda
+Beamforming
+WLAN
+wifiname
+wifipassword
+Spazz
+Passw
+Portmaster
