@@ -213,7 +213,7 @@ If the issue persists after rebooting the router, the following list of **router
 To access your router's settings, consult the manual or type the IP address of the router into a browser.
 
 
-If the above settings do not fix the issue, try a windows hotspot if you have a windows PC, or consider purchasing a dedicated VR router.<br>
+If the above settings do not fix the issue, try a Windows Hotspot if you have a Windows PC, or consider purchasing a dedicated VR router.<br>
 More info here: https://docs.slimevr.dev/server/alternate-wifi.html
 
 ## My tracker keeps flashing
