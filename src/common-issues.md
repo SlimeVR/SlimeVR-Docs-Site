@@ -90,7 +90,7 @@ Try using the **SET WIFI "wifiname" "wifipassword"** command in the command box 
 
 `[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: SSID not found.`<br>
 ↳ **Cause**: The Wi-Fi name that was input is not transmitting a 2.4ghz signal _or_ the name was misspelled.<br>
-Press the "Get Wi-Fi Scan" button and check the Wi-Fi name you entered against the results to ensure correct capitalisation and check for hidden spaces. 
+Press the "Get Wi-Fi Scan" button and check the Wi-Fi name you entered against the results to ensure correct capitalization and check for hidden spaces. 
 
 `[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: incorrect password.`<br>
 ↳ **Cause**: The password that was input is incorrect. Double check you have the correct password and try again.
