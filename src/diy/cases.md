@@ -1,12 +1,10 @@
 # Community-built Cases
 
-```admonish warning
-Choose a case with a PCB if possible!
-```
+> [!WARNING]
+> Choose a case with a PCB if possible!
 
-```admonish info
-If you are looking for official cases as a replacement or for official DIY kits [those can be found here!](https://shop.slimevr.dev/products/copy-of-slimevr-main-case-pc-plastic).
-```
+> [!NOTE]
+> If you are looking for official cases as a replacement or for official DIY kits [those can be found here!](https://shop.slimevr.dev/products/copy-of-slimevr-main-case-pc-plastic).
 
 The SlimeVR community has built a huge number of cases for style, internals and purpose. If you wish to add your case to this page, please fork the docs on Github.
 
@@ -16,7 +14,7 @@ The SlimeVR community has built a huge number of cases for style, internals and 
 * TOC
 {:toc}
 
-## Community Case Designs Recommended for New Builds 
+## Community Case Designs Recommended for New Builds
 
 ### Shine Bright's meowCarrier PCB Case
 <b><p style="color: green;">This is the most recommended case for new builds</p></b>
@@ -28,7 +26,7 @@ The SlimeVR community has built a huge number of cases for style, internals and 
 
 *Image: Meia*
 
-* Customisable, see the Github for more information on ordering and assembly.
+* Customizable, see the Github for more information on ordering and assembly.
 * PCB, see Github for more details.
 * LSM6DSR, LSM6DSV, ICM-45686, BNO085
 * Some community made adaptations/modifications.
@@ -46,9 +44,9 @@ The SlimeVR community has built a huge number of cases for style, internals and 
 
 *Image: Sorakage*
 
-* Customisable, see the Github for more information.
+* Customizable, see the Github for more information.
 * PCB, see Github for more details.
-* BMI-160, BMI-270, BNO085, LSM6DSVTR, ICM-42688
+* BMI-160, BMI-270, BNO085, LSM6DSV, ICM-42688
 * A popular choice with a good variety of community made adaptations/modifications, mainly for bigger batteries.
 * Specific battery sizes (803035 or 903035)
 
@@ -65,7 +63,7 @@ The SlimeVR community has built a huge number of cases for style, internals and 
 
 *Image: Gorbit99*
 
-* Customisable, see the Github for more information.
+* Customizable, see the Github for more information.
 * PCB, see Github for more details.
 * LSM6DSR, LSM6DSV, ICM-45686
 * Some community made adaptations/modifications.

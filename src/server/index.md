@@ -2,7 +2,7 @@
 
 This guide should help you set up SlimeVR trackers and software.
 
-The guide assumes you have either working and flashed DIY trackers, or production trackers. If you are looking for information building your own trackers please jump to our [DIY guide page](../diy/README.md), if you need to flash your tracker's firmware check the [firmware guide](../firmware/README.md).
+The guide assumes you have either working and flashed DIY trackers, or production trackers. If you are looking for information building your own trackers please jump to our [DIY guide page](../diy/index.md), if you need to flash your tracker's firmware check the [firmware guide](../firmware/index.md).
 
 > PLEASE NOTE: The follow pages are out of date currently, if you are setting up your trackers for the first time please visit our [Quick Setup Guide](../quick-setup.md).
 
