@@ -82,7 +82,7 @@ The most common issues that cause this error are:
 ### Debugging a tracker that is not connecting to Wi-Fi:
 To find out more, press the "I'm having trouble connecting" button and check the serial logs of a plugged in tracker when it boots up. This will normally give you a good hint at what the issue is and will help others identify the problem you are having. You can also navigate there by going to Settings > Utilities > Serial console.
 
-**Press the "Reboot" button or switch the tracker off/on to see the following debug messages:**
+**Press the "Reboot" button or switch the tracker off then on to see the following debug messages:**
 
 `[INFO] [WiFiHandler] Loaded credentials for SSID  and pass length 0`<br>
 ↳ **Cause**: The Wi-Fi credentials are not being written to the tracker.<br>
