@@ -186,7 +186,7 @@ If it’s only off by a few degrees, shift your trackers inwards or outwards a b
 ## My feet sink into the floor / I'm sliding a lot
 
 - Make sure "Skating correction" and "Floor clip" are enabled in the SlimeVR Settings > Tracking settings.
-- Ensure your height in both SlimeVR and VRChat is set to your real height. You can measure this accurately using the 'Calculate my height automatically' button under the Body Proportions tab in Slimevr.
+- Ensure your height in both SlimeVR and VRChat is set to your real height. You can measure this accurately using the 'Calculate my height automatically' button under the Body Proportions tab in SlimeVR.
 - Experiment with different mounting that might be more stable for your SlimeVR trackers, such as mounting thigh trackers closer or further from your knees, and more or less outwards.
 
 ## My feet are incorrect/move incorrectly
