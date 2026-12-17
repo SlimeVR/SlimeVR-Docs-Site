@@ -210,7 +210,7 @@ If the issue persists after rebooting the router, the following list of **router
 * Disable Fast Roaming
 * Disable Beamforming
 
-To access your router's settings, consult the manual or type the IP address of the router into a browser. Additionally, routers commonly will have their login information on a sticker attached to the router itself, usually on the underside or back.
+To access your router's settings, type the IP address of the router into a browser or use the APP associated with the router brand. Information regarding these can be found by consulting the manual or checking the underside and back of the router, as most will have their login information on a sticker attached to the router itself.
 
 
 If the above settings do not fix the issue, try a Windows Hotspot if you have a Windows PC, or consider purchasing a dedicated VR router.<br>
