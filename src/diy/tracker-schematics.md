@@ -1,8 +1,7 @@
 # Tracker Schematics
 
-```admonish important
-SPI is the preferred protocol due to its better performance and energy efficiency. As a result, I2C may eventually be phased out and might not be supported in future firmware updates. Note that the magnetometer is not yet available over SPI.
-```
+> [!IMPORTANT]
+> SPI is the preferred protocol due to its better performance and energy efficiency. As a result, I2C may eventually be phased out and might not be supported in future firmware updates. Note that the magnetometer is not yet available over SPI.
 
 ## Wemos D1 Mini
 
@@ -59,7 +58,5 @@ If you are using a ribbon cable or similar layout, use the following cable layou
 If you are using a twisted pair cable or similar layout, use the following cable layout as a reference:
 
 ![Twisted pair cable I2C layout](../assets/img/twisted_pair.png)
-
-*Code put together by Carl (<https://github.com/carl-anders>), with images made by Lune#0241, nwbx01, Meia, Aed and Reclusious#2022 thanks to the help of the whole DIY community. Doc page integration by emojikage. Edited by calliepepper, Aed, and Amebun. Thanks to snapchat_hotdog for the testing on the extension lengths.*
 
 <script src="../assets/js/schematics.js"></script>

@@ -25,7 +25,7 @@ Put trackers on based on your predefined positions. You can use any comfortable 
 
 - Upper Chest: facing forward, above the breasts.
 - Chest: facing forward, on the middle or lower part of the chest.
-- Waist: facing foward or to the side on your waist (above you hip, around the level of your belly button) depending on your build.
+- Waist: facing forward or to the side on your waist (above you hip, around the level of your belly button) depending on your build.
 - Hip: facing forward or back on your hip (where you put your belt).
 - Upper leg: just above the knee or higher up the thigh depending on your build.
 - Lower leg: on the ankle facing any direction you like.
@@ -49,5 +49,3 @@ Ultimately the perfect mounting positions are dependant on the person, as body s
 <div class="video-container">
 <iframe width="100%" height="auto" src="https://www.youtube.com/embed/aM0jXEYQAeY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay muted; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
-
-_Created by eiren, edited by adigyran, calliepepper, spazzwan, erimel, emojikage and nwbx01, styled by calliepepper. Videos created by zrock35_

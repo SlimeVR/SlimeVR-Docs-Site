@@ -1,8 +1,7 @@
 # Smol Compiling Firmware
 
-```admonish warning
-This is the method of compiling firmware if [pre-compiled firmware for default pins](./smol-pre-compiled-firmware.md) doesn't fit your needs.
-```
+> [!WARNING]
+> This is the method of compiling firmware if [pre-compiled firmware for default pins](./smol-pre-compiled-firmware.md) doesn't fit your needs.
 
 This page contains step-by-step guide for building the firmware from source, including required tools, repository setup, and build instructions.
 
@@ -52,11 +51,10 @@ If you're using an existing case design, you can opt for prebuilt firmware; othe
 **Note:** It is recommended to clone to a file path that does not contain whitespace or Unicode characters. You may encounter errors when building the firmware.
 
 ## Building Firmware using nRF Connect for VS Code
-```admonish important
-***ProMicro Build Variants***
-**I2C:** Edit `promicro_uf2.dts` and build using `promicro_uf2/nrf52840/i2c`.
-**SPI:** Edit `promicro_uf2.dts` and build using `promicro_uf2/nrf52840/spi`.
-```
+> [!IMPORTANT]
+> ***ProMicro Build Variants***
+> **I2C:** Edit `promicro_uf2.dts` and build using `promicro_uf2/nrf52840/i2c`.
+> **SPI:** Edit `promicro_uf2.dts` and build using `promicro_uf2/nrf52840/spi`.
 
 1. Open the folder for one of the repositories.
 1. Make any pin changes or necessary adjustments to ```boards\MANUFACTURER\BOARD_NAME.dts```.
@@ -151,16 +149,14 @@ Replace BOARD with your specific board (e.g. `promicro_uf2/nrf52840` for the Pro
 The compiled firmware will be located at `PROJECT_DIR/build/PROJECT_DIR/zephyr/zephyr[.hex|.uf2]`.
 
 ## Protocols
-```admonish important
-This section offers advanced information about the communication protocol and is not necessary for building your own smol slimes.
-```
+> [!IMPORTANT]
+> This section offers advanced information about the communication protocol and is not necessary for building your own smol slimes.
 
 <details>
   <summary>HID Protocol</summary>
 
-```admonish warning
-The HID Protocol is not finalized and is subject to change in future versions of the SlimeVR Server.
-```
+> [!WARNING]
+> The HID Protocol is not finalized and is subject to change in future versions of the SlimeVR Server.
 
 ### Tracker -> Server
 ```
@@ -204,9 +200,8 @@ type    |id      |packet data                                                   
 </details>
 
 ## Troubleshooting
-```admonish important
-Please open a GitHub issue for any firmware bugs or issues in the corresponding repositories.
-```
+> [!IMPORTANT]
+> Please open a GitHub issue for any firmware bugs or issues in the corresponding repositories.
 
 ### Check Console Logs
 
@@ -237,9 +232,9 @@ Please open a GitHub issue for any firmware bugs or issues in the corresponding 
 
 #### J-Link, nRF52/nRF52840 Development Kit, and OB-ARM Debugger
 
-1. Install J-Link Software and Documentation Pack: 
+1. Install J-Link Software and Documentation Pack:
     <a href="https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack">https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack</a>
-2. Download Bootloader HEX File for your device 
+2. Download Bootloader HEX File for your device
 <div class="table-wrapper">
   <table>
     <thead>
@@ -273,7 +268,7 @@ Please open a GitHub issue for any firmware bugs or issues in the corresponding 
 
 ##### Flashing/Fixing bricked bootloader
 1. Launch "J-Flash Lite."
-    * **Target Device:** NRF52840_XXAA
+    * **Target Device:** `NRF52840_XXAA`
     * **Target Interface:** SWD
     * **Speed:** 4000
 1. Click the "OK" button.
@@ -283,7 +278,7 @@ Please open a GitHub issue for any firmware bugs or issues in the corresponding 
 ##### RTT/Debugging
 1. Launch "RTT Viewer."
     * **Connection to J-Link:** USB
-    * **Specify Target Device:** NRF52840_XXAA
+    * **Specify Target Device:** `NRF52840_XXAA`
     * **Force go on connect:** Checked
     * **Target Interface & Speed:** SWD / 4000 hKz
     * **RTT Control Block:** Auto Detect
@@ -309,7 +304,3 @@ Please open a GitHub issue for any firmware bugs or issues in the corresponding 
 | Name              | Author     | Description                                                                | Links                                                      |
 | ----------------- | ---------- | -------------------------------------------------------------------------- | ---------------------------------------------------------- |
 | Stacked-SmolSlime | LyallUlric | Fork of main branch with firmware tailored for stacked ProMicro trackers. | [Github](https://github.com/LyallUlric/Stacked-SmolSlime/) |
-
-<hr/>
-
-*Created by Shine Bright ✨, [Depact](https://github.com/Depact) and [Seneral](https://github.com/Seneral)*

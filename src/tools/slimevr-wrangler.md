@@ -36,6 +36,3 @@ This is a problem that might be related to a newer Windows update. Try this, and
 * Go to the Windows Setting app -> Bluetooth & other devices.
 * Press on the Joy-Con that won't connect. Press "Remove device".
 * Pair the device again. It should now show up.
-
-
-*Created by Carl (<https://github.com/carl-anders>), edited by nwbx01*

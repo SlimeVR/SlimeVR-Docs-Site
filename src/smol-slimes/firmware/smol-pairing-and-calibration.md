@@ -25,9 +25,8 @@ You’ll need a serial terminal program to send commands to your trackers and re
         _(Find your port with `sudo dmesg`.)_
 - **Windows Alternative:** <a href="https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html" target="_blank">PuTTY</a>
 
-```admonish tip
-Prefer an easy-to-use app? Check out [SmolSlimeConfigurator](SmolSlimeConfigurator.md)
-```
+> [!TIP]
+> Prefer an easy-to-use app? Check out [SmolSlimeConfigurator](SmolSlimeConfigurator.md)
 
 ## Pairing Trackers (First Time)
 
@@ -58,9 +57,8 @@ You can pair individual trackers to your receiver one at a time using the `add` 
     - `[00:30:51.060,028] <inf> esb_event: Paired`
 7. Repeat all steps for each additional **tracker**.
 
-```admonish tip
-The tracker LED will stop blinking once paired. Verify it is connected by moving it to appear in SlimeVR Server. If they don't, `reboot` both trackers/receiver, then `exit` pairing mode on the receiver.
-```
+> [!TIP]
+> The tracker LED will stop blinking once paired. Verify it is connected by moving it to appear in SlimeVR Server. If they don't, `reboot` both trackers/receiver, then `exit` pairing mode on the receiver.
 
 ## Calibrate Trackers
 
@@ -79,13 +77,11 @@ The 6-sided calibration aligns the accelerometer across all six axes. This metho
 2. Run the `6-side` command.
 3. Place the tracker on each side as prompted. The console will tell you when to rotate, or you can watch for the LED success blinks.
 
-```admonish tip
-You can unplug the cable immediately after executing the `6-side` command. When prompted for the final side, it can be easier to disconnect your USB cable and position the side with the USB port on a flat surface.
-```
+> [!TIP]
+> You can unplug the cable immediately after executing the `6-side` command. When prompted for the final side, it can be easier to disconnect your USB cable and position the side with the USB port on a flat surface.
 
-```admonish warning
-Incorrect `6-side` calibration can make tracking worse! Hold your tracker steady on a **flat, stable** surface during calibration.
-```
+> [!WARNING]
+> Incorrect `6-side` calibration can make tracking worse! Hold your tracker steady on a **flat, stable** surface during calibration.
 
 ### Magnetometer
 
@@ -93,9 +89,8 @@ Magnetometer calibration is disabled by default. When enabled, it runs automatic
 
 The LED will blink when you place it flat on each side and will blink continuously when it is ready to save.
 
-```admonish warning
-Magnetometers can improve tracking; however, in environments with strong magnetic interference (like metal desks or PCs), performance may worsen.
-```
+> [!WARNING]
+> Magnetometers can improve tracking; however, in environments with strong magnetic interference (like metal desks or PCs), performance may worsen.
 
 ## Troubleshooting
 
@@ -219,7 +214,3 @@ Status codes consist of one or more status values (added together) listed below:
 | 16   | SYS_STATUS_PLUGGED             |
 | 32   | SYS_STATUS_CALIBRATION_RUNNING |
 | 64   | SYS_STATUS_BUTTON_PRESSED      |
-
----
-
-_Created by Shine Bright ✨, [Depact](https://github.com/Depact) and [Seneral](https://github.com/Seneral). Edited by [Brisfknibis](https://github.com/brisfknibis)._

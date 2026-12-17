@@ -7,7 +7,7 @@ The latest [SlimeVR Installer can be found here.](https://slimevr.dev/download) 
 
 ![The Installer wizard](../assets/img/Setup_Installer.png)
 
-Bear in mind, if you plan on using the server purely for [standalone usage via OSC](osc-information.md), and not PC VR via SteamVR, you can de-select **SteamVR Driver**, **SlimeVR Feeder App**, and **USB drivers**. If you don't already have SteamVR installed and have launched it previously, you may encounter an error.
+Bear in mind, if you plan on using the server purely for [standalone usage via OSC](osc-information.md), and not PC VR via SteamVR, you can de-select **SteamVR Driver** and **USB drivers**. If you don't already have SteamVR installed and have launched it previously, you may encounter an error.
 
 ## Test Your Trackers
 Turn each tracker on and see if they work.
@@ -22,7 +22,7 @@ Each tracker should blink an LED briefly on startup, and then blink every few se
 | 5                | IMU error                                          |
 
 
-If a tracker doesn't start up, try charging it. Connect the tracker via USB port to your PC or any USB charger. A red LED light should light up to indicate that it's charging. A green LED or blue LED light means it's fully charged (LED might be a different colour depending on your charging board). Try turning the tracker on during charging to see if it works.
+If a tracker doesn't start up, try charging it. Connect the tracker via USB port to your PC or any USB charger. A red LED light should light up to indicate that it's charging. A green LED or blue LED light means it's fully charged (LED might be a different color depending on your charging board). Try turning the tracker on during charging to see if it works.
 
 **Please note that as a rule, DIY trackers should be kept off while charging outside of this specific case.**
 
@@ -43,5 +43,3 @@ Depending on what IMU you are using, you will need to calibrate them in differen
 1. In SlimeVR Server, you should see the rotation change for your headset and controllers as you move them around:
 
    ![Image of trackers in SlimeVR](../assets/img/HMD_position.png)
-
-*Created by Eiren, edited by adigyran, calliepepper, emojikage and nwbx01, styled by calliepepper.*

@@ -1,3 +1,5 @@
+<!-- cspell:ignore BOARD_WEMOSD1MINI SLIMEVR -->
+
 # Common Issues
 
 This page aims to list and provide solutions to frequently encountered issues. If nothing here answers your question, or a given fix does not help, please feel free to ask your question in the [#support-forum](https://discord.com/channels/817184208525983775/1025104406393405491) on the [SlimeVR Discord](https://discord.gg/slimevr). Make sure you mention all of the steps you have tried from here when asking for help. Keep in mind that some solutions may not apply to your SlimeVR Trackers, especially if they are DIY or purchased from a third-party seller.
@@ -26,9 +28,6 @@ From there, switch the setting called "Network Profile Type" to "Private Network
 
 ![network1](assets/img/network_private_1.png)
 ![network2](assets/img/network_private_2.png)
-
-## Feeder App window closes immediately after opening
-This is intended behaviour on later versions—the Feeder app continues to run in the background after the window auto-closes. 
 
 ## The SlimeVR Server won't start
 
@@ -155,14 +154,15 @@ Check your INT wire, there is either a bad connection or you have it connected t
 - Additionally, after 15 or more minutes of use, take the trackers off and place them flat for 10-20s before putting them back on. This ensures that the IMU adjusts to your body temperature.
 
 ## Ankle and foot trackers appear as one tracker
-This is normal. SlimeVR combines the position of the ankle tracker with the rotation of the foot tracker—which means SteamVR only reports one foot tracker.
+This is normal. SlimeVR combines the position of the ankle tracker with the rotation of the foot tracker, which means SteamVR only reports one foot tracker.
 
 ## My trackers are bound to the wrong body part in SteamVR
-If this happens in SteamVR, make sure your trackers are assigned to the right body parts in SlimeVR. Do not touch the assignments in SteamVR.
+Make sure your trackers are assigned to the right body parts in SlimeVR.
 
-## Moving one tracker moves other body parts in VRChat
-- Ensure that IK calibration range is set to 0.2 in VRChat.
-- Ensure that Legacy Calibration and Legacy IK are both disabled in VRChat
+## Moving one tracker moves another body parts in VRChat
+This is usually due to a tracker binding to the wrong bone in VRChat, usually an elbow tracker binding to the chest.
+
+To prevent that, set IK calibration range in VRChat to 0.2m or less.
 
 ## Trackers are moving in the wrong direction when I move
 
@@ -256,5 +256,3 @@ For more information, checkout this [github issue](https://github.com/SlimeVR/Sl
 
 * [BNO08X calibration documentation](https://xdevs.com/doc/CEVA/BNO080-BNO085-Sesnor-Calibration-Procedure.pdf)
 * [MPU-9250 product specification](https://invensense.tdk.com/wp-content/uploads/2015/02/PS-MPU-9250A-01-v1.1.pdf)
-
-*Created and updated by [calliepepper](https://github.com/calliepepper), edited by [emojikage](https://github.com/deiteris), [spazzwan](https://github.com/Spazznyan), [butterscotch.v](https://github.com/ButterscotchV), [Smeltie](https://github.com/smeltie), and [Aed](https://github.com/Aed-1). Majorly reformatted and updated by Amebun.*

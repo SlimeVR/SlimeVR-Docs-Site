@@ -2,18 +2,18 @@
 Pure Simple UI Configurator for SlimeVR Smol Slimes (Unofficial)
 Github page: [SmolSlimeConfigurator](https://github.com/ICantMakeThings/SmolSlimeConfigurator/tree/main)
 
-![SmolSlimeConfigurator-UI](../assets/img/ect/newyes.png)
+![SmolSlimeConfigurator-UI](../assets/img/ect/ssccc.png)
 
 # Features
 
-- **Easy-to-use interface** — clean, modern, simple to use, with helpful tooltips.
-- **Effortless configuration** — one-click buttons for calibration, pairing, and more.
-- **Automatic firmware updater** — plug your tracker in via USB, select your firmware type, and flash the latest build instantly.
-- **Always up to date** — the firmware list automatically fetches the latest daily builds from GitHub.
-- **Custom firmware support** — flash your own `.uf2` or `.hex` files with ease (now supports all dongles and trackers).
-- **Favorites system** — star your most-used firmware versions by right-clicking (middle-click on macOS).
-- **Cross-platform** — available for **Windows**, **Linux**, **macOS**, and **Android**.
-- **Theme customization** — switch between **light/dark mode** and choose your favorite accent color.
+- **Easy-to-use interface**: clean, modern, simple to use, with helpful tooltips.
+- **Effortless configuration**: one-click buttons for calibration, pairing, and more.
+- **Automatic firmware updater**: plug your tracker in via USB, select your firmware type, and flash the latest build instantly.
+- **Always up to date**: the firmware list automatically fetches the latest daily builds from GitHub.
+- **Custom firmware support**: flash your own `.uf2` or `.hex` files with ease (now supports all dongles and trackers).
+- **Favorites system**: star your most-used firmware versions by right-clicking (middle-click on macOS).
+- **Cross-platform**: available for **Windows**, **Linux**, **macOS**, and **Android**.
+- **Theme customization**: switch between **light/dark mode** and choose your favorite accent color.
 
 
 # Download
@@ -33,7 +33,7 @@ pyinstaller --onefile --windowed --icon=icon.png --add-data "icon.png:." --add-b
 ### **First install**
 
 + Plug in the tracker or receiver and press reset twice. On boards without a reset button, hold one side of a wire on the RST pin ![rst-pin](../assets/img/ect/NiceNano-RST.png)
-and double-tap a GND pin (the USB-C connector on the Nice!Nano/ProMicro) ![nicenano-usbc-header](../assets/img/ect/NiceNano-USBC.png)
+and double-tap a GND pin (the USB-C connector on the Nice!Nano/ProMicro) ![Nice Nano with USB Type-C](../assets/img/ect/NiceNano-USBC.png)
 + Press "↻" refresh, then select the port from the dropdown menu on the left of the refresh button, then press "Connect"
 + Select the version of hardware from the dropdown menu called "Select Firmware", press "⬇ Firmware",  Wait ~20 seconds, the tracker will flash.
 

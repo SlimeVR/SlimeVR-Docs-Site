@@ -1,6 +1,5 @@
-```admonish danger
-The compliance information only applies to official trackers purchased from SlimeVR.
-```
+> [!CAUTION]
+> The compliance information only applies to official trackers purchased from SlimeVR.
 
 ## FCC COMPLIANCE
 
@@ -19,9 +18,11 @@ These devices comply with the Industry Canada License-exempt RSS Standard(s).
 
 Operation is subject to the following 2 conditions: (1) These devices may not cause interference , and (2) These devices must accept any interference, including those that may cause undesired operation of the device.
 
+<!-- cspell:disable -->
 Ces appareils conforment aux normes CNR exempts de license d'Industrie Canada.
 
 L’opération est soumise aux 2 conditions suivantes : (1) Ces appareils ne doivent pas provoquer d'interférences, et (2) Ces appareils doivent accepter toute interférence, y compris celles susceptibles de provoquer une opération non désirée de l'appareil.
+<!-- cspell:enable -->
 
 ## CE COMPLIANCE
 

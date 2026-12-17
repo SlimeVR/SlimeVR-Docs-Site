@@ -1,3 +1,6 @@
+<!-- cspell:ignore Guidoo Gopro Hero 9 8 7 6 5 4 Insta360 R X2 DJI OSMO Action Camera Harness for Go Pro SJCAM EKEN Accessories -->
+<!-- cspell:ignore Meetee Tatical Molle -->
+
 <link rel="stylesheet" href="../assets/css/smol-slimes.css">
 
 # Smol Strap Designs
@@ -65,14 +68,14 @@ V3 extends V2 and significantly reduces sliding during activities like dancing, 
 
 **Assembly Steps**
 
-1. Wrap the band **snug, not tight** around each [spot of tracker placement](../../diy/diy-strap-components.md#tracker-placement). 
+1. Wrap the band **snug, not tight** around each [spot of tracker placement](../../diy/diy-strap-components.md#tracker-placement).
 <br>Keep the band flat and level.
 <br>Add 10 cm to each measurement. You can always cut down, but you need to leave enough to be able to adjust.
 2. Cut the band using your measurement.
   -  Consider sealing cut edges with heat to reduce fraying, so when you put edges through buckles and a slides, band material not falls apart easily.<br/>
      Be cautious if decide to thermally seal cut edges.<br/>
-       - Melting edges of synthetic cloth may drop melted material on skin and cause pain. 
-       - Avoid creating a fire hazard. 
+       - Melting edges of synthetic cloth may drop melted material on skin and cause pain.
+       - Avoid creating a fire hazard.
        - Avoid breathing synthetic smoke from band.
 
 3. Put the case to the middle of the band. Silicone webbing side to skin, opposite of tracker face side.
@@ -254,10 +257,10 @@ Velcro patch sewn onto strap, adhesive side of velcro tape stuck to case bottom.
 
 | Item                                     | Notes                                       | Source                                                                                                                     |
 | ---------------------------------------- | ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| 30mm silicone elastic band (non-slip)    | 2–5m depending on tracker count             | [AliExpress](https://aliexpress.com/item/1005008272812970.html)                                                            |
-| Sew-on hook-and-loop tape (non-adhesive) | Loop side (soft) for strap; 16mm–50mm width | [AliExpress](https://www.aliexpress.com/item/1005002862699884.html)                                                        |
+| 30mm silicone elastic band (non-slip)    | 2-5m depending on tracker count             | [AliExpress](https://aliexpress.com/item/1005008272812970.html)                                                            |
+| Sew-on hook-and-loop tape (non-adhesive) | Loop side (soft) for strap; 16mm-50mm width | [AliExpress](https://www.aliexpress.com/item/1005002862699884.html)                                                        |
 | Self-adhesive hook-and-loop tape         | Hook side (rough) for case bottom           | [AliExpress](https://aliexpress.com/item/1005008938790125.html)                                                            |
-| Brackles V2 50mm                         | Print in PETG                               | [Documentation](https://docs.slimevr.dev/diy/diy-strap-components.html#-brackles-v2-303850mm-for-elastic-straps-by-rdtiel) |
+| Brackles V2 50mm                         | Print in PETG                               | [Documentation](../../diy/diy-strap-components.html#-brackles-v2-303850mm-for-elastic-straps-by-rdtiel) |
 
 </details>
 
@@ -271,7 +274,7 @@ Velcro patch sewn onto strap, adhesive side of velcro tape stuck to case bottom.
 
 **Assembly Steps**
 
-1. Wrap the band snug, not tight around each [spot of tracker placement](https://docs.slimevr.dev/diy/diy-strap-components.html#tracker-placement). Keep the band flat and level. Add 10 cm to each measurement. You can always cut down.
+1. Wrap the band snug, not tight around each [spot of tracker placement](../../diy/diy-strap-components.html#tracker-placement). Keep the band flat and level. Add 10 cm to each measurement. You can always cut down.
 2. Cut band.
 3. Cut a ~50×50 mm square from the sew-on loop tape (soft side, not sticky tape).
    1. Sew it centered on the outer face of the band at the tracker position.
@@ -316,7 +319,7 @@ Velcro patch sewn onto strap, adhesive side of velcro tape stuck to case bottom.
 
 ### 🚫 Not Recommended
 
-#### 🚫 Depact 30mm Elastic Band Smol Strap V2 
+#### 🚫 Depact 30mm Elastic Band Smol Strap V2
 
 _Design by Depact_
 
@@ -415,16 +418,12 @@ This setup is extremely minimal. It's recommended to replace the buckle with a g
 
 ## Contributing
 
-Want to share your own DIY strap design, tip, or resource?  
+Want to share your own DIY strap design, tip, or resource?
 We welcome community contributions!
 
-- **How to contribute:**  
+- **How to contribute:**
   - Suggest changes, share your ideas and experience in the [SlimeVR Discord](https://discord.gg/slimevr) -> [Suggestions on strap improvements](https://discord.com/channels/817184208525983775/1202031023945416725) channel.
   - Or, open a pull request on the [SlimeVR Docs GitHub repository](https://github.com/SlimeVR/SlimeVR-Docs-Site).
 
 When contributing, please include clear photos, a description, and any relevant links or files.
 Your contribution helps make VR more accessible and easier to build for everyone!
-
-<hr/>
-
-*Created by Shine Bright ✨ and [Depact](https://github.com/Depact)*

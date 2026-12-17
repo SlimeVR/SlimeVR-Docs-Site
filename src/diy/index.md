@@ -7,20 +7,18 @@ If this is your first time making DIY SlimeVR trackers, the DIY community recomm
 - [meowCarrier trackers](https://github.com/Shine-Bright-Meow/meowCarrier) (Wi-Fi-based)
 - [smol trackers](../smol-slimes/index.md) (nRF-based)
 
-```admonish warning
-PCB-based builds are strongly recommended over wired builds.  Wired builds are more error-prone, easier to short, and tend to be less mechanically reliable due to wire fatigue or disconnections.
-```
+> [!WARNING]
+> PCB-based builds are strongly recommended over wired builds.  Wired builds are more error-prone, easier to short, and tend to be less mechanically reliable due to wire fatigue or disconnections.
 
 ## The Process
 Before you start, decide on [how many trackers you may need](../slimevr101.md#how-many-trackers-do-you-need).
 
 Next, you should decide if you want [extensions](../slimevr101.md#what-is-an-extension).
 
-```admonish warning
-The DIY community DISCOURAGES extensions:
-- Extension cables tend to break even during normal gameplay.
-- Some microcontrollers (e.g. ESP8266 like the Wemos D1 Mini) are not fast enough to reliably process the data from two modern IMUs (e.g. ICM-45686). Your trackers will drift a lot.
-```
+> [!WARNING]
+> The DIY community DISCOURAGES extensions:
+> - Extension cables tend to break even during normal gameplay.
+> - Some microcontrollers (e.g. ESP8266 like the Wemos D1 Mini) are not fast enough to reliably process the data from two modern IMUs (e.g. ICM-45686). Your trackers will drift a lot.
 
 Once you know how many trackers and extensions you want, you can get started:
 
@@ -62,10 +60,8 @@ Tin the tip of your new soldering iron before the first use (and between uses).
 
 **4. Upload the Firmware**
 
-Download the firmware from our GitHub, define what boards you have put in your tracker and how they are set up, and then flash it to the newly built trackers. You can find a full breakdown of this process in the [uploading the firmware guide](../firmware/README.md).
+Download the firmware from our GitHub, define what boards you have put in your tracker and how they are set up, and then flash it to the newly built trackers. You can find a full breakdown of this process in the [uploading the firmware guide](../firmware/index.md).
 
 **5. Install and set up the SlimeVR Server**
 
-This final step requires you to install and configure your server to allow your trackers to be used on your computer. These steps can be found on our [SlimeVR Server setup page](../server/README.md).
-
-*Created by calliepepper. Edited by Amebun.*
+This final step requires you to install and configure your server to allow your trackers to be used on your computer. These steps can be found on our [SlimeVR Server setup page](../server/index.md).

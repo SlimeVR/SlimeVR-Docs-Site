@@ -11,8 +11,4 @@ This section provides an overview of the firmware used in Smol Slimes trackers a
   Instructions for flashing firmware onto supported boards and dongles, including both UF2 and Nordic-based bootloader methods.
 
 - **[SmolSlimeConfigurator](SmolSlimeConfigurator.md)**
-  Pairing and Calibrating your Smol Slimes in one app with a easy UI, On Linux & Windows.
-
----
-
-*Created by Shine Bright ✨ and [Depact](https://github.com/Depact)*
+  Pairing and Calibrating your Smol Slimes in one app with a easy UI, On Linux, Mac, Windows and Android.
