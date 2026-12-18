@@ -74,18 +74,26 @@ To find out more, press the "I'm having trouble connecting" button and check the
 
 **Press the "Reboot" button or switch the tracker off then on to see the following debug messages:**
 
-`[INFO] [WiFiHandler] Loaded credentials for SSID  and pass length 0`<br>
+```
+[INFO] [WiFiHandler] Loaded credentials for SSID  and pass length 0
+```
 ↳ **Cause**: The Wi-Fi credentials are not being written to the tracker.<br>
 Try using the `SET WIFI "wifiname" "wifipassword"` command in the command box at the bottom of the page (e.g. `SET WIFI "SpazzWiFi" "Passw0rd1234"`). When successful, the serial log should display "WIFI SET OK".
 
-`[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: SSID not found.`<br>
+```
+[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: SSID not found.
+```
 ↳ **Cause**: The Wi-Fi name that was input is not transmitting a 2.4ghz signal _or_ the name was misspelled.<br>
 Press the "Get Wi-Fi Scan" button and check the Wi-Fi name you entered against the results to ensure correct capitalization and check for hidden spaces.
 
-`[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: incorrect password.`<br>
+```
+[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: incorrect password.
+```
 ↳ **Cause**: The password that was input is incorrect. Double check you have the correct password and try again.
 
-`[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: Timed out.`<br>
+```
+[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: Timed out.
+```
 ↳ **Cause**: Your router is not responding to the tracker's attempts at connection.<br>
 Unplugging ALL your routers and extenders for at least 20 seconds then plugging them back in will usually fix this.
 
