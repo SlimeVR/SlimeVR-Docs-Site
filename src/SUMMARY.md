@@ -75,6 +75,8 @@
     - [VRChat Configuration](tools/vrchat-config.md)
     - [Mobile Setup](tools/mobile-installation.md)
     - [MacOS Installation](tools/MacOS-Installation.md)
+- [Games](games/index.md)
+    - [Blade & Sorcery](games/blade-and-sorcery.md)
 
 -----------
 
