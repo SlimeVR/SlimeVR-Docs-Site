@@ -21,7 +21,6 @@ Switch the setting called "Network Profile Type" to "Private Network".
 ![network3](assets/img/firewall_private_w10_1.png)
 ![network4](assets/img/firewall_private_w10_2.png)
 ![network5](assets/img/firewall_private_w10_3.png)
-</div>
 </details>
 
 <details>
@@ -32,7 +31,6 @@ From there, switch the setting called "Network Profile Type" to "Private Network
 
 ![network1](assets/img/network_private_1.png)
 ![network2](assets/img/network_private_2.png)
-</div>
 </details>
 
 ## The SlimeVR Server won't start
