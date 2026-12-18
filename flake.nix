@@ -21,6 +21,8 @@
             mdbook-admonish
             mdbook-i18n-helpers
             lychee
+
+            cspell
           ];
         };
 
