@@ -109,9 +109,9 @@ Then run the following command to download the app icons:
 
 ```bash
 mkdir -p "${XDG_DATA_HOME:-${HOME}/.local/share}/icons/hicolor/"{scalable,192x192,512x512}/apps
-curl --output-dir "${XDG_DATA_HOME:-${HOME}/.local/share}/icons/hicolor/scalable/apps" -LO https://raw.githubusercontent.com/SlimeVR/SlimeVR-Server/refs/heads/main/gui/public/logo.svg
-curl --output-dir "${XDG_DATA_HOME:-${HOME}/.local/share}/icons/hicolor/192x192/apps" -LO https://raw.githubusercontent.com/SlimeVR/SlimeVR-Server/refs/heads/main/gui/public/logo192.png
-curl --output-dir "${XDG_DATA_HOME:-${HOME}/.local/share}/icons/hicolor/512x512/apps" -LO https://raw.githubusercontent.com/SlimeVR/SlimeVR-Server/refs/heads/main/gui/public/logo512.png
+curl -L https://raw.githubusercontent.com/SlimeVR/SlimeVR-Server/refs/heads/main/gui/public/logo.svg -o "${XDG_DATA_HOME:-${HOME}/.local/share}/icons/hicolor/scalable/apps/slimevr.svg"
+curl -L https://raw.githubusercontent.com/SlimeVR/SlimeVR-Server/refs/heads/main/gui/public/logo192.png -o "${XDG_DATA_HOME:-${HOME}/.local/share}/icons/hicolor/192x192/apps/slimevr.png"
+curl -L https://raw.githubusercontent.com/SlimeVR/SlimeVR-Server/refs/heads/main/gui/public/logo512.png -o "${XDG_DATA_HOME:-${HOME}/.local/share}/icons/hicolor/512x512/apps/slimevr.png"
 ```
 
 ##### Create a launcher script
