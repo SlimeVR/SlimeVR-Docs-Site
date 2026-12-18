@@ -184,10 +184,10 @@ http://192.168.0.1<br>
 http://192.168.0.254<br>
 http://10.0.0.1<br>
 http://asusrouter.com (ASUS)<br>
-http://myrouter.local (some Linksys devices)<br>
+http://myrouter.local (some `Linksys` devices)<br>
 http://fritz.box (FRITZ!Box)<br>
 http://miwifi.com (Xiaomi)<br>
-http://tendawifi.com (Tenda)<br>
+http://tendawifi.com (`Tenda`)<br>
 http://dlinkrouter.local (some D-Link routers)<br>
 </details>
 
@@ -207,8 +207,8 @@ If you are experiencing connection problems, **first reboot your router**. This 
 If the issue persists after rebooting the router, the following list of **router settings** can help in the case of **disconnections** and **connectivity** issues:
 * Set security settings to WPA2 (often called WPA2 PSK)
 * Split your Wi-Fi into separate 2.4GHz and 5GHz bands (this helps a lot if your trackers are losing connection)
-* Disable Fast Roaming
-* Disable Beamforming
+* Disable `Fast Roaming`
+* Disable `Beamforming`
 
 To access your router's settings, type the IP address of the router into a browser or use the APP associated with the router brand. Information regarding these can be found by consulting the manual or checking the underside and back of the router, as most will have their login information on a sticker attached to the router itself.
 
