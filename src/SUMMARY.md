@@ -64,6 +64,7 @@
     - [IMU Calibration](server/imu-calibration.md)
     - [Alternative Wi-Fi Options](server/alternate-wifi.md)
 - [Applications and Variants](tools/index.md)
+    - [Blender Mocap](tools/blender-mocap.md)
     - [owoTrack App](tools/owoTrack.md)
     - [SlimeVR Wrangler](tools/slimevr-wrangler.md)
     - [SlimeTora (HaritoraX)](tools/slimetora.md)
