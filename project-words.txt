@@ -2,6 +2,7 @@ ALVR
 ASUS
 Adoptium
 Brackles
+CachyOS
 Chillout
 Cura
 DPDT
