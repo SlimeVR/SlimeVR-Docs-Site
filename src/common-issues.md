@@ -170,7 +170,7 @@ Make sure your trackers are assigned to the right body parts in SlimeVR.
 
 ## Moving one tracker moves other body parts in VRChat
 - Ensure your settings are correct. You can find our recommended settings in the ["VRChat Configuration" section](tools/vrchat-config.md) of our documentation.
-- Ensure that IK calibration range is set to 0.2 in VRChat.
+- Ensure that IK calibration range is set to 0.2m in VRChat.
 - Ensure that Legacy Calibration and Legacy IK are both disabled in VRChat
 
 ## Trackers are moving in the wrong direction when I move
