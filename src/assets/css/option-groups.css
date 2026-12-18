@@ -1,0 +1,55 @@
+.option-group {
+    display: inline-flex;
+    align-items: stretch;
+    font-size: 1.6rem;
+
+    & > label {
+        align-self: center;
+        margin-inline-end: 1.2rem;
+        color: var(--icons);
+        font-weight: 600;
+    }
+
+    & > button {
+        position: relative;
+        font: inherit;
+        color: var(--fg);
+        background: var(--bg);
+        border: 1px solid var(--theme-popup-border);
+        padding: 0.4em 1em;
+        cursor: pointer;
+        transition:
+            background-color 0.15s,
+            color 0.15s;
+    }
+
+    & > button + button {
+        margin-inline-start: -1px;
+    }
+    & > label + button {
+        border-radius: 4px 0 0 4px;
+    }
+    & > button:last-child {
+        border-radius: 0 4px 4px 0;
+    }
+
+    & > button:hover {
+        background: var(--theme-hover);
+    }
+
+    & > button[data-active="true"] {
+        z-index: 1;
+        color: var(--links);
+        background: var(--quote-bg);
+        border-color: var(--links);
+        text-shadow:
+            0 0 0.6px currentColor,
+            0 0 0.6px currentColor;
+    }
+
+    & > button:focus-visible {
+        z-index: 2;
+        outline: 2px solid var(--links);
+        outline-offset: 2px;
+    }
+}
