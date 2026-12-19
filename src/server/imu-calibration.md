@@ -27,7 +27,7 @@ If you have a BMI160 and firmware v0.3.3 or higher, or you are using BMI270, LSM
 1. Now, set the IMU on a flat surface on each of the remaining 5 sides, waiting until the serial console or led indicates that you can change position for each side.
 1. The IMU should now be calibrated and will begin to show rotation in the SlimeVR server.
 
-### BMI160 temperature calibration (tcal)
+### BMI160 temperature calibration (TCAL)
 
 Optionally, you can perform temperature calibration for BMI160 IMUs, which is a more advanced process but significantly reduces drift:
 
@@ -41,7 +41,7 @@ Optionally, you can perform temperature calibration for BMI160 IMUs, which is a 
 
 #### With a hairdryer
 
-1. Place your tracker in a fridge or freezer for a short period of time (about 10 minutes) to cool it down to below 15°C. 
+1. Place your tracker in a fridge or freezer for a short period of time (about 10 minutes) to cool it down to below 15°C.
 1. Take the tracker out and put it on a stable surface like a table.
    - Open the SlimeVR app -> Turn on developer mode -> On the home page at the bottom-right, toggle "More info" to see all details about your Slime and it's temperature.
    - Turn it on and let it sit until it reaches operating temperatures naturally; Don't use a hairdryer yet! When you put your tracker closer to your computer you can reach a higher temperature quicker.
@@ -53,4 +53,4 @@ Optionally, you can perform temperature calibration for BMI160 IMUs, which is a 
 The tracker can be moved around during temperature calibration, but it will not record any data while it's in motion.
 
 It may be difficult to determine how the calibration process is going. Setting `#define BMI160_TEMPCAL_DEBUG` to true in the `defines_bmi160.h` file in the firmware exposes more information about the process, replacing the regular temperature readout with temperature calibration debug info in the SlimeVR Server.
-The format is AXXYY, where A is calibration status (1 - not in calibration mode, 2 - calibration in progress), XX represents calibration progress from 0 to 60, and YY is the temperature. A fully temperature calibrated tracker would show up as 160YY.
+The format is `AXXYY`, where A is calibration status (1 - not in calibration mode, 2 - calibration in progress), XX represents calibration progress from 0 to 60, and YY is the temperature. A fully temperature calibrated tracker would show up as 160YY.

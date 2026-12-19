@@ -2,9 +2,8 @@
 
 # Pre-Compiled Firmware for Default Pins
 
-```admonish important
-This is the recommended method of getting the firmware if you don't need custom config or pin defines.
-```
+> [!IMPORTANT]
+> This is the recommended method of getting the firmware if you don't need custom config or pin defines.
 
 ## Table Of Contents
 
@@ -281,6 +280,7 @@ You only need the following if you are using precompiled firmware:
             </th>
          </tr>
       </thead>
+      <tbody>
       <!-- ProMicro, SPI, not stacked -->
       <tr>
          <td rowspan="8">ProMicro</td>
@@ -579,7 +579,3 @@ Previous builds can be found here: <a href="https://github.com/Shine-Bright-Meow
 2. Scroll down to the **Artifacts** section.
 3. Download the desired device firmware.
 4. Extract the ZIP file.
-
----
-
-_Created by Shine Bright ✨, [Depact](https://github.com/Depact) and [Seneral](https://github.com/Seneral)_

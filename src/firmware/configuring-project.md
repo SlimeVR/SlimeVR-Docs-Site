@@ -242,9 +242,6 @@ If you are using a resistor for checking the battery level, you will need to sel
 ```
 
 
-
 Your firmware for your MCU and IMU configuration should now be complete!
-
-*Created by adigyran with help from Musicman247#1341, edited by nwbx01, edited and styled by calliepepper and emojikage*
 
 <script src="../assets/js/configuring-defines.js"></script>

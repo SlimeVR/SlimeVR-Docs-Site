@@ -12,7 +12,3 @@ This section provides an overview of community designs used to build Smol Tracke
 
 - **[Smol Community Docks](./smol-slimes-community-docks.md)**
   Community-sourced ideas and instructions for making docks for your Smol trackers.
-
----
-
-*Created by Shine Bright ✨ and [Depact](https://github.com/Depact)*

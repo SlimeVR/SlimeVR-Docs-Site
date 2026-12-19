@@ -1,11 +1,10 @@
 # Smol DIY Set Cost Calculator
 
-```admonish info
-Default selected values are chosen to offer the best price-to-performance balance.
-
-For better performance, change the selection to the following value:
-- IMU: ICM-45686
-```
+> [!NOTE]
+> Default selected values are chosen to offer the best price-to-performance balance.
+>
+> For better performance, change the selection to the following value:
+> - IMU: ICM-45686
 
 
 ## Select Number of Trackers
@@ -100,10 +99,6 @@ Once gathered parts those steps remain to build fully functional set:
 1. [Smol Tracker Soldering](./smol-tracker-soldering.md)
 2. [Smol Flashing Firmware](../firmware/smol-flashing-firmware.md)
 3. [Smol Pairing & Calibration](../firmware/smol-pairing-and-calibration.md)
-
-<hr/>
-
-*Created by Shine Bright ✨ and [Depact](https://github.com/Depact)*
 
 <script type="module" src="../assets/js/smol-building-calculator/index.js"></script>
 

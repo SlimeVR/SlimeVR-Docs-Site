@@ -1,7 +1,7 @@
 # Body Proportions Configuration
 
 SlimeVR uses a virtual skeleton to compute positions from the data it receives from your trackers. As part of the setup procedure, this skeleton is made using your real-world measurements (in cm) for various body parts in order for SlimeVR to compute its skeleton accurately to your real body.
-While these values can be input directly into the SlimeVR server, it is recommended you use the AutoBone system. Once you have completed the auto-configuration process, it is also recommended to use the measurements above to confirm the accuracy before finalising the automatic values. There is also an option to [visually check within VR](#configuring-body-proportions-manually), described at the bottom of this page.
+While these values can be input directly into the SlimeVR server, it is recommended you use the AutoBone system. Once you have completed the auto-configuration process, it is also recommended to use the measurements above to confirm the accuracy before finalizing the automatic values. There is also an option to [visually check within VR](#configuring-body-proportions-manually), described at the bottom of this page.
 
 ## Measurements
 
@@ -70,11 +70,10 @@ This bypasses the need to manually set the bone lengths, although it is still po
 
 ### How to Use
 
-```admonish warning
-- Make sure the headset is ON and worn on your head during this process.
-- If you use an standalone headset, remember to enable the Guardian/Boundary as SlimeVR can't get your height correctly otherwise.
-- During the recording, you **must** keep your heels in the same position, otherwise the resulting values will be invalid.
-```
+> [!WARNING]
+> - Make sure the headset is ON and worn on your head during this process.
+> - If you use an standalone headset, remember to enable the Guardian/Boundary as SlimeVR can't get your height correctly otherwise.
+> - During the recording, you **must** keep your heels in the same position, otherwise the resulting values will be invalid.
 
 #### Text guide
 
@@ -252,7 +251,5 @@ autoBone:
 | `randSeed`                    | Long Integer | `4`           | The seed to use for randomization to make it predictable between runs |
 
 [1]: https://wikipedia.org/wiki/Hyperparameter_optimization "Wikipedia - In machine learning, hyperparameter optimization or tuning is the problem of choosing a set of optimal hyperparameters for a learning algorithm."
-
-*Created by butterscotch.v, eiren and calliepepper, edited and styled by calliepepper, erimel, emojikage, butterscotch.v, zrock35  and spazzwan.*
 
 <script src="../assets/js/bp.js"></script>

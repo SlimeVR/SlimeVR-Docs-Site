@@ -1,3 +1,5 @@
+<!-- cspell:ignore BOARD_WEMOSD1MINI SLIMEVR -->
+
 # Common Issues
 
 This page aims to list and provide solutions to frequently encountered issues. If nothing here answers your question, or a given fix does not help, please feel free to ask your question in the [#support-forum](https://discord.com/channels/817184208525983775/1025104406393405491) on the [SlimeVR Discord](https://discord.gg/slimevr). Make sure you mention all of the steps you have tried from here when asking for help. Keep in mind that some solutions may not apply to your SlimeVR Trackers, especially if they are DIY or purchased from a third-party seller.
@@ -10,25 +12,26 @@ This page aims to list and provide solutions to frequently encountered issues. I
 If your network settings in Windows are set to "Public Network", it can lead to issues with how your SlimeVR Trackers connect to your PC.
 To change this you can do the following:
 
-**Windows 10**
+<details>
+<summary><b><u>Windows 10 instructions</u></b></summary>
 
 Open your network settings via Windows Settings > Network & Internet > Properties.
 Switch the setting called "Network Profile Type" to "Private Network".
 
-![network3](assets/img/network_private_3.png)
-![network4](assets/img/network_private_4.png)
-![network5](assets/img/network_private_5.png)
+![network3](assets/img/firewall_private_w10_1.png)
+![network4](assets/img/firewall_private_w10_2.png)
+![network5](assets/img/firewall_private_w10_3.png)
+</details>
 
-**Windows 11**
+<details>
+<summary><b><u>Windows 11 instructions</u></b></summary>
 
 Open your network settings via Windows Settings > Network & Internet. You can either click "Properties" or "Ethernet/WiFi" depending on how your PC is connected.
 From there, switch the setting called "Network Profile Type" to "Private Network"
 
 ![network1](assets/img/network_private_1.png)
 ![network2](assets/img/network_private_2.png)
-
-## Feeder App window closes immediately after opening
-This is intended behaviour on later versions—the Feeder app continues to run in the background after the window auto-closes. 
+</details>
 
 ## The SlimeVR Server won't start
 
@@ -61,25 +64,55 @@ There are two common causes that you should check:
 
 ## Tracker can't connect to WiFi
 
-The two common issues that cause this error are:
+The most common issues that cause this error are:
 
 - Make sure you are connecting to a 2.4GHz network, 5GHz networks are not supported.
-- Check your SSID for special characters. At the time of writing SlimeVR only supports network SSIDs that contain alphanumerical characters.
+- Check your SSID for special characters and correct capitalization. At the time of writing SlimeVR only supports network SSIDs that contain alphanumerical characters.
 - Make sure you are using WiFi channels 1-11. Avoid using channels 12-14 because connection issues may occur.
 - Ensure WPA3 WiFi security is not being used, as the SlimeVR trackers do not support this security protocol. We recommend using WPA2, which is fully supported by SlimeVR.
 - Try restarting your router to see if this resolves the issue.
-- When using a WiFi 7 router, try disabling MLO or switching from 'Performance' to 'Compatibility' mode (sometimes called 'Max interoperability' mode).
+- Your router has reached the maximum number of connected devices. You can test this by disconnecting other devices from your Wi-Fi and then trying to connect your trackers again.
 
-If all of this is correct, you can check your gateway's list of connected devices to see if all your trackers are connecting. If a tracker is not connecting even after using the same firmware upload with hardcoded Wi-Fi details there are two additional steps you can check:
+### Debugging a tracker that is not connecting to Wi-Fi:
+To find out more, press the "I'm having trouble connecting" button and check the serial logs of a plugged in tracker when it boots up. This will normally give you a good hint at what the issue is and will help others identify the problem you are having. You can also navigate there by going to Settings > Utilities > Serial console.
 
-- Check if your Wi-Fi has reached its maximum allowed Wi-Fi connections. You can test this by disconnecting devices and then trying to connect your trackers again.
-- If you hard coded your Wi-Fi settings in `platformio.ini` try connecting your trackers via USB and [pushing new Wi-Fi details](server/connecting-trackers.md#connecting-trackers). You may find this either fixes your connection or provides you with additional details on why the connection is failing.
+**Press the "Reboot" button or switch the tracker off then on to see the following debug messages:**
+
+```
+[INFO] [WiFiHandler] Loaded credentials for SSID  and pass length 0
+```
+↳ **Cause**: The Wi-Fi credentials are not being written to the tracker.<br>
+Try using the `SET WIFI "wifiname" "wifipassword"` command in the command box at the bottom of the page (e.g. `SET WIFI "SpazzWiFi" "Passw0rd1234"`). When successful, the serial log should display "WIFI SET OK".
+
+```
+[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: SSID not found.
+```
+↳ **Cause**: The Wi-Fi name that was input is not transmitting a 2.4ghz signal _or_ the name was misspelled.<br>
+Press the "Get Wi-Fi Scan" button and check the Wi-Fi name you entered against the results to ensure correct capitalization and check for hidden spaces.
+
+```
+[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: incorrect password.
+```
+↳ **Cause**: The password that was input is incorrect. Double check you have the correct password and try again.
+
+```
+[ERROR] [WiFiHandler] Can't connect from any credentials, error: _, reason: Timed out.
+```
+↳ **Cause**: Your router is not responding to the tracker's attempts at connection.<br>
+Unplugging ALL your routers and extenders for at least 20 seconds then plugging them back in will usually fix this.
+
+_Note: These error messages will only show on trackers with recent firmware (**0.6.2** or newer)._
 
 ## The trackers are connected to Wi-Fi but can't find the server
 
-Check that you do not have two copies of the SlimeVR server running, as only one of them will show trackers connected.
+The most common fixes for "Searching for the server on the local network..." and "Could not find the server" errors are:
 
-If only one server is running, this is most likely a firewall issue, go to SlimeVR Server folder and run `firewall.bat` as administrator to add the firewall rules to Windows Defender Firewall.
+1. **Close and reopen SlimeVR**. If changes to the network were made after it was opened, it needs to be relaunched.
+1. **Restart your PC**. ___'Restart' specifically___ and not shutdown!
+1. **Restart the router**. If you have multiple routers or extenders, be sure to reboot __all of them__ at the same time.
+1. **Firewall incorrectly set**. Ensure your Ethernet/Wi-Fi connection is set to **Private**. More details [here](common-issues.md#network-profile-is-currently-set-to-public).
+1. **Multiple SlimeVR Instances**. Check that you do not have two copies of the SlimeVR server running on the network.
+1. **Firewall issue**. Go to the SlimeVR Server folder, then right click `firewall.bat` and select "Run as administrator" to add the SlimeVR firewall rules to Windows Defender Firewall.
 
 If you are still having trouble, try manually adding the SlimeVR Server to your firewall.
 
@@ -92,14 +125,13 @@ If you are still having trouble, try manually adding the SlimeVR Server to your 
 
 If adding SlimeVR to your firewall has not worked, you can try to diagnose the issue further with the following steps:
 
-1. Make sure the computer's Ethernet/Wi-Fi connection is set to Private.
 1. Make sure Network Discovery is enabled on your active network interface.
 1. Disable any VPN software or VPN-enabled hardware.
 1. Make sure your trackers are not connected to a Guest WiFi network.
 1. Make sure the WiFi network does NOT have AP Isolation enabled.
 1. Delete the SlimeVR configuration: Close SlimeVR and delete the config folder at `%AppData%\dev.slimevr.SlimeVR`.
 1. If you install and run the SlimeVR server on another device, then close it, the trackers should reconnect to the previously used server.
-1. Temporarily disable Windows Defender Firewall or any other antivirus to test if the trackers connect.
+1. Temporarily disable Windows Defender Firewall or any other antivirus to test if the trackers connect (this includes Portmaster).
    - If the trackers only show up on SlimeVR when Windows Defender Firewall is disabled, then you have a problem with your firewall.
 1. Try pinging the tracker from your computer to see if it can be reached by opening Command Prompt (CMD) and run the command `ping <IP>`, where `<IP>` is your tracker's IP (ex. `ping 192.168.0.1`). You can find the tracker's IP using the "Serial console" under the "Settings" tab of the SlimeVR GUI.
    - If the command outputs something like `Reply from 192.168.XXX.XXX: Destination host unreachable.`, then you likely have a problem with either your router or your firewall.
@@ -149,19 +181,25 @@ This is intended behavior, the number of flashes lets you know the current statu
 
 Check your INT wire, there is either a bad connection or you have it connected to the flash pin. If you are building your tracker on a breadboard, your connections may be not firm enough and cause this error.
 
+## Tracker shows "Can't find sensor type for sensor 1" in the serial console
+
+This indicates the tracker does not have an extension attached, and is expected for trackers without an extension attached.
+If your tracker has an extension attached, try replacing the extension cable (with the tracker turned off) and see if the error persists.
+
 ## Trackers are drifting more than expected
 
 - Make sure that the tracker is placed on a solid, vibration free surface when powered on. The sensors need to calibrate for 10-20 seconds in a stable environment. If your trackers use an IMU besides BNO085 and ICM-45686, you may need to perform additional [IMU calibration](server/imu-calibration.md).
 - Additionally, after 15 or more minutes of use, take the trackers off and place them flat for 10-20s before putting them back on. This ensures that the IMU adjusts to your body temperature.
 
 ## Ankle and foot trackers appear as one tracker
-This is normal. SlimeVR combines the position of the ankle tracker with the rotation of the foot tracker—which means SteamVR only reports one foot tracker.
+This is normal. SlimeVR combines the position of the ankle tracker with the rotation of the foot tracker, which means SteamVR only reports one foot tracker.
 
 ## My trackers are bound to the wrong body part in SteamVR
-If this happens in SteamVR, make sure your trackers are assigned to the right body parts in SlimeVR. Do not touch the assignments in SteamVR.
+Make sure your trackers are assigned to the right body parts in SlimeVR.
 
 ## Moving one tracker moves other body parts in VRChat
-- Ensure that IK calibration range is set to 0.2 in VRChat.
+- Ensure your settings are correct. You can find our recommended settings in the ["VRChat Configuration" section](tools/vrchat-config.md) of our documentation.
+- Ensure that IK calibration range is set to 0.2m in VRChat.
 - Ensure that Legacy Calibration and Legacy IK are both disabled in VRChat
 
 ## Trackers are moving in the wrong direction when I move
@@ -173,39 +211,40 @@ If it’s only off by a few degrees, shift your trackers inwards or outwards a b
 
 ## My feet sink into the floor / I'm sliding a lot
 
-This will be due to either your physical or bone length setup. Try:
-
-- Making sure "Skating correction" and "Floor clip" are enabled in the SlimeVR Settings > Tracking settings (doesn't work for Quest Standalone for now).
-- Running through the Automatic Calibration again.
-- Adjusting your IRL tracker mounting.
+- Make sure "Skating correction" and "Floor clip" are enabled in the SlimeVR Settings > Tracking settings.
+- Ensure your height in both SlimeVR and VRChat is set to your real height. You can measure this accurately using the 'Calculate my height automatically' button under the Body Proportions tab in SlimeVR.
+- Experiment with different mounting that might be more stable for your SlimeVR trackers, such as mounting thigh trackers closer or further from your knees, and more or less outwards.
 
 ## My feet are incorrect/move incorrectly
-- Ensure foot mounting reset is completed after mounting calibration in the SlimeVR server.
+- Ensure Feet Mounting Calibration is completed after doing a Full Reset in the SlimeVR server.
 - Try changing the angle of your feet; higher or lower angles may work better depending on your body type. They should not be tilted to either side during foot calibration.
+- Try adjusting the position of the foot tracker. We recommend the flattest part of your foot, in-line with your second toe, and closer to your ankle than your toes.
+- Some avatars can have issues with full-body tracking, try switching to an alternative avatar and recalibrating in VRChat. SlimeVR has a VRChat avatar of our mascot which is perfect for testing, and can be found [here](https://vrchat.com/home/avatar/avtr_f66839b2-3ae8-45ef-b5a5-0e768d5c6d34).
 
 ## My avatar floats above the ground
 
-- Make sure your floor level is correct by redrawing your boundary. If on Quest or other standalone headsets, clear boundary history.
-- Ensure your real height is your actual IRL height in both SlimeVR and VRChat
-- This may also be caused by a niche issue with specific avatars, try switching to an alternative avatar and recalibrating in VRChat.
-- If you're using a Quest headset, turn off `Use in a lying position` (or similar options) in the headset settings. This can cause both floating and sinking issues.
+- Make sure your floor level is correct by redrawing your boundary and ensure your floor level is set by touching the controller against the floor. If on Quest or other standalone headsets, clear your boundary history beforehand.
+- Ensure your height in both SlimeVR and VRChat is set to your real height. You can measure this accurately using the 'Calculate my height automatically' button under the Body Proportions tab in SlimeVR.
+- Some avatars can have issues with full-body tracking, try switching to an alternative avatar and recalibrating in VRChat. SlimeVR has a VRChat avatar of our mascot which is perfect for testing, and can be found [here](https://vrchat.com/home/avatar/avtr_f66839b2-3ae8-45ef-b5a5-0e768d5c6d34).
+- If you are using a Quest headset, turn off `Use in a lying position` (or similar options) in the headset settings. This can cause both floating and sinking issues.
 
 ## My legs don't bend
 
 - Make sure you have upper leg trackers above your knees and assigned as "Thigh" trackers as well as ankle trackers just above your ankles assigned as "ankle" trackers.
 - Make sure your ankle trackers are on your ankles and not your feet.
+- If your legs bend in the SlimeVR preview but not in-game, it is likely a settings issue. Ensure your settings are correct. For VRChat, you can find our recommended settings in the ["VRChat Configuration" section](tools/vrchat-config.md) of our documentation.
 
 ## My legs cross when sitting down
 
-- Make sure your feet are positioned no closer than 10cm apart from each other in mounting calibration
-- Try mounting your upper leg trackers further outwards at an angle
+- During Full Reset and Mounting Reset, make sure your legs go straight down vertically, keeping your feet positioned 8cm to 15cm apart depending on your build. This might feel unnatural, but it's okay.
+- Try mounting your upper leg trackers more outwards, at an angle.
 - Try mounting your upper leg trackers higher on your thighs or lower on your upper legs depending on your build.
-- Reset your body proportions  and height in the body proportions menu.
+- Reset your body proportions and height in the body proportions menu using the 'Calculate my height automatically' button.
 - Use yaw reset to correct leg crossing: [assigning a keybind for resetting](server/setting-reset-bindings.md).
 
 ## One of my leg is higher than the other
 
-Shift your upper leg trackers a bit; try out other mounting positions and orientations for your upper leg trackers
+Shift your upper leg trackers a bit; try out other mounting positions and orientations for your upper leg trackers.
 
 ## AutoBone / Automatic body proportions calibration isn't working
 
@@ -256,5 +295,3 @@ For more information, checkout this [github issue](https://github.com/SlimeVR/Sl
 
 * [BNO08X calibration documentation](https://xdevs.com/doc/CEVA/BNO080-BNO085-Sesnor-Calibration-Procedure.pdf)
 * [MPU-9250 product specification](https://invensense.tdk.com/wp-content/uploads/2015/02/PS-MPU-9250A-01-v1.1.pdf)
-
-*Created and updated by [calliepepper](https://github.com/calliepepper), edited by [emojikage](https://github.com/deiteris), [spazzwan](https://github.com/Spazznyan), [butterscotch.v](https://github.com/ButterscotchV), [Smeltie](https://github.com/smeltie), and [Aed](https://github.com/Aed-1). Majorly reformatted and updated by Amebun.*

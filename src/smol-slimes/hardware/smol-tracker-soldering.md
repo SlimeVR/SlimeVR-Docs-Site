@@ -72,9 +72,8 @@ Visual guide for PCB soldering and identifying soldering defects and proper sold
 
 4. **Solder Headers to the IMU**
 
-```admonish warning
-This tutorial shows how to solder the ICM-45686. For other IMUs, see [Smol Tracker Schematics](./smol-tracker.md#schematics).
-```
+> [!WARNING]
+> This tutorial shows how to solder the ICM-45686. For other IMUs, see [Smol Tracker Schematics](./smol-tracker.md#schematics).
 
    - Solder a row of breakaway headers to one side of the IMU.
    <img src="..\assets\img\soldering\depact-soldering-guide\4.webp" loading="lazy" class="big-size-image"/>
@@ -107,7 +106,3 @@ You can optionally use the Ibis soldering fixture to hold your IMU and headers s
 Note: That this fixture does **not** work for every IMU, as it is specifically designed for the LSM6DSR/LSM6DSV from Deyta's Moffshop and ICM-45686 from SlimeVR Store.
 
 [Download STL file](https://github.com/brisfknibis/ibis-trackers/blob/main/3D%20Print%20Models/Solder%20Cube.stl)
-
-<hr/>
-
-*Created by Shine Bright ✨ and [Depact](https://github.com/Depact)*

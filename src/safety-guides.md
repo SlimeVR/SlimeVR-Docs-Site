@@ -3,7 +3,7 @@
 Download the official instructions and safety guide [here](./assets/files/Instructions_and_safety_manual.pdf).
 
 ## Warning!
-Official SlimeVR Trackers are fitted with a protective plug at the extension port. Please leave the plug in place whilst the port is not in use. 
+Official SlimeVR Trackers are fitted with a protective plug at the extension port. Please leave the plug in place whilst the port is not in use.
 
 ## EN: Instructions for safe use
 To prevent damage or malfunction and ensure correct use of the product, please observe the following:
@@ -24,5 +24,3 @@ The product contains a lithium battery. Improper handling of a lithium battery c
 - Store away from direct sunlight.
 - When not using the product for a prolonged period of time, charge them intermittently to ensure battery health.
 - Only dispose of this product at special collection points.
-
-*Created by vyolex. Translations provided by the community.*

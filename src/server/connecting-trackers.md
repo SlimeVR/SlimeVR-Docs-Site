@@ -56,5 +56,3 @@ If some trackers don't show up, try turning them off and on again. You can rotat
 If some trackers don't change their rotation as you move them (including extensions), or display 0 0 0 rotation, try turning them off and on again, usually it should fix the issue.
 
 If any tracker displays ERROR as it's status, or have orange and blue light permanently on, that's not good. Try restarting them and see if it helps. If not, contact Eiren.
-
-*Created by eiren, edited by adigyran, calliepepper, emojikage and nwbx01, styled by calliepepper.*
