@@ -27,18 +27,18 @@ After this you should be able to continue with the ordering process and then the
 > **BEWARE** Sometimes when you get redirected to JLCPCB it won't fully load, in this case you might have to try again.
 
 ## Soldering the IMU to the main PCB
-The soldering process for official slimes is a little different than your usual DIY slimes. Where normally DIY slimes are soldered together with through hole wiring, SlimeVR on the other hand uses castelated edges. This makes soldering the IMU very fast and efficient.
+The soldering process for official slimes is a little different than your usual DIY slimes. Where normally DIY slimes are soldered together with through hole wiring, SlimeVR on the other hand uses castellated edges. This makes soldering the IMU very fast and efficient.
 
 What do you need to solder the IMU to the main PCB?
 - Soldering iron.
-- Leadfree Solder.
+- Lead-free Solder.
 - Chisel style soldering tip (optional but recommended).
 - Assembly jig (optional).
 
 Instructions:
 Place the IMU module on top of the main tracker PCB as shown below.
 ![image](../assets/img/tracker_IMU_orientation.png)
-Now solder the 6 castelated edges to the main board as shown in the picture above.
+Now solder the 6 castellated edges to the main board as shown in the picture above.
 Using a chisel tip makes this process significantly faster and easier.
 For more soldering tips you can check out this video:
 <div class="video-container">
@@ -51,7 +51,7 @@ To flash the firmware you will need:
 - USB-C cable with data pins (official SlimeVR cable is recommended).
 - Paperclip or tweezers to bridge a connection on the PCB.
 
-Flashing the firmware for these official trackers is practically identical to the process of [flashing DIY trackers](https://docs.slimevr.dev/firmware/README.md).
+Flashing the firmware for these official trackers is practically identical to the process of [flashing DIY trackers](../firmware/index.md).
 A link to the online flasher with all the settings pre-configured can be found [here](https://slimevr-firmware.bscotch.ca/?config=eyJib2FyZCI6eyJ0eXBlIjoiQk9BUkRfU0xJTUVWUiIsInBpbnMiOnsiaW11U0RBIjoiMTQiLCJpbXVTQ0wiOiIxMiIsImxlZCI6IjIifSwiZW5hYmxlTGVkIjp0cnVlfSwiaW11cyI6W3sidHlwZSI6IklNVV9CTk8wODUiLCJpbXVJTlQiOiIxNiIsImVuYWJsZWQiOnRydWUsInJvdGF0aW9uIjoiMjcwIn0seyJlbmFibGVkIjp0cnVlLCJ0eXBlIjoiSU1VX0JOTzA4NSIsInJvdGF0aW9uIjoiMjcwIiwiaW11SU5UIjoiMTMifV0sImJhdHRlcnkiOnsidHlwZSI6IkJBVF9FWFRFUk5BTCIsInJlc2lzdGFuY2UiOjE4MCwicGluIjoiMTcifSwidmVyc2lvbiI6IlNsaW1lVlIvbWFpbiJ9).
 If the link does not work or the settings don't show up right after clicking you can find the manual settings a little further down in this section.
 As opposed to DIY trackers the official trackers need to be started in flash mode. You can do this by bridging the pads on the top side of the PCB as show below:

@@ -34,7 +34,7 @@ To complete your SlimeVR trackers, you will need some parts in addition to your 
 </table>
 
 ## Designing your case
-DIY kits do not come with cases and therefore require enclosures to protect them and allow strap attachment. These can be 3D printed, purchased, or handcrafted. While the official SlimeVR Main and Extension cases are designed to fit the boards included in this kit, they are not optimised for home 3D printers due to their curved surfaces. As such, we recommend printing up your own using a modified design, or designing your own!
+DIY kits do not come with cases and therefore require enclosures to protect them and allow strap attachment. These can be 3D printed, purchased, or handcrafted. While the official SlimeVR Main and Extension cases are designed to fit the boards included in this kit, they are not optimized for home 3D printers due to their curved surfaces. As such, we recommend printing up your own using a modified design, or designing your own!
 
 The 3D models for the official main and extension cases can be found [here](../assets/cases/OfficialCases.zip). Modified versions of these official cases more suited for home 3D printers, made by tomyum3dp, can be found [here](https://www.printables.com/model/425157-3d-printing-friendly-slimevr-cases-for-the-slimevr/files).
 
@@ -70,9 +70,8 @@ The mainboards feature a Micro JST-MX 1.25mm male connector port for attaching a
 
 ![JST polarity example](../assets/img/JST_polarity.png)
 
-```admonish danger
-Ensure your battery polarity matches the polarity markings on the PCB, as shown in the example above.
-```
+> [!CAUTION]
+> Ensure your battery polarity matches the polarity markings on the PCB, as shown in the example above.
 
 <details>
 <summary><u>Using the official case designs?</u></summary>
@@ -88,9 +87,9 @@ To use the case without further alterations and ensure safe battery installation
 </details>
 
 ## Choosing your straps
-You have the option of buying, crafting, and/or customising your straps to your personal preferences. We highly recommend you use elasticised straps with hook and loop fastening, to ensure a comfortable experience and prevent tracker migration.
+You have the option of buying, crafting, and/or customizing your straps to your personal preferences. We highly recommend you use elasticized straps with hook and loop fastening, to ensure a comfortable experience and prevent tracker migration.
 
-*For tips on making your own straps, check out the [DIY Straps Guide](https://docs.slimevr.dev/diy/diy-straps.md).*
+*For tips on making your own straps, check out the [DIY Straps Guide](./community-diy-straps.md).*
 
 We recommend the following strap lengths as a baseline guide for choosing your strap design:
 * Chest and Hip: 100cm / 40"

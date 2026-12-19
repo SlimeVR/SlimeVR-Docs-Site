@@ -139,9 +139,8 @@ Buttons and slide switches are recommended but not required. Buttons can be adde
   class="chip"
 ></div>
 
-```admonish warning
-The INT pin is required, even if the tracker is not sleep enabled.
-```
+> [!WARNING]
+> The INT pin is required, even if the tracker is not sleep enabled.
 
 ## Tracker Parts
 
@@ -217,10 +216,9 @@ The INT pin is required, even if the tracker is not sleep enabled.
   </table>
 </div>
 
-```admonish warning
-A wrong pull-up resistor on black nRF52840 boards can mean up to 80% worse battery drain while powered off.
-You can also remove the resistor.
-```
+> [!WARNING]
+> A wrong pull-up resistor on black nRF52840 boards can mean up to 80% worse battery drain while powered off.
+> You can also remove the resistor.
 
 ### Sensors
 
@@ -340,14 +338,13 @@ Refer to <a href="#tracker-schematic">Smol Schematics -> Antenna (extra option)<
 
 Notes:
 - Has to be isolated to avoid a short circuit on other components.
-- Branded wire slightly worse than solid core, but not significantly.
+- Stranded wire is slightly worse than solid core, but not significantly.
 - Wire can be sourced from ethernet cable.
 
 ### Kapton Tape (Stacked Only)
 
-```admonish warning
-Do not skip this part when making stacked smol trackers.
-```
+> [!WARNING]
+> Do not skip this part when making stacked smol trackers.
 
 It is placed between the board and the IMU, on the back of the IMU, to prevent shorts and protect components.
 

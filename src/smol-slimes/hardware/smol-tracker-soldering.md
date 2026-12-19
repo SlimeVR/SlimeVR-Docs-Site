@@ -72,9 +72,8 @@ Visual guide for PCB soldering and identifying soldering defects and proper sold
 
 4. **Solder Headers to the IMU**
 
-```admonish warning
-This tutorial shows how to solder the ICM-45686. For other IMUs, see [Smol Tracker Schematics](./smol-tracker.md#tracker-schematic).
-```
+> [!WARNING]
+> This tutorial shows how to solder the ICM-45686. For other IMUs, see [Smol Tracker Schematics](./smol-tracker.md#tracker-schematic).
 
    - Solder a row of breakaway headers to one side of the IMU.
    <img src="..\assets\img\soldering\depact-soldering-guide\4.webp" loading="lazy" class="big-size-image"/>

@@ -1,8 +1,7 @@
 # Tracker Schematics
 
-```admonish important
-SPI is the preferred protocol due to its better performance and energy efficiency. As a result, I2C may eventually be phased out and might not be supported in future firmware updates. Note that the magnetometer is not yet available over SPI.
-```
+> [!IMPORTANT]
+> SPI is the preferred protocol due to its better performance and energy efficiency. As a result, I2C may eventually be phased out and might not be supported in future firmware updates. Note that the magnetometer is not yet available over SPI.
 
 ## Wemos D1 Mini
 
@@ -21,6 +20,8 @@ SPI is the preferred protocol due to its better performance and energy efficienc
 * <input id="d1-battery-sense" type="checkbox" name="d1-battery-sense"> <label for="d1-battery-sense">Battery sense</label> - The device is able to sense the battery life remaining using a 180k resistor.
 * <input id="d1-charge-diodes" type="checkbox" name="d1-charge-diodes" checked="checked"> <label for="d1-charge-diodes">Charge diodes (1N5817)</label> - Allows for usage even when charging, and is a **recommended safety measure**.
 
+The ESP8266's ADC0/TOUT natively supports 0 to 1.0v. The D1 Mini's onboard 100k/220k voltage divider extends the range to 3.2v. The additional 180k resistor extends it to 5v, suitable for measuring Li-ion voltage.
+
 <div class="chip" id="d1" style="position: relative; width: 100%;"></div>
 
 <div class="diodeDirectionCont">
@@ -30,7 +31,7 @@ SPI is the preferred protocol due to its better performance and energy efficienc
 
 | Label |  GPIO  |       Input      |    Output   |                     Description                     |
 |:-----:|:------:|:----------------:|:-----------:|:---------------------------------------------------:|
-| A0    | ADC0   | Analog Input     | No          | For analog input from 0 to 3.3v and no output.      |
+| A0    | ADC0   | Analog Input     | No          | For analog input from 0 to 3.2v and no output.      |
 | RX    | GPIO3  | Yes              | RX pin only | High at Boot.                                       |
 | TX    | GPIO1  | Tx pin only      | Yes         | High at Boot.                                       |
 | D0    | GPIO16 | No interrupt     | No I2C, PWM | Used to wake up chip from deep sleep, High at Boot. |

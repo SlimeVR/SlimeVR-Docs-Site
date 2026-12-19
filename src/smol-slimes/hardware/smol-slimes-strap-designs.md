@@ -1,3 +1,6 @@
+<!-- cspell:ignore Guidoo Gopro Hero 9 8 7 6 5 4 Insta360 R X2 DJI OSMO Action Camera Harness for Go Pro SJCAM EKEN Accessories -->
+<!-- cspell:ignore Meetee Tatical Molle -->
+
 <link rel="stylesheet" href="../assets/css/smol-slimes.css">
 
 # Smol Strap Designs
@@ -257,7 +260,7 @@ Velcro patch sewn onto strap, adhesive side of velcro tape stuck to case bottom.
 | 30mm silicone elastic band (non-slip)    | 2-5m depending on tracker count             | [AliExpress](https://aliexpress.com/item/1005008272812970.html)                                                            |
 | Sew-on hook-and-loop tape (non-adhesive) | Loop side (soft) for strap; 16mm-50mm width | [AliExpress](https://www.aliexpress.com/item/1005002862699884.html)                                                        |
 | Self-adhesive hook-and-loop tape         | Hook side (rough) for case bottom           | [AliExpress](https://aliexpress.com/item/1005008938790125.html)                                                            |
-| Brackles V2 50mm                         | Print in PETG                               | [Documentation](https://docs.slimevr.dev/diy/diy-strap-components.html#-brackles-v2-303850mm-for-elastic-straps-by-rdtiel) |
+| Brackles V2 50mm                         | Print in PETG                               | [Documentation](../../diy/diy-strap-components.html#-brackles-v2-303850mm-for-elastic-straps-by-rdtiel) |
 
 </details>
 
@@ -271,7 +274,7 @@ Velcro patch sewn onto strap, adhesive side of velcro tape stuck to case bottom.
 
 **Assembly Steps**
 
-1. Wrap the band snug, not tight around each [spot of tracker placement](https://docs.slimevr.dev/diy/diy-strap-components.html#tracker-placement). Keep the band flat and level. Add 10 cm to each measurement. You can always cut down.
+1. Wrap the band snug, not tight around each [spot of tracker placement](../../diy/diy-strap-components.html#tracker-placement). Keep the band flat and level. Add 10 cm to each measurement. You can always cut down.
 2. Cut band.
 3. Cut a ~50×50 mm square from the sew-on loop tape (soft side, not sticky tape).
    1. Sew it centered on the outer face of the band at the tracker position.

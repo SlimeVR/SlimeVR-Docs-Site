@@ -33,7 +33,7 @@ pyinstaller --onefile --windowed --icon=icon.png --add-data "icon.png:." --add-b
 ### **First install**
 
 + Plug in the tracker or receiver and press reset twice. On boards without a reset button, hold one side of a wire on the RST pin ![rst-pin](../assets/img/ect/NiceNano-RST.png)
-and double-tap a GND pin (the USB-C connector on the Nice!Nano/ProMicro) ![nicenano-usbc-header](../assets/img/ect/NiceNano-USBC.png)
+and double-tap a GND pin (the USB-C connector on the Nice!Nano/ProMicro) ![Nice Nano with USB Type-C](../assets/img/ect/NiceNano-USBC.png)
 + Press "↻" refresh, then select the port from the dropdown menu on the left of the refresh button, then press "Connect"
 + Select the version of hardware from the dropdown menu called "Select Firmware", press "⬇ Firmware",  Wait ~20 seconds, the tracker will flash.
 

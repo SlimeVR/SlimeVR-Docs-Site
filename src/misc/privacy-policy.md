@@ -6,7 +6,7 @@ The app does not collect or retain any of your personal information. However, it
 
 
 The following data may be sent to the server of your choice when you establish a connection:
-* Information received from extrnal sensor connected to the app, such as SlimeVR Trackers;
+* Information received from external sensor connected to the app, such as SlimeVR Trackers;
 * Acceleration and rotation of your phone;
 * Your phone's local IP address and other data that is required to send and receive network packets;
 * Any other data you input in the settings of the app.

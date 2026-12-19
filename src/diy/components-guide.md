@@ -8,12 +8,11 @@ Due to different case designs, compatibility is not guaranteed between component
 To better understand what you need, consider looking at the documentation of your case.
 
 ## Calculate Your Costs
-```admonish warning
-As of firmware version 0.5.3, the ESP8266 (including the WEMOS D1 Mini) can only support a single IMU—with the only exception being the BNO085.
-This limitation is due to the processing load required for handling multiple IMUs. For this reason, we do not recommend using additional IMUs as extensions.
-
-Official SlimeVR Tracker v1.2 hardware uses an SPI interface to overcome this limitation.
-```
+> [!WARNING]
+> As of firmware version 0.5.3, the ESP8266 (including the WEMOS D1 Mini) can only support a single IMU—with the only exception being the BNO085.
+> This limitation is due to the processing load required for handling multiple IMUs. For this reason, we do not recommend using additional IMUs as extensions.
+>
+> Official SlimeVR Tracker v1.2 hardware uses an SPI interface to overcome this limitation.
 
 **Number of trackers**
 
@@ -69,7 +68,7 @@ You will need various tools to be able to put together a tracker. You may have t
 * (Optional) A soldering third hand
 * (Optional) A multimeter to check your connections.
 * (Optional) A solder sucker or desoldering braid. To more easily be able to fix mistakes when soldering.
-* (Optional) A heatgun or lighter for shrinkwrap (or alternatively use electrical tape)
+* (Optional) A heat gun or lighter for shrinkwrap (or alternatively use electrical tape)
 * (Optional) Brass sponge and holder or wet sponge. To easily clean and maintain soldering iron
 * (Optional) Fume extractor. To handle the smoke and fumes from soldering
 

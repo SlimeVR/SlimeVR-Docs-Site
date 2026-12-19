@@ -1,3 +1,5 @@
+<!-- cspell:ignore Astrix -->
+
 # DIY Straps Components
 
 This page covers parts used to assemble DIY straps for both WiFi and Smol slime trackers.
@@ -11,9 +13,8 @@ Parts ratings are based testing and feedback from within the SlimeVR community.
 
 ## Community Strap Designs for WiFi and Smol Slimes
 
-```admonish important
-For information on existing community designs for WiFi Slime straps refer to [Community DIY Straps](./community-diy-straps.md), and [Smol Community Straps](../smol-slimes/hardware/smol-slimes-community-straps.md) for [Smols](../smol-slimes/index.md) straps.
-```
+> [!IMPORTANT]
+> For information on existing community designs for WiFi Slime straps refer to [Community DIY Straps](./community-diy-straps.md), and [Smol Community Straps](../smol-slimes/hardware/smol-slimes-strap-designs.md) for [Smols](../smol-slimes/index.md) straps.
 
 Key differences affecting WiFi Slimes and Smol Slimes strap designs:
 

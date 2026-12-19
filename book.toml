@@ -1,14 +1,11 @@
 [book]
 authors = ["SlimeVR contributors"]
 language = "en"
-multilingual = false
 src = "src"
 title = "SlimeVR Docs"
+description = "Documentation for the SlimeVR project."
 
 [preprocessor.links]
-renderers = ["html"]
-
-[preprocessor.index]
 renderers = ["html"]
 
 [preprocessor.gettext]
@@ -22,11 +19,6 @@ after = ["gettext"]
 marker = """* TOC
 {:toc}"""
 
-[preprocessor.admonish]
-after = ["links"]
-command = "mdbook-admonish"
-assets_version = "3.1.0" # do not edit: managed by `mdbook-admonish install`
-
 [output.html]
 default-theme = "rust"
 preferred-dark-theme = "ayu"
@@ -34,8 +26,14 @@ git-repository-url = "https://github.com/SlimeVR/SlimeVR-Docs-Site"
 edit-url-template = "https://github.com/SlimeVR/SlimeVR-Docs-Site/edit/main/{path}"
 additional-css = [
     "./theme/custom.css",
-    "./theme/mdbook-admonish.css",
-    "./theme/catppuccin-admonish.css"
-, "./mdbook-admonish.css"]
+    "./src/assets/css/option-groups.css",
+]
+additional-js = [
+    "./src/assets/js/optionGroup.js",
+]
 cname = "docs.slimevr.dev"
 no-section-label = true
+sidebar-header-nav = false
+
+[build]
+create-missing = false
