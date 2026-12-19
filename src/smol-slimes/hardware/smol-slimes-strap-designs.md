@@ -49,13 +49,13 @@ Moved to explicitly specifying single hole buckles as buckles which also double 
 
 _Prices last updated: 2026-06-05_
 
-| Component                                              | Usual Listing Name            | Color/Variant                                | Link                                                                                                                   | Price                |
-| ------------------------------------------------------ | ----------------------------- | -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | -------------------- |
-| GoPro Chest Strap                                      | Chest Strap Mount             | Black                                        | [AliExpress](https://www.aliexpress.com/item/1005004792179605.html)                                                    | $0.99                |
-| 5m of 30mm Elastic Band with Non-slip Silicone Webbing | Elastic Band Non-slip Webbing | EB312-Black-30mm, 5Meters                    | [AliExpress](https://www.aliexpress.com/item/1005003917576160.html)                                                    | $1.14                |
-| 3D Printed Buckle                                      | Dovetail Strap Latch 30mm     | Single strap hole variant <br/>Print in PETG | [Documentation](https://docs.slimevr.dev/diy/diy-strap-components.html#-dovetail-strap-latch-30mm40mm50mm-by-moderahn) | 3D print             |
-| 3d Printed Slide                                       | 30mm, Slide Buckle by Guidoo  | Print in PETG                                | [Documentation](https://docs.slimevr.dev/diy/diy-strap-components.html#-30mm-slide-buckle-by-guidoo)                   | 3D print             |
-| **Total for 6 tracker set**                            |                               |                                              |                                                                                                                        | **$2.13 + 3D print** |
+| Component                                              | Usual Listing Name            | Color/Variant                                | Link                                                                                              | Price                |
+| ------------------------------------------------------ | ----------------------------- | -------------------------------------------- | ------------------------------------------------------------------------------------------------- | -------------------- |
+| GoPro Chest Strap                                      | Chest Strap Mount             | Black                                        | [AliExpress](https://www.aliexpress.com/item/1005004792179605.html)                               | $0.99                |
+| 5m of 30mm Elastic Band with Non-slip Silicone Webbing | Elastic Band Non-slip Webbing | EB312-Black-30mm, 5Meters                    | [AliExpress](https://www.aliexpress.com/item/1005003917576160.html)                               | $1.14                |
+| 3D Printed Buckle                                      | Dovetail Strap Latch 30mm     | Single strap hole variant <br/>Print in PETG | [Documentation](../../diy/diy-strap-components.md#-dovetail-strap-latch-30mm40mm50mm-by-moderahn) | 3D print             |
+| 3d Printed Slide                                       | 30mm, Slide Buckle by Guidoo  | Print in PETG                                | [Documentation](../../diy/diy-strap-components.md#-30mm-slide-buckle-by-guidoo)                   | 3D print             |
+| **Total for 6 tracker set**                            |                               |                                              |                                                                                                   | **$2.13 + 3D print** |
 
 </details>
 
@@ -121,7 +121,7 @@ _Prices last updated: 2026-06-05_
 | Ready for use                           |          |
 
 **Prices:**
-*Prices last updated: 2026-06-05*
+_Prices last updated: 2026-06-05_
 
 Store Link: [VYRO VR Comfort Strap Bundles](https://vyrovr.com/products/vyro-vr-comfort-strap-bundles)
 
@@ -192,7 +192,7 @@ Store Link: [VYRO VR Silicone Straps](https://vyrovr.com/products/10-slimevr-com
 - 16 Deluxe: 4×3 size combo
 
 **Prices:**
-*Prices last updated: 2026-06-05*
+_Prices last updated: 2026-06-05_
 
 Store link: [Amazon straps](https://www.amazon.com/dp/B09T5YDMTR/)
 For $8.99 you get 3 size combo (2 x 12" + 2 x 18" + 1 x 24")
@@ -325,101 +325,6 @@ Velcro patch sewn onto strap, adhesive side of velcro tape stuck to case bottom.
 - 6 Core: 1×5x40cm + 1×5x30cm + 1×5x20cm
 - 8 Enhanced: 1×5x40cm + 1×5x30cm + 1×5x20cm
 - 10 Full: 1×5x40cm + 1×5x30cm + 2×5x20cm
-
-</details>
-
-### 🚫 Not Recommended
-
-#### 🚫 Depact 30mm Elastic Band Smol Strap V2
-
-_Design by Depact_
-
-**⚠️ Reason Not Recommended:** Obsoleted by replacement of buckles and loop keepers in V3.
-
-<img src="assets/img/strap-community-builds/Depact V2 Strap.webp" loading="lazy" class="big-size-image" alt="Depact V2 Strap"/>
-
-**Summary**
-Same bare-bones and modular approach as V1, but it also requires a needle and thread. It’s recommended to replace the buckle with a good 3D printed one.
-
-| 👍 Pros:                                              | 👎 Cons:                                                   |
-| ----------------------------------------------------- | ---------------------------------------------------------- |
-| So bare-bones that any part can be replaced if needed | Buckles are bulky and dig into skin                        |
-| Minimal tools needed: just scissors and a needle      | Buckles keep sliding                                       |
-| No 3d printing needed                                 | Strap keepers not provide friction, so strap keeps sliding |
-
-<details>
-  <summary>Parts List</summary>
-
-**Info:** 5 meters of elastic band are generally enough to make 6 straps for an average man wearing European size XL.
-
-| Component                                              | Listing Name                                                                                                                     | Color/Variant             | Link                                                                |
-| ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- | ------------------------- | ------------------------------------------------------------------- |
-| Belt Buckles with webbing size 32mm, 10pcs pack        | 20mm 25mm 32mm~50mm Plastic Hardware Dual Adjustable Side Release Buckles Molle Tatical Backpack Belt Bag Parts Strap Webbing    | Webbing Size 32mm, 10pcs  | [AliExpress](https://pl.aliexpress.com/item/32804319193.html)       |
-| 5m of 30mm Elastic Band with Non-slip Silicone Webbing | Meetee 2/5/10Meters Elastic Band 20-50mm Non-slip Webbing For Belt Garment Wave Silicone Ribbon DIY Clothes Sewing Accessories   | EB312-Black-30mm, 5Meters | [AliExpress](https://www.aliexpress.com/item/1005003917576160.html) |
-| GoPro Chest Strap                                      | Chest Strap Mount Belt for Gopro Hero 9 8 7 6 5 4 Insta360 R X2 DJI OSMO Action Camera Harness for Go Pro SJCAM EKEN Accessories | Black                     | [AliExpress](https://www.aliexpress.com/item/1005004792179605.html) |
-| Needle and thread                                      | Common in DIY and specialized shops                                                                                              |                           |                                                                     |
-
-</details>
-
-<details>
-  <summary>Assembly Steps</summary>
-
-**Assembly Steps**
-
-1. Wrap band around tracker position.
-2. Cut band slightly longer than needed to wrap around.
-3. Put the case and the buckles on the band.
-4. Sew one end of the buckle to the band.
-5. Now, make the loop keeper.
-    1. Cut one piece of band per strap, slightly shorter than three times the strap’s width, so the loop sits snugly when sewn.
-    2. Wrap this piece snugly around the strap to secure both the strap and the loose tail extending from the unsewn buckle.
-    3. Sew the loop keeper, being careful not to sew it to the strap.
-
-**Additional links**
-
-1. <a href="https://www.wikihow.com/Sew" target="_blank">WikiHow: How to Sew Basic Stitches by Hand for Beginners</a>
-
-</details>
-
-#### 🚫 Depact Smol Strap V1
-
-_Design by Depact_
-
-**⚠️ Reason Not Recommended:** Obsoleted by introduction of loop keepers in V2.
-
-<img src="assets/img/strap-community-builds/Depact V1 Strap.webp" alt="Depact V1 Strap" loading="lazy" class="big-size-image"/>
-
-**Summary**
-
-This setup is extremely minimal. It's recommended to replace the buckle with a good 3D printed one.
-
-| 👍 Pros:                                              | 👎 Cons:                                                   |
-| ----------------------------------------------------- | ---------------------------------------------------------- |
-| So bare-bones that any part can be replaced if needed | Buckles are bulky and dig into skin                        |
-| No sewing required                                    | Buckles keep sliding                                       |
-| No 3d printing needed                                 | Strap keepers not provide friction, so strap keeps sliding |
-
-<details>
-  <summary>Parts List</summary>
-
-**Info:** 5 meters of elastic band are generally enough to make 6 straps for an average man wearing European size XL.
-
-| Component                                              | Listing Name                                                                                                                     | Color/Variant             | Link                                                                |
-| ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- | ------------------------- | ------------------------------------------------------------------- |
-| Belt Buckles with webbing size 32mm, 10pcs pack        | 20mm 25mm 32mm~50mm Plastic Hardware Dual Adjustable Side Release Buckles Molle Tatical Backpack Belt Bag Parts Strap Webbing    | Webbing Size 32mm, 10pcs  | [AliExpress](https://pl.aliexpress.com/item/32804319193.html)       |
-| 5m of 30mm Elastic Band with Non-slip Silicone Webbing | Meetee 2/5/10Meters Elastic Band 20-50mm Non-slip Webbing For Belt Garment Wave Silicone Ribbon DIY Clothes Sewing Accessories   | EB312-Black-30mm, 5Meters | [AliExpress](https://www.aliexpress.com/item/1005003917576160.html) |
-| GoPro Chest Strap                                      | Chest Strap Mount Belt for Gopro Hero 9 8 7 6 5 4 Insta360 R X2 DJI OSMO Action Camera Harness for Go Pro SJCAM EKEN Accessories | Black                     | [AliExpress](https://www.aliexpress.com/item/1005004792179605.html) |
-
-</details>
-
-<details>
-  <summary>Assembly Steps</summary>
-
-**Assembly Steps**
-
-1. Wrap band around tracker position.
-2. Cut the band slightly longer than needed to wrap fully around the placement.
-3. Attach the case and buckles to the band.
 
 </details>
 
