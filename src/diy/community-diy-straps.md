@@ -1,6 +1,6 @@
 # Community DIY Straps
 
-This page contains strap designs for WiFi SlimeVR Trackers submitted by the community.
+This page contains strap designs for Wi-Fi SlimeVR Trackers submitted by the community.
 - This page is not a definitive or step-by-step guide to straps.
 - It is meant to inspire you to create your own DIY straps.
 - All examples shown are community-made or provided.

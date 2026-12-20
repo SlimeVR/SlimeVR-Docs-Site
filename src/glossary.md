@@ -137,14 +137,14 @@ A VR headset is a head mounted device that tracks its position and rotation, usu
 - Headset
 
 ## Smol Slime
-A type of SlimeVR tracker that uses an nRF wireless dongle instead of WiFi to connect to the server.
+A type of SlimeVR tracker that uses an nRF wireless dongle instead of Wi-Fi to connect to the server.
 
 ### Synonyms {#smol-slime-synonyms}
 - Smols
 - Smol Trackers
 
 ### Related Terms {#smol-slime-related}
-- Big/normal slime (wifi-based slime)
+- Big/normal slime (Wi-Fi-based slime)
 
 ## Breakout Board
 A type of PCB designed to simplify integrating one or more integrated circuits into a larger device. Breakout boards are typically used for [IMUs](#imu), charging circuits, and microcontrollers, among other components.

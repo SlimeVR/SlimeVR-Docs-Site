@@ -226,7 +226,7 @@ Recommended due to a good balance between build difficulty, performance, and cos
           <img src="../assets\img\smol-receiver\OOTDTY_2.4G-5.8G_Dual_Band_Antenna_Receiver.webp" loading="lazy" alt="OOTDTY dual-band antenna" />
         </td>
         <td>
-          OOTDTY 5 Pcs 2.4G/5.8G Dual Band Antenna 8DBI High Gain Internal PCB Aerial for WiFi Router WiFi Antenna
+          OOTDTY 5 Pcs 2.4G/5.8G Dual Band Antenna 8DBI High Gain Internal PCB Aerial for Wi-Fi Router Wi-Fi Antenna
         </td>
         <td>
           <ul>

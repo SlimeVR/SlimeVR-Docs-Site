@@ -10,16 +10,16 @@ By offloading everything to the cloud you don't need a powerful gaming rig to ge
 Required components and software:
 - A HMD with virtual desktop support, like the Quest 2 or Quest 3.
 - An active shadow pc subscription.
-- A PC or laptop (Ethernet strongly recommended for lower latency). While it is possible to use a USB WiFi adapter that supports Windows 10/11 hotspot functionality, Ethernet connected to the same network as your slimes tends to be more reliable and offer lower latency.
+- A PC or laptop (Ethernet strongly recommended for lower latency). While it is possible to use a USB Wi-Fi adapter that supports Windows 10/11 hotspot functionality, Ethernet connected to the same network as your slimes tends to be more reliable and offer lower latency.
 - A license for virtual desktop.
-- A fast, dual-band WiFi router. It should be configured to have a 5ghz band for your headset and the 2.4ghz band for your slimes.
+- A fast, dual-band Wi-Fi router. It should be configured to have a 5ghz band for your headset and the 2.4ghz band for your slimes.
 - An active Tailscale account.
 
 Steps to setup:
 1. Download and install [TailScale](https://tailscale.com/download) on your Local and Shadow PC.
 1. Open Tailscale on both devices and log into your account.
 1. Download, install, and open [SlimeVR](https://slimevr.dev/#download) and Virtual Desktop on your Shadow PC (not your local PC).
-1. Make sure your trackers are on and connected to your WiFi. You may temporarily install SlimeVR on your local PC to verify they are active, but ensure it is fully closed before proceeding.
+1. Make sure your trackers are on and connected to your Wi-Fi. You may temporarily install SlimeVR on your local PC to verify they are active, but ensure it is fully closed before proceeding.
 1. On your Local PC, download and open [SlimeFWD](https://github.com/ButterscotchV/SlimeFwd/releases/tag/v1.0.2).
 1. Copy the Shadow PC's IP from Tailscale and paste it into SlimeFWD on your Local PC.
 1. Open SlimeVR on your Shadow PC and confirm trackers are visible and updating.

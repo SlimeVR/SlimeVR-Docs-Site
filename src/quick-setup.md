@@ -36,14 +36,14 @@ Bear in mind, if you plan on using the server purely for [standalone usage via O
 
 ### Text Guide
 
-Be aware that SlimeVR tracker will only connect to 2.4GHz band WiFi networks and your host (pc or phone) need to be connected to the same network.
+Be aware that SlimeVR tracker will only connect to 2.4GHz band Wi-Fi networks and your host (pc or phone) need to be connected to the same network.
 1. Open the SlimeVR Server. On this first page you can change the applications language via the button on the bottom right. Once you are ready click **Let's get set up!**
 
    ![The first page of the SlimeVR Wizard](assets/img/quick_intro.png)
 
 1. Input your 2.4GHz Wi-Fi credentials, so that your tracker can connect to Wi-Fi, then click **Submit**.
 
-   ![Inputting WiFi credentials](assets/img/quick_wifi.png)
+   ![Inputting Wi-Fi credentials](assets/img/quick_wifi.png)
 
 1. Plug your trackers in one at a time and turn them on, you should see the progress bar on the left update to show the Wi-Fi details being sent. Make sure you use the cable included with your trackers, as other cables may not be suited to send data.
 
@@ -190,7 +190,7 @@ From here you will need to make sure that the network address is set correctly.
 If the server is [running on the Quest](tools/mobile-installation.md), leave the address as 127.0.0.1.
 
 #### Software on Other Device (Phone, Laptop, Older PC Etc)
-If the server is not on the Quest, put in your Quest's IP. You can get this by opening the Quick Settings menu on your Quest, selecting Wifi, your currently connected network, and scroll down and click the arrow. The IP address is listed there [video tutorial on how to find your Quest's IP](https://www.youtube.com/watch?v=gL1vgWubcJw).
+If the server is not on the Quest, put in your Quest's IP. You can get this by opening the Quick Settings menu on your Quest, selecting Wi-Fi, your currently connected network, and scroll down and click the arrow. The IP address is listed there [video tutorial on how to find your Quest's IP](https://www.youtube.com/watch?v=gL1vgWubcJw).
 
 Then, you can toggle on which locations that you need using the following suggestions:
 

@@ -18,7 +18,7 @@ Each tracker should blink an LED briefly on startup, and then blink every few se
 | :--------------: |:-------------------------------------------------: |
 | 1                | Tracker is ready                                   |
 | 2                | Connecting to SlimeVR server                       |
-| 3                | Connecting to wifi                                 |
+| 3                | Connecting to Wi-Fi                                 |
 | 5                | IMU error                                          |
 
 
