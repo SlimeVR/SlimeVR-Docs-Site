@@ -57,7 +57,7 @@ specifications vary from seller to seller, so we recommend doing your research
 before deciding what to go with.
 
 While we try to make sure that all sellers in the marketplace follow the rules,
-we are not responsible for any issues that arises with third-party sellers. We
+we are not responsible for any issues that arise with third-party sellers. We
 strongly recommend using a payment provider with purchase protection, such as
 PayPal or debit/credit cards. Your seller will be responsible for your
 technical support as well.
