@@ -8,7 +8,7 @@ Welcome to the SlimeVR documentation. This site covers how to
 
 ## What Is SlimeVR?
 
-SlimeVR is a set of open-source full-body trackers for VR, Mocap, and VTubing.
+SlimeVR is an open-source full-body tracking solution for VR, Mocap, and VTubing.
 The project aims to be versatile and customizable to suit each user's needs.
 For a more detailed explanation of how SlimeVR works, check
 [SlimeVR 101](./slimevr101.md).
