@@ -322,3 +322,7 @@ blockquote.blockquote-tag {
         --blockquote-title-color: rgba(9, 202, 9, 0.1);
     }
 }
+
+td > sup {
+    position: absolute;
+}

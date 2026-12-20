@@ -100,6 +100,9 @@ unsewn
 venv
 vtubing
 Portmaster
+!joycon
+Wiimote
+Wiimotes
 
 Amebun
 Aoki
