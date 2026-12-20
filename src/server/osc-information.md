@@ -4,40 +4,37 @@ OSC stands for Open Sound Control. It was originally developed to be used to
 connect and control music equipment in a simple, open, and standard way. VRChat
 developed a system for it to be used to control the avatar and virtual
 trackers, allowing for full-body tracking on any headset that supports
-standalone VRChat. You can read the VRChat documentation on it
-[here](https://docs.vrchat.com/docs/osc-overview).
+standalone VRChat. More details can be found on [VRChat's OSC documentation](https://docs.vrchat.com/docs/osc-overview).
 
 # Compatible Headsets
 
 For a full list of headsets that support standalone VRChat, visit the
-official VRChat documentation
-[here](https://wiki.vrchat.com/wiki/Getting_Started#Standalone_devices).
+[official VRChat documentation](https://wiki.vrchat.com/wiki/Getting_Started#Standalone_devices).
 
 # OSC Setup
 
 Before you worry about setting up OSC, you should make sure that your
 trackers are set up and connected to SlimeVR. The necessary steps for
-getting OSC working will vary depending on what you installed the SlimeVR
-Server app to.
+getting OSC working vary depending on the device you installed SlimeVR to.
 
-## The Server is Running on the Headset Itself
+## Server Running on the Headset
 
 If you've installed SlimeVR onto your headset, SlimeVR will automatically find
-VRChat, you don't need to tell it where to look. Feel free to skip to the
+VRChat, so you don't need to tell it where to look. Feel free to skip to the
 [SlimeVR settings section](#slimevr-settings).
 
 > [!NOTE]
 > Usually it's recommended that you run the server on something other than your
-> headset if that's possible. Updates to your headset's (especially Quest's)
+> headset, if possible. Updates to your headset's (especially Quest's)
 > operating system can cause issues, such as the SlimeVR app being randomly
 > closed without you asking. It is also extra work your headset needs to do,
 > which can make game performance (slightly) worse and affect your battery
 > life.
 
-## The Server is Running on a Separate Device
+## Server Running on a Separate Device
 
 If you've installed SlimeVR onto some other device that is not your headset
-(e.g. an Android phone or a computer), you may need to tell it, how to reach
+(e.g. an Android phone or a computer), you may need to tell it how to reach
 VRChat. The instructions below show you how to do this on Quest headsets. For
 other models, you might need to look up the equivalent steps yourself.
 
@@ -51,16 +48,16 @@ From the available menu options on the left, navigate to "Wi-Fi".
 
 On this page, find the section labelled "My networks". Under it you should see
 the list of Wi-Fi signals that your Quest can see. Find and click on the one
-that your headset is connected to. Generally this will be the one at the very
-top, under the name it should say "Connected". In this example this will be the
-one named `MyAwesomeWiFi`.
+that your headset is connected to. Generally, this will be the one at the very
+top, which should say "Connected" under the network name. In this example, it is
+the one named `MyAwesomeWiFi`.
 
 ![The Quest settings Wi-Fi page with the connected Wi-Fi highlighted](../assets/img/osc/settings-click-wifi.png)
 
 This will bring you to a page with various information listed about your Wi-Fi
 connection. Scroll down until you see one labelled "IP address". Under it you
 should see the IP address of your headset. This should be made up of **four
-numbers** separated by dots/periods. In this example this will be `192.168.1.111`.
+numbers** separated by dots/periods. In this example, it is `192.168.1.111`.
 
 Write this down somewhere, you'll need it during the next step.
 
@@ -99,7 +96,7 @@ improves tracking quality.
 
 ![The "Enable OSCQuery" option in SlimeVR](../assets/img/osc/slimevr-turn-on-oscquery.png)
 
-Now it's time to grab the IP address you have written down. Skip this, if you
+Now it's time to grab the IP address you have written down. Skip this if you
 have SlimeVR running on your headset.
 
 Scroll down until you find a text field labelled "Network address". By default
@@ -119,9 +116,9 @@ sent to VRChat. There are two possibilities here.
 
 ### Option 1: You **don't** have arm trackers
 
-Turn **on** the options for "Chest", "Hip", "Knees", and "Feet", turn **off** "Elbows".
+Turn **on** the options for "Chest", "Hip", "Knees", and "Feet", and turn **off** "Elbows".
 
-![The "Trackers" options in SlimeVR with everything, except "Elbows" turned on](../assets/img/osc/slimevr-osc-trackers-without-arms.png)
+![The "Trackers" options in SlimeVR with everything except "Elbows" turned on](../assets/img/osc/slimevr-osc-trackers-without-arms.png)
 
 ### Option 2: You **do** have arm trackers
 
