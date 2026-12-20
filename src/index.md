@@ -71,7 +71,7 @@ either Wi-Fi-based like the "SlimeVR 1.2" trackers, or dongle-based, like the
 
 > [!WARNING]
 > SlimeVR cannot ensure that non-marketplace trackers from sites like Amazon,
-> Aliexpress, Ebay, Facebook marketplace, and so on meet any quality requirements.
+> AliExpress, Ebay, Facebook marketplace, and so on meet any quality requirements.
 > We recommend not purchasing from these sites and sticking with either official
 > SlimeVR trackers or with the marketplace forum.
 
