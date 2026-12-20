@@ -66,7 +66,7 @@ Any two SlimeVR trackers, be that from the team themselves or from a third-party
 will provide the same tracking quality, however depending on the exact sensor
 (IMU) used, drift times may differ significantly. To get an idea
 of what options there are and help you decide what to get, head on over to the
-[IMU comparison page](./diy/imu-comparison.md). Furthermore trackers can be
+[IMU comparison page](./diy/imu-comparison.md). Furthermore, trackers can be
 either Wi-Fi-based like the "SlimeVR 1.2" trackers, or dongle-based, like the
 "Butterfly" trackers, otherwise known as "smol slimes".
 
