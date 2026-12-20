@@ -47,11 +47,11 @@ platform = espressif32
 board = esp32dev
 ```
 
-#### WiFi
+#### Wi-Fi
 
-If you're having problems with setting the wifi credentials through the server, you can hardcode your wifi credentials to firmware.
+If you're having problems with setting the Wi-Fi credentials through the server, you can hardcode your Wi-Fi credentials to firmware.
 
-To hardcode your wifi credentials, uncomment the following lines and replace `SSID` and `PASSWORD` with your corresponding wifi credentials:
+To hardcode your Wi-Fi credentials, uncomment the following lines and replace `SSID` and `PASSWORD` with your corresponding Wi-Fi credentials:
 
 
 ```ini
@@ -61,7 +61,7 @@ To hardcode your wifi credentials, uncomment the following lines and replace `SS
 
 If you are having problems getting the tracker to connect to your Wi-Fi, review these troubleshooting steps:
 
-- If your wifi password contains the `%` character, replace it with `%%`.
+- If your Wi-Fi password contains the `%` character, replace it with `%%`.
 - If your network SSID contains non-alphanumerical characters, the tracker could fail to connect
 - The ESP8266 and ESP32 only support 2.4GHz network bands.
 

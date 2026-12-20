@@ -5,16 +5,16 @@ This guide should help you set up SlimeVR trackers and software.
 
 ## Connecting trackers
 
-> **Note:** If you are using DIY trackers with hardcoded the WiFi credentials or phones with owoTrack, you can skip to assigning your trackers. However, if you hardcoded the WiFi credentials and are having trouble connecting these steps may still be helpful for diagnosing the issue.
+> **Note:** If you are using DIY trackers with hardcoded the Wi-Fi credentials or phones with owoTrack, you can skip to assigning your trackers. However, if you hardcoded the Wi-Fi credentials and are having trouble connecting these steps may still be helpful for diagnosing the issue.
 
 1. Open the SlimeVR Server and click **Setup Wizard**, please note if required you can change the displayed language at this point at the bottom right.
 
    ![The first page of the SlimeVR Wizard](../assets/img/Setup_Welcome.png)
 
-1. Input your WiFi credentials, so that your tracker can connect to WiFi, then click **Submit**.
+1. Input your Wi-Fi credentials, so that your tracker can connect to Wi-Fi, then click **Submit**.
 > **BEWARE** If you use official trackers make sure to turn them on for this process!
 
-   ![Inputting WiFi credentials](../assets/img/Setup_WiFi.png)
+   ![Inputting Wi-Fi credentials](../assets/img/Setup_WiFi.png)
 
 1. Plug in a tracker one at a time. You should then see your tracker appear after a little while. Click **I connected all my trackers** once you're done.
 

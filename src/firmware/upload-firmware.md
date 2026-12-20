@@ -1,6 +1,6 @@
 # Building and Uploading the Firmware
 
-Uploading your firmware must initially be done over cable. Once you have the tracker connected to your WiFi after your first firmware update, you can opt to use OTA in the future.
+Uploading your firmware must initially be done over cable. Once you have the tracker connected to your Wi-Fi after your first firmware update, you can opt to use OTA in the future.
 
 ## 1. Connect Your Tracker to Your PC
 
@@ -35,7 +35,7 @@ Additionally, this can be caused by software hogging COM ports (**VSCode and Cur
 
 ## Uploading via OTA
 
-Once you have successfully connected your trackers to your WiFi, you can use OTA to handle all future firmware updates.
+Once you have successfully connected your trackers to your Wi-Fi, you can use OTA to handle all future firmware updates.
 
 1. Retrieve the IP of the tracker you wish to flash. The IP can be found through network monitoring applications, or by copying it from the SlimeVR Server as seen in the image below:<br>
   ![tracker Ip](../assets/img/trackerIp.png)

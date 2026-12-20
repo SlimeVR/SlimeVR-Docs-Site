@@ -80,7 +80,7 @@ If this is your first DIY project, consider looking up some soldering tutorial o
 
 ### Wemos D1 Mini
 
-The Wemos D1 Mini is an ESP8266 dev board, which is essentially a small computer that controls the IMU and WiFi connection. Other microcontrollers with the same specifications are compatible—however documentation is not as comprehensive as the Wemos D1 Mini. If you decide to do this, please check the [#diy](https://discord.com/channels/817184208525983775/823930029070876736) channel in our [Discord](https://discord.gg/SlimeVR) for more information.
+The Wemos D1 Mini is an ESP8266 dev board, which is essentially a small computer that controls the IMU and Wi-Fi connection. Other microcontrollers with the same specifications are compatible—however documentation is not as comprehensive as the Wemos D1 Mini. If you decide to do this, please check the [#diy](https://discord.com/channels/817184208525983775/823930029070876736) channel in our [Discord](https://discord.gg/SlimeVR) for more information.
 
 There are multiple variants of the D1 Mini, with some better than others. The main recommended variants are the D1 Mini Micro-USB, D1 Mini USB-C, V3.0, and V4.0. There are variants that should be avoided—mostly being the Pro variants—which have a design flaw with their integrated antenna, requiring an external antenna. Please do your own research before purchasing. Note that a lot of D1 Minis have counterfeit CH340 chips, which may require [a driver workaround](https://github.com/SHWotever/FakeCH340DriverFixer#how-to-use).
 
@@ -108,7 +108,7 @@ Likewise, in regards to charging, it's important to bear in mind that most TP405
 
 ### Power Switches
 
-WiFi trackers do not have a sleep mode, so a power switch is required to conserve battery and to extend battery lifetime by preventing unnecessary charge cycles. If diodes are not included in the power delivery circuit, the tracker should also not be used while charging.
+Wi-Fi trackers do not have a sleep mode, so a power switch is required to conserve battery and to extend battery lifetime by preventing unnecessary charge cycles. If diodes are not included in the power delivery circuit, the tracker should also not be used while charging.
 
 ### Diodes (Optional)
 
