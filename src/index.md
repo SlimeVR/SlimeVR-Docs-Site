@@ -16,7 +16,7 @@ For a more detailed explanation of how SlimeVR works, check
 ## I Have Prebuilt Trackers, What Do I Do Now?
 
 Welcome new SlimeVR user, we're happy to have you here! For the simplest setup
-process we suggest you visit our [Quick Setup Guide](./quick-setup.md).
+process, we suggest you visit our [Quick Setup Guide](./quick-setup.md).
 
 ## How Do I Get My Hands on Those Sweet Sweet SlimeVR Trackers?
 
@@ -25,10 +25,10 @@ There are several ways of obtaining SlimeVR trackers.
 > [!NOTE]
 > A minimum of 5 trackers are required for proper full-body tracking (FBT), but
 > at least 6 is strongly recommended for more accurate spine tracking. There
-> are ways to use other devices, such as Joy‑Cons or phones as trackers, but
-> the tracking quality will be quite limited compared to dedicated SlimeVR
-> trackers. However this might be a good way to test if SlimeVR is for you
-> without having to commit to purchasing a set.
+> are ways to use other devices, such as Joy‑Cons or phones as trackers (with
+> worse tracking quality compared to dedicated SlimeVR trackers), which may
+> be a good way to test if SlimeVR is for you without having to commit to
+> purchasing a set.
 
 ### 1. Buying Trackers
 
