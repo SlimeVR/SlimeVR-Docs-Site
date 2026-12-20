@@ -7,6 +7,8 @@ checking with our [Discord](https://discord.gg/SlimeVR).
 
 # Compatible Headsets by Brand
 
+<div class="align-tables">
+
 ### Oculus
 
 |Headset  |SteamVR|Standalone VRChat|Notes|
@@ -161,12 +163,16 @@ checking with our [Discord](https://discord.gg/SlimeVR).
 |-----------------------|:-----:|:---------------:|---------------------|
 |HC102                  |✅     |❌               |Windows Mixed Reality|
 
+</div>
+
 # Compatible trackers or hardware
 
 Many trackers from other vendors can be used natively with SlimeVR through
 third-party apps or via Fusion using SteamVR. Any SteamVR-tracked device can be
 used in SlimeVR through Fusion. Below is a list of common hardware and the
 methods used to integrate it with SlimeVR.
+
+<div class="align-tables">
 
 ### HTC
 
@@ -224,6 +230,8 @@ More information about SlimeTora can be found [on the SlimeTora page](../tools/s
 |Hardware      |Method           |Notes                                        |
 |--------------|-----------------|---------------------------------------------|
 |Fluxpose      |Fusion           |Requires both a headset tracker and the beacon|
+
+</div>
 
 ### Smartphones & Smartwatches
 A lot of Smartphones and even some smartwatches can be used as additional SlimeVR trackers, you can find more information about OwOTrack [on the OwOTrack page](../tools/owoTrack.md).

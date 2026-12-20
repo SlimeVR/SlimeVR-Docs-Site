@@ -30,6 +30,7 @@ additional-css = [
 ]
 additional-js = [
     "./src/assets/js/optionGroup.js",
+    "./src/assets/js/align-tables.js",
 ]
 cname = "docs.slimevr.dev"
 no-section-label = true
