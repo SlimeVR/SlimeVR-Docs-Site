@@ -1,21 +1,33 @@
 # SlimeVR Documentation
 
-Welcome to the SlimeVR documentation. This site covers how to [build your own SlimeVR trackers](diy), [install or update an existing tracker's firmware](firmware/index.md), [install and configure the SlimeVR Server](server/index.md), and [provides a wide collection of community built tools](tools/index.md).
+Welcome to the SlimeVR documentation. This site covers how to
+[build your own SlimeVR trackers](diy/index.md),
+[install or update an existing tracker's firmware](firmware/index.md),
+[install and configure the SlimeVR Server](server/index.md), and
+[provides a wide collection of community built tools](tools/index.md).
 
 ## What Is SlimeVR?
 
-SlimeVR is a set of open-source software and hardware sensors designed to facilitate full-body tracking (FBT) in virtual reality. The project is built around the core concept of creating a system that can be fully customized to suit each user’s needs. This documentation provides a full breakdown of how to set up prebuilt trackers, as well as guides on building compatible DIY SlimeVR Trackers. For a more detailed explanation of how SlimeVR works, check [SlimeVR 101](slimevr101.md).
+SlimeVR is a set of open-source full-body trackers for VR, Mocap, and VTubing.
+The project aims to be versatile and customizable to suit each user's needs.
+For a more detailed explanation of how SlimeVR works, check
+[SlimeVR 101](slimevr101.md).
 
 ## I Have Prebuilt Trackers, What Do I Do Now?
 
-Welcome new SlimeVR user, we're happy to have you here! For the simplest setup process we suggest you visit our [Quick Setup Guide](quick-setup.md).
+Welcome new SlimeVR user, we're happy to have you here! For the simplest setup
+process we suggest you visit our [Quick Setup Guide](quick-setup.md).
 
 ## How Do I Get My Hands on Those Sweet Sweet SlimeVR Trackers?
 
-There are currently multiple ways to approach putting together your own SlimeVR FBT solution.
+There are several ways of obtaining SlimeVR trackers.
 
 > [!NOTE]
-> A minimum of 5 SlimeVR trackers is required for proper full-body tracking (FBT). Alternatively, you may purchase or build a single tracker exclusively for chest tracking if you want to test partial tracking without investing in a full kit. Other options, such as using phones or Joy-Cons—do exist, but tracking quality is heavily restricted by the specific device—so expect significantly worse results.
+> A minimum of 5 trackers are required for proper full-body tracking (FBT).
+> There are ways to use other devices, such as Joy‑Cons or phones as trackers,
+> but the tracking quality will be quite limited compared to dedicated SlimeVR
+> trackers. However this might be a good way to test if SlimeVR is for you
+> without having to commit to purchasing a set.
 
 ### 1. Buying Trackers
 
@@ -23,69 +35,76 @@ There are currently multiple ways to approach putting together your own SlimeVR 
 
 ![SlimeVR Trackers](assets/img/slimeVRTrackers.jpg)
 
-Fully built trackers are available for pre-order at [Crowd Supply](https://www.crowdsupply.com/slimevr/slimevr-full-body-tracker). These trackers are a passion project of the dedicated core members of SlimeVR, and due to chip shortages, shipping delays and the like we cannot guarantee shipping dates or turnaround time.
+Getting trackers from SlimeVR themselves is the recommended way of acquiring a
+set. Not only do you get outstanding warranty and technical assistance, but you
+also support the developers this way.
 
-This option is a pre-order. Please check the product page for estimated shipping times for new orders. Actual shipping times might differ due to production delays and other circumstances.
+Currently two types are sold by the team, the older style "SlimeVR 1.2"
+trackers and the newer "Butterfly" trackers. The former uses Wi-Fi to connect
+to your setup, the latter comes with a dongle you can use. You can find both on
+the [SlimeVR website](https://slimevr.dev/buy).
 
-
+This option is a pre-order. Please check the product page for estimated
+shipping times for new orders. Actual shipping times might vary due to
+production delays and other unforeseen circumstances.
 
 ### 2. Third-Party Sellers
 
-Third-party sellers are common, with prebuilt trackers and custom commissions offered on the [SlimeVR Discord](https://discord.gg/SlimeVR) marketplace forum. Designs and specifications vary from seller to seller, so make sure to check exactly what you’re getting.
+Third-party sellers are common, with prebuilt trackers sold on the
+[SlimeVR Discord](https://discord.gg/SlimeVR) marketplace forum. Designs and
+specifications vary from seller to seller, so we recommend doing your research
+before deciding what to go with.
 
-As the two most important aspects of every SlimeVR Trackers are the IMU (used to measure movement) and the communication protocol (how the tracker communicates with your device), we suggest checking the [IMU comparison page](diy/imu-comparison.md) to get an idea of what to expect from any available tracker.
+While we try to make sure that all sellers in the marketplace follow the rules,
+we are not responsible for any issues that arises with third-party sellers. We
+strongly recommend using a payment provider with purchase protection, such as
+PayPal or debit/credit cards. Your seller will also be responsible for your
+technical support as well.
+
+Any two SlimeVR trackers, be that from the team themselves or from a third-party,
+will provide the same tracking quality, however depending on the exact sensor
+(IMU) used, your drift times might be significantly different. To get an idea
+of what options there are and help you decide what to get, head on over to the
+[IMU comparison page](./diy/imu-comparison.md). Furthermore trackers can be
+either Wi-Fi-based like the "SlimeVR 1.2" trackers, or dongle-based, like the
+"Butterfly" trackers, otherwise known as "smol slimes".
 
 > [!WARNING]
-> SlimeVR cannot ensure that non-marketplace, third-party trackers trackers meet any specific quality requirements. Please assume that purchasing from a third-party seller is comparable to buying from a small creator, and your own research into the quality of these trackers is important. We suggest checking reviews or speaking with others who have purchased from the seller. If any of your third-party trackers develop a fault, contact the seller for support. However, you may need some understanding of soldering and tracker assembly to perform repairs yourself.
+> SlimeVR cannot ensure that non-marketplace trackers from sites like Amazon,
+> Aliexpress, Ebay, Facebook marketplace, and so on meet any quality requirements.
+> We recommend not purchasing from these sites and sticking with either official
+> SlimeVR trackers or with the marketplace forum.
 
-**Note:** You need at least 5 trackers for proper full-body tracking (FBT). Alternatively, you may build or purchase a single tracker exclusively for chest tracking if you want to test partial tracking without investing in a full kit. Other options—such as using phones or Joy-Cons—do exist, but tracking quality is heavily restricted by the specific device, so expect significantly worse results.
+### 3. Building Trackers Yourself From Scratch
 
-### 3. Building Trackers Yourself
+![Example DIY build](assets/img/exampleBuild.jpg)
+<center>Example build by NightyIceC00kie</center>
 
-#### Entirely from Scratch
-
-![Example DIY build](assets/img/exampleBuild.jpg)<br>
-*Example build by NightyIceC00kie*
-
-Building trackers is currently the cheapest method of obtaining SlimeVR trackers at the time of writing. This documentation provides a full guide to building trackers from scratch, which provides lists of full components needed, where to buy them and schematics for most combinations of IMUs and Microcontrollers.
-
-The most common way of assembling SlimeVR Trackers is by soldering multiple PCBs onto a carrier board.
-
-- For Wi-Fi-based Trackers ("big" or "normal" Trackers), the component and assembly guide can be viewed [here](diy/index.md).
-- For nRF (“Smol”) Trackers, the component and assembly guide can be viewed [here](smol-slimes/index.md).
-
-PCB-based builds are also frequently used, which can be manufactured through JLCPCB or other suppliers at low cost. These boards can greatly simplify the process and reduce the amount of soldering required. Many popular options are available, with instructions and 3D printable files:[community cases](diy/cases.md)
-
-DIY builds require time to assemble and may require self-repairs from time to time.
-
-> Please note: If you are looking for the ICM-45686 (the recommended IMU), the SlimeVR store has [modules available](https://shop.slimevr.dev/products/slimevr-mumo-breakout-module-v1-icm-45686-qmc6309).
-
-#### Purchase the Official DIY Kit on Crowd Supply
-
-![DIY kit](assets/img/DIY_KIT_box-contents.jpg)<br>
-*A prototype of DIY-Kit boards and wires.*
-
-You buy the [**official DIY Kit**](https://www.crowdsupply.com/slimevr/slimevr-full-body-tracker#products), which includes the boards, extensions, and cables. It does not include enclosures, straps, batteries, or other accessories, which must be sourced separately. See the [DIY Kit Guide](diy/diy_kit_guide.md) for more information.
-
-This option requires little to no soldering, provides tested boards, uses the best available IMUs, allows for a compact design, and is a more affordable alternative to completed SlimeVR trackers. It also allows you to customize cases and straps.
-
-Example: [TinyOfficial-Case](https://github.com/ZRock35/TinyOfficial-Case)
-
-However, while the cost is significantly lower, this option is still a pre-order. We recommend buying batteries and other required parts at the same time to avoid delays.
-
-Please check the product page and Discord for estimated shipping times. Actual shipping times may vary due to production delays and other circumstances.
+Building trackers from scratch yourself is the cheapest method of acquiring a
+set. This documentation covers the full process, from getting parts, to putting
+them together. If you are interested, head on over to the
+[DIY section](./diy/index.md).
 
 ### 4. Alternative Tracking Options
 
-As SlimeVR is open source and has roots in the idea of experimentation and exploration, other options to replace custom built trackers have emerged. This includes:
+If you have a set of Mocopi or Haritora trackers, there are projects for making
+them work with SlimeVR, which can improve their tracking for games.
 
-- Using [a phone in place of a tracker](tools/owoTrack.md).
-- Using [Nintendo Joycons in place of trackers](tools/slimevr-wrangler.md).
-- Using [Mocopi trackers with SlimeVR server](https://www.sony.net/Products/mocopi-dev/en/documents/beta/HowToBetaFunctions_SlimeVR.md)
-- Using [HaritoraX trackers with SlimeVR server](tools/slimetora.md)
+- Using [Mocopi trackers with SlimeVR](https://www.sony.net/Products/mocopi-dev/en/documents/beta/HowToBetaFunctions_SlimeVR.md).
+- Using [HaritoraX trackers with SlimeVR](tools/slimetora.md).
 
-**Please note that these options may be subpar when compared to actual SlimeVR trackers, but are useful for experimenting and in some cases can work well. We suggest you do not invest heavily in buying old phones or joycons, as most users of these options only consider them stopgaps at best.**
+In a pinch, or if you want to just give SlimeVR a try, you can also use Joy‑Cons or phones.
 
-Note that these options vary depending on make and model (for example, third-party Joy-Cons almost never work). Users commonly experience issues with connection stability, application crashes, and other limitations. Phone or Joy-Con straps must also be sourced based on the object’s shape, size, and mounting location.
+- Using [a phone with SlimeVR](tools/owoTrack.md).
+- Using [Nintendo Switch Joy‑Cons with SlimeVR](tools/slimevr-wrangler.md).
 
-If you have any problems, feel free to reach out on the [SlimeVR discord](https://discord.gg/SlimeVR).
+These options may be subpar when compared to actual SlimeVR
+trackers. We suggest you do not invest heavily in buying old phones or
+Joy‑Cons.
+
+Note that the quality of the tracking vary depending on make and model (for example,
+third-party Joy‑Cons almost never work). Users commonly experience issues with
+connection stability and application crashes. You also need to find a
+way to mount the devices to your body.
+
+If you have any problems, feel free to reach out on the [SlimeVR Discord](https://discord.gg/SlimeVR).
