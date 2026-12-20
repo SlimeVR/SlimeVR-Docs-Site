@@ -24,7 +24,7 @@ There are several ways of obtaining SlimeVR trackers.
 
 > [!NOTE]
 > A minimum of 5 trackers are required for proper full-body tracking (FBT), but
-> at least  6 is strongly recommended for more accurate spine tracking. There
+> at least 6 is strongly recommended for more accurate spine tracking. There
 > are ways to use other devices, such as Joy‑Cons or phones as trackers, but
 > the tracking quality will be quite limited compared to dedicated SlimeVR
 > trackers. However this might be a good way to test if SlimeVR is for you
@@ -38,7 +38,7 @@ There are several ways of obtaining SlimeVR trackers.
 
 Getting trackers from SlimeVR themselves is the recommended way of acquiring a
 set. Not only do you get outstanding warranty and technical assistance, but you
-also support the developers this way.
+also support the developers!
 
 Currently two types are sold by the team, the older style "SlimeVR 1.2"
 trackers and the newer "Butterfly" trackers. The former uses Wi-Fi to connect
@@ -64,7 +64,7 @@ technical support as well.
 
 Any two SlimeVR trackers, be that from the team themselves or from a third-party,
 will provide the same tracking quality, however depending on the exact sensor
-(IMU) used, your drift times might be significantly different. To get an idea
+(IMU) used, drift times may differ significantly. To get an idea
 of what options there are and help you decide what to get, head on over to the
 [IMU comparison page](./diy/imu-comparison.md). Furthermore trackers can be
 either Wi-Fi-based like the "SlimeVR 1.2" trackers, or dongle-based, like the
