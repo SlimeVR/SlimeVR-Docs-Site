@@ -173,6 +173,9 @@ You probably missed something. The following are common causes of issues:
     make an error.
 - Did you turn on "VRChat OSC Trackers" in SlimeVR?
 - Did you mess with the ports listed in the OSC page of SlimeVR?
+- If everything else is set correctly, open the quick menu, go to the Settings
+    tab, then scroll down to the "Tracking & IK" section and make sure
+    "Allow FullBody Tracking FBT" is enabled.
 
 > Everything was working perfectly before, but not anymore.
 
