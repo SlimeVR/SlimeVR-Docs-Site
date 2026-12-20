@@ -26,7 +26,7 @@ Switch the setting called "Network Profile Type" to "Private Network".
 <details>
 <summary><b><u>Windows 11 instructions</u></b></summary>
 
-Open your network settings via Windows Settings > Network & Internet. You can either click "Properties" or "Ethernet/WiFi" depending on how your PC is connected.
+Open your network settings via Windows Settings > Network & Internet. You can either click "Properties" or "Ethernet/Wi-Fi" depending on how your PC is connected.
 From there, switch the setting called "Network Profile Type" to "Private Network"
 
 ![network1](assets/img/network_private_1.png)
@@ -62,14 +62,14 @@ There are two common causes that you should check:
 - Make sure that you have the right driver installed.
 - Check that your PIO firmware upload worked. If you have multiple firmware versions open in VSCode you will have to set the correct one to default to upload.
 
-## Tracker can't connect to WiFi
+## Tracker can't connect to Wi-Fi
 
 The most common issues that cause this error are:
 
 - Make sure you are connecting to a 2.4GHz network, 5GHz networks are not supported.
 - Check your SSID for special characters and correct capitalization. At the time of writing SlimeVR only supports network SSIDs that contain alphanumerical characters.
-- Make sure you are using WiFi channels 1-11. Avoid using channels 12-14 because connection issues may occur.
-- Ensure WPA3 WiFi security is not being used, as the SlimeVR trackers do not support this security protocol. We recommend using WPA2, which is fully supported by SlimeVR.
+- Make sure you are using Wi-Fi channels 1-11. Avoid using channels 12-14 because connection issues may occur.
+- Ensure WPA3 Wi-Fi security is not being used, as the SlimeVR trackers do not support this security protocol. We recommend using WPA2, which is fully supported by SlimeVR.
 - Try restarting your router to see if this resolves the issue.
 - Your router has reached the maximum number of connected devices. You can test this by disconnecting other devices from your Wi-Fi and then trying to connect your trackers again.
 
@@ -127,8 +127,8 @@ If adding SlimeVR to your firewall has not worked, you can try to diagnose the i
 
 1. Make sure Network Discovery is enabled on your active network interface.
 1. Disable any VPN software or VPN-enabled hardware.
-1. Make sure your trackers are not connected to a Guest WiFi network.
-1. Make sure the WiFi network does NOT have AP Isolation enabled.
+1. Make sure your trackers are not connected to a Guest Wi-Fi network.
+1. Make sure the Wi-Fi network does NOT have AP Isolation enabled.
 1. Delete the SlimeVR configuration: Close SlimeVR and delete the config folder at `%AppData%\dev.slimevr.SlimeVR`.
 1. If you install and run the SlimeVR server on another device, then close it, the trackers should reconnect to the previously used server.
 1. Temporarily disable Windows Defender Firewall or any other antivirus to test if the trackers connect (this includes Portmaster).
@@ -280,7 +280,7 @@ Additionally, this can be caused by software hogging COM ports (**VSCode and Cur
 
 ## Quest Pro controllers cause high latency / lag
 
-Quest Pro controllers can use 2.4 GHz Wi-Fi to connect to your headset, this can cause interference with SlimeVR trackers as they also use 2.4 GHz Wi-Fi. The easiest current solution is to change your 2.4ghz WiFi channel through your router, though this may not always work. If you wish to find the Quest Pro controller's Wi-Fi, it should be called something like "DIRECT-Meta-XXXX". You can read the [Meta support article for Wi-Fi troubleshooting for the Quest Pro controllers](https://www.meta.com/help/quest/articles/getting-started/getting-started-with-quest-pro/wi-fi-troubleshooting-touch-pro-controllers/) for more information.
+Quest Pro controllers can use 2.4 GHz Wi-Fi to connect to your headset, this can cause interference with SlimeVR trackers as they also use 2.4 GHz Wi-Fi. The easiest current solution is to change your 2.4ghz Wi-Fi channel through your router, though this may not always work. If you wish to find the Quest Pro controller's Wi-Fi, it should be called something like "DIRECT-Meta-XXXX". You can read the [Meta support article for Wi-Fi troubleshooting for the Quest Pro controllers](https://www.meta.com/help/quest/articles/getting-started/getting-started-with-quest-pro/wi-fi-troubleshooting-touch-pro-controllers/) for more information.
 
 ## Magnetometer value is `0.0/0.0/0.0` on SlimeVR server
 This is intended behavior due to hardware limitations of the ESP8266.

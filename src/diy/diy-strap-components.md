@@ -2,7 +2,7 @@
 
 # DIY Straps Components
 
-This page covers parts used to assemble DIY straps for both WiFi and Smol slime trackers.
+This page covers parts used to assemble DIY straps for both Wi-Fi and Smol slime trackers.
 
 Parts ratings are based testing and feedback from within the SlimeVR community.
 
@@ -11,14 +11,14 @@ Parts ratings are based testing and feedback from within the SlimeVR community.
 - TOC
 {:toc}
 
-## Community Strap Designs for WiFi and Smol Slimes
+## Community Strap Designs for Wi-Fi and Smol Slimes
 
 > [!IMPORTANT]
-> For information on existing community designs for WiFi Slime straps refer to [Community DIY Straps](./community-diy-straps.md), and [Smol Community Straps](../smol-slimes/hardware/smol-slimes-strap-designs.md) for [Smols](../smol-slimes/index.md) straps.
+> For information on existing community designs for Wi-Fi Slime straps refer to [Community DIY Straps](./community-diy-straps.md), and [Smol Community Straps](../smol-slimes/hardware/smol-slimes-strap-designs.md) for [Smols](../smol-slimes/index.md) straps.
 
-Key differences affecting WiFi Slimes and Smol Slimes strap designs:
+Key differences affecting Wi-Fi Slimes and Smol Slimes strap designs:
 
-| Parameter              | WiFi Slime | Smol Slime                        |
+| Parameter              | Wi-Fi Slime | Smol Slime                        |
 | ---------------------- | ---------- | --------------------------------- |
 | Tracker Size           | Bigger     | Around 40x50mm (with strap mount) |
 | Regular Strap width    | 50mm       | 30mm                              |

@@ -11,7 +11,7 @@ You can set up a Wi-Fi hotspot for your trackers through Windows using the Mobil
 1. Close SlimeVR if it is running.
 2. Open the Windows Settings app and navigate to **[Settings > Network & internet > Mobile hotspot](ms-settings:network-mobilehotspot)**.
 3. Turn off the Hotspot if it is on, then under **Properties** section click the **Edit** or **Options** button.
-4. Set the WiFi network name and Password to whatever you want, it is helpful to use a simple name and password.
+4. Set the Wi-Fi network name and Password to whatever you want, it is helpful to use a simple name and password.
 5. Click on **"Network Band"** and make sure it is set to **2.4 GHz** in the dropdown. Make sure it is **not set it to "Any"**, if it is set to **"Any"** then it will not create a 2.4GHz network and **it will not work**.
 6. Click **Save**.
 7. Now that you have configured the hotspot, toggle the "Mobile hotspot" **ON**.
@@ -29,7 +29,7 @@ Once your Mobile hotspot is **ON**, you can connect your trackers the normal way
 
 Common notes:
 - If you restart your Windows PC make sure to turn your Mobile Hotspot **ON**.
-- The WiFi signal should show as a full green wifi icon on the trackers that are connected. If your signal shows low, check the WiFi antenna at the back of your PC are fully screwed in.
+- The Wi-Fi signal should show as a full green Wi-Fi icon on the trackers that are connected. If your signal shows low, check the Wi-Fi antenna at the back of your PC are fully screwed in.
 - Windows only allows up to **8 devices** to connect to the hotspot (on most Wi-Fi cards). If you have more than 8 trackers, you will need to purchase one of the recommended Secondary Routers below instead.
 
 ## Recommended Routers
