@@ -6,18 +6,18 @@ developed a system for it to be used to control the avatar and virtual
 trackers, allowing for full-body tracking on any headset that supports
 standalone VRChat. More details can be found on [VRChat's OSC documentation](https://docs.vrchat.com/docs/osc-overview).
 
-# Compatible Headsets
+## Compatible Headsets
 
 For a full list of headsets that support standalone VRChat, visit the
 [official VRChat documentation](https://wiki.vrchat.com/wiki/Getting_Started#Standalone_devices).
 
-# OSC Setup
+## OSC Setup
 
 Before you worry about setting up OSC, you should make sure that your
 trackers are set up and connected to SlimeVR. The necessary steps for
 getting OSC working vary depending on the device you installed SlimeVR to.
 
-## Server Running on the Headset
+### Server Running on the Headset
 
 If you've installed SlimeVR onto your headset, SlimeVR will automatically find
 VRChat, so you don't need to tell it where to look. Feel free to skip to the
@@ -31,14 +31,14 @@ VRChat, so you don't need to tell it where to look. Feel free to skip to the
 > which can make game performance (slightly) worse and affect your battery
 > life.
 
-## Server Running on a Separate Device
+### Server Running on a Separate Device
 
 If you've installed SlimeVR onto some other device that is not your headset
 (e.g. an Android phone or a computer), you may need to tell it how to reach
 VRChat. The instructions below show you how to do this on Quest headsets. For
 other models, you might need to look up the equivalent steps yourself.
 
-## 1. Getting Your Quest's IP Address
+### 1. Getting Your Quest's IP Address
 
 Put on your headset and open the settings app.
 
@@ -68,7 +68,7 @@ Write this down somewhere, you'll need it during the next step.
 
 ![The Quest settings Wi-Fi page with the Quest IP address highlighted](../assets/img/osc/settings-check-ip.png)
 
-## 2. SlimeVR Settings {#slimevr-settings}
+### 2. SlimeVR Settings {#slimevr-settings}
 
 Now that you have your Quest's IP address, go back to SlimeVR, you'll need to make
 some changes to the settings.
@@ -114,13 +114,13 @@ Make sure you double-check that you've put it in correctly.
 The last step within SlimeVR is to configure the tracking points that will be
 sent to VRChat. There are two possibilities here.
 
-### Option 1: You **don't** have arm trackers
+#### Option 1: You **don't** have arm trackers
 
 Turn **on** the options for "Chest", "Hip", "Knees", and "Feet", and turn **off** "Elbows".
 
 ![The "Trackers" options in SlimeVR with everything except "Elbows" turned on](../assets/img/osc/slimevr-osc-trackers-without-arms.png)
 
-### Option 2: You **do** have arm trackers
+#### Option 2: You **do** have arm trackers
 
 Turn **on** all of the tracking points.
 
@@ -131,7 +131,7 @@ Turn **on** all of the tracking points.
 > trackers you have on you. This is why turning on "Feet" is necessary, even if
 > you don't have foot trackers.
 
-## 3. VRChat Settings
+### 3. VRChat Settings
 
 Open VRChat on your headset.
 
@@ -158,7 +158,7 @@ your avatar in the mirror, pull both triggers, and you're done!
 > misaligned, you can navigate to the IK settings in VRChat's quick menu and
 > press "Auto-Center OSC Trackers" once or twice.
 
-# Troubleshooting
+## Troubleshooting
 
 > I can't access my Wi-Fi settings inside my Quest.
 
