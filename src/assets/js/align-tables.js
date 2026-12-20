@@ -3,8 +3,6 @@ function alignGroup(group) {
     const widths = [];
 
     tables.forEach((table) => {
-        // table.style.width = "max-content";
-
         [...table.rows].forEach((row) => {
             [...row.cells].forEach((cell, i) => {
                 widths[i] = Math.max(widths[i] ?? 0, Math.ceil(cell.getBoundingClientRect().width));
