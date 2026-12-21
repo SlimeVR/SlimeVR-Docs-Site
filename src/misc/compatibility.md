@@ -256,7 +256,11 @@ SlimeVR can also be used with VRChat on standalone headsets as listed above!
 ### VR Tools and Estimation
 
 #### Quest Inside-Out Body Tracking
-Quest IOBT is frequently used in conjunction with Virtual Desktop Estimation for arms!
+Quest IOBT is frequently used through Virtual Desktop Estimation for arms!
+You need to use
+[Virtual Desktop Body Tracking Configurator](https://github.com/DenTechs/Virtual_Desktop_Body_Tracking_Configurator)
+and pick the "Elbows Only" option. It does not work well for replacing
+any other tracker.
 
 #### OVR Advanced Settings
 SlimeVR is fully compatible with OVR Advanced Settings and does not interfere.
