@@ -5,7 +5,7 @@ of devices and software we know to be compatible. If your hardware is not on
 the list, there is a good chance it may still be compatible, but we recommend
 checking with our [Discord](https://discord.gg/SlimeVR).
 
-# Compatible Headsets by Brand
+## Compatible Headsets by Brand
 
 <div class="align-tables">
 
@@ -60,7 +60,7 @@ checking with our [Discord](https://discord.gg/SlimeVR).
 |Pico 4 Ultra           |✅     |✅               |     |
 |Pico 4 Ultra Enterprise|✅     |✅<sup>*</sup>   |* Not available on Pico Store. Requires APK Installation|
 
-### BigScreen
+### Bigscreen
 
 |Headset                |SteamVR|Standalone VRChat|Notes|
 |-----------------------|:-----:|:---------------:|-----|
@@ -165,7 +165,7 @@ checking with our [Discord](https://discord.gg/SlimeVR).
 
 </div>
 
-# Compatible trackers or hardware
+## Compatible trackers or hardware
 
 Many trackers from other vendors can be used natively with SlimeVR through
 third-party apps or via Fusion using SteamVR. Any SteamVR-tracked device can be
@@ -239,7 +239,7 @@ A lot of Smartphones and even some smartwatches can be used as additional SlimeV
 ### ShadowPC
 ShadowPC can be used with SlimeVR! You can find more information [on the ShadowPC page](../tools/shadowpc.md).
 
-# Compatible software and games
+## Compatible software and games
 SlimeVR supports any SteamVR game that supports SteamVR full body tracking.
 Some popular options are:
 - VRChat
