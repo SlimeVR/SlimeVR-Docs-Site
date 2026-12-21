@@ -11,6 +11,7 @@ For optimal usage with VRChat, it is recommend to configure the settings as desc
   - (Recommended) Toggle "Display Calibration Visuals" on.
   - (For small avatars) Set "Calibration Range" to 0.20m.
   - (Optional) Set "FBT Tracker Model" to "Axis".
+  - (Standalone) Toggle "Allow Sending Head and Wrist VR Tracking OSC Data" on.
 - Under "Tracking & IK" on the small settings menu (wrist menu)
   - (Recommended) Set the "Avatar Measurement" scaling mode to "Height:".
   - (Recommended) Set "FBT Spine Mode" to "Lock Hip" or "Lock Head".
