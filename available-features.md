@@ -15,7 +15,7 @@ This creates the following element:
 
 <img width="429" height="63" alt="image" src="https://github.com/user-attachments/assets/0bc6b227-a06f-4404-acd8-2f8d8c3ac1ca" />
 
-The default selection is the first option, this can be overriden by adding a `data-default` attribute like so:
+The default selection is the first option, this can be overridden by adding a `data-default` attribute like so:
 
 ```html
 <div class="option-group" data-default="option2">
