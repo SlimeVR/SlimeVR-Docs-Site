@@ -225,16 +225,16 @@ More information about SlimeTora can be found [on the SlimeTora page](../tools/s
 |--------------|-----------------|---------------------------------------------|
 |Axis Trackers |AxSlime          |[AxSlime](https://github.com/CaiVR/AXSlime)|
 
-### Fluxpose
+### FluxPose
 
 |Hardware      |Method           |Notes                                        |
 |--------------|-----------------|---------------------------------------------|
-|Fluxpose      |Fusion           |Requires both a headset tracker and the beacon|
+|FluxPose      |Fusion           |Requires both a headset tracker and the beacon|
 
 </div>
 
 ### Smartphones & Smartwatches
-A lot of Smartphones and even some smartwatches can be used as additional SlimeVR trackers, you can find more information about OwOTrack [on the OwOTrack page](../tools/owoTrack.md).
+A lot of smartphones and even some smartwatches can be used as additional SlimeVR trackers, you can find more information [on the owoTrack page](../tools/owoTrack.md).
 
 ### ShadowPC
 ShadowPC can be used with SlimeVR! You can find more information [on the ShadowPC page](../tools/shadowpc.md).
@@ -256,7 +256,7 @@ SlimeVR can also be used with VRChat on standalone headsets as listed above!
 ### VR Tools and Estimation
 
 #### Quest Inside-Out Body Tracking
-Quest IOBT is frequently used through Virtual Desktop Estimation for arms!
+Quest IOBT is frequently used through Virtual Desktop for arms!
 You need to use
 [Virtual Desktop Body Tracking Configurator](https://github.com/DenTechs/Virtual_Desktop_Body_Tracking_Configurator)
 and pick the "Elbows Only" option. It does not work well for replacing
