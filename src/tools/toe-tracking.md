@@ -38,14 +38,7 @@ will try to estimate the remaining toe positions based on the information it has
 
 ### Avatar Setup
 
-You will need an avatar with a full set of toe bones. Each toe should have one
-bone, named like so:
-
-- `Big_Toe_L` / `Big_Toe_R`
-- `Index_Toe_L` / `Index_Toe_R`
-- `Middle_Toe_L` / `Middle_Toe_R`
-- `Ring_Toe_L` / `Ring_Toe_R`
-- `Little_Toe_L` / `Little_Toe_R`
+You will need an avatar with a full set of toe bones.
 
 #### 1. Required VRC Plugins
 
