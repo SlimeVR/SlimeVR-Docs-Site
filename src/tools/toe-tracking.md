@@ -143,7 +143,7 @@ bone per foot. Currently only VNyan has support for the full set of five bones.
 
 ### Avatar Setup
 
-If you are using VNyan, you'll need an avatar with the toe bones named like so:
+VNyan supports our individual toe tracking, as long as you have an avatar with the toe bones named like so:
 
 - `LeftBigToe` / `RightBigToe`
 - `LeftIndexToe` / `RightIndexToe`
@@ -151,8 +151,8 @@ If you are using VNyan, you'll need an avatar with the toe bones named like so:
 - `LeftRingToe` / `RightRingToe`
 - `LeftLittleToe` / `RightLittleToe`
 
-For any other app, make sure your avatar's toe bones are assigned as "Toe" in
-the avatar descriptor. Toe tracking automatically works from there.
+For any other app, make sure your avatar's toe bones are assigned as "Toes" in
+the [Unity humanoid avatar mapping](https://docs.unity.com/en-us/engine/6000.3/manual/animation-section/animation-mecanim/avatar-creationand-setup/class-avatar). Toe tracking automatically works from there.
 
 ## Toe Tracking With BVH
 
