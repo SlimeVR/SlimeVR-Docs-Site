@@ -16,6 +16,7 @@ after = ["links"]
 optional = false
 renderer = ["html"]
 after = ["gettext"]
+max-level = 3
 marker = """* TOC
 {:toc}"""
 

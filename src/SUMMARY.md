@@ -73,6 +73,7 @@
     - [VRChat Configuration](tools/vrchat-config.md)
     - [Mobile Setup](tools/mobile-installation.md)
     - [MacOS Installation](tools/MacOS-Installation.md)
+    - [Toe Tracking](tools/toe-tracking.md)
 
 -----------
 
