@@ -45,3 +45,30 @@ This section will only be visible when "Option 1" is selected from above.
 ```
 
 The grouped elements get completely hidden, with no excess spacing around them left over.
+
+# Table Aligning
+
+If a page has several tables with varying content, but shared columns, it might
+look a lot better if their columns got aligned vertically. By wrapping them in
+a div with class `align-tables`, this is possible. Remember to leave an empty
+line between the div tags and the markdown content.
+
+```md
+<div class="align-tables">
+
+Some text here
+
+|Foo|Bar|Baz|
+|---|---|---|
+|1  |2  |3  |
+|4  |5  |6  |
+
+Some more text
+
+|Foo|Bar|Baz|
+|---|---|---|
+|abc|bcd|cde|
+|def|efg|fgh|
+
+</div>
+```

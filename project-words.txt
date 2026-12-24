@@ -103,6 +103,10 @@ Portmaster
 !WiFi
 !wifi
 OSCmooth
+!joycon
+Wiimote
+Wiimotes
+Bigscreen
 
 Amebun
 Aoki
